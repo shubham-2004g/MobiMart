@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MobiMart | Inventory Optimization</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fb;
+            color: #1f2937;
+            line-height: 1.6;
+        }
+
+        /* HERO */
+
+        .hero {
+            background: linear-gradient(
+                135deg,
+                #111827,
+                #1f2937
+            );
+
+            color: white;
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #d1d5db;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .hero .tag {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 8px 18px;
+            border-radius: 30px;
+            background: rgba(255,255,255,0.12);
+            font-size: 14px;
+        }
+
+        /* CONTAINER */
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 45px 0;
+        }
+
+        /* SECTION */
+
+        .section {
+            margin-bottom: 45px;
+        }
+
+        .section-title {
+            font-size: 30px;
+            margin-bottom: 10px;
+            color: #111827;
+        }
+
+        .section-description {
+            color: #6b7280;
+            margin-bottom: 25px;
+        }
+
+        /* CARDS */
+
+        .cards {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 28px;
+            text-align: center;
+
+            box-shadow:
+                0 5px 20px rgba(0,0,0,0.07);
+
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .card h3 {
+            font-size: 15px;
+            color: #6b7280;
+            margin-bottom: 10px;
+        }
+
+        .card .number {
+            font-size: 35px;
+            font-weight: bold;
+            color: #111827;
+        }
+
+        /* PERFORMANCE */
+
+        .comparison {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(300px, 1fr));
+
+            gap: 25px;
+        }
+
+        .comparison-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+
+            box-shadow:
+                0 5px 20px rgba(0,0,0,0.07);
+        }
+
+        .comparison-card h3 {
+            margin-bottom: 20px;
+        }
+
+        .metric {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .metric:last-child {
+            border-bottom: none;
+        }
+
+        .smart {
+            font-weight: bold;
+        }
+
+        /* CHARTS */
+
+        .chart-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(450px, 1fr));
+
+            gap: 25px;
+        }
+
+        .chart-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+
+            box-shadow:
+                0 5px 20px rgba(0,0,0,0.07);
+        }
+
+        .chart-card h3 {
+            margin-bottom: 15px;
+        }
+
+        .chart-card img {
+            width: 100%;
+            display: block;
+            border-radius: 8px;
+        }
+
+        /* TECHNOLOGIES */
+
+        .technologies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .technology {
+            background: white;
+            padding: 10px 18px;
+            border-radius: 25px;
+
+            box-shadow:
+                0 3px 10px rgba(0,0,0,0.06);
+
+            font-size: 14px;
+        }
+
+        /* WORKFLOW */
+
+        .workflow {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+
+            box-shadow:
+                0 5px 20px rgba(0,0,0,0.07);
+        }
+
+        .workflow ol {
+            padding-left: 25px;
+        }
+
+        .workflow li {
+            padding: 7px 0;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #111827;
+            color: #d1d5db;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        footer strong {
+            color: white;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 600px) {
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .chart-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                width: 92%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero">
+
+    <h1>MobiMart</h1>
+
+    <p>
+        Intelligent Inventory Optimization System
+        for a Multi-Store Mobile Retail Chain
+    </p>
+
+    <div class="tag">
+        Data-Driven Inventory Decision Support
+    </div>
+
+</section>
+
+
+
+<div class="container">
+
+
+<!-- =====================================================
+     PROJECT OVERVIEW
+===================================================== -->
+
+<section class="section">
+
+    <h2 class="section-title">
+        Project Overview
+    </h2>
+
+    <p class="section-description">
+
+        MobiMart analyzes historical sales, inventory levels,
+        demand patterns and product lifecycle stages to
+        generate intelligent inventory allocation and
+        replenishment recommendations.
+
+    </p>
+
+</section>
+
+
+
+<!-- =====================================================
+     KEY METRICS
+===================================================== -->
+
+<section class="section">
+
+    <h2 class="section-title">
+        Key Performance Metrics
+    </h2>
+
+    <p class="section-description">
+        Final results generated by the MobiMart system.
+    </p>
+
+
+    <div class="cards">
+
+
+        <div class="card">
+
+            <h3>
+                Smart Demand Coverage
+            </h3>
+
+            <div class="number">
+                20.46%
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                Naive Demand Coverage
+            </h3>
+
+            <div class="number">
+                8.77%
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                High-Demand Smart Coverage
+            </h3>
+
+            <div class="number">
+                20.88%
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                Unmet Demand Reduction
+            </h3>
+
+            <div class="number">
+                12.81%
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                Smart Allocations
+            </h3>
+
+            <div class="number">
+                754
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                End-of-Life Records
+            </h3>
+
+            <div class="number">
+                150
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SMART VS NAIVE
+===================================================== -->
+
+<section class="section">
+
+    <h2 class="section-title">
+        Smart vs Naive Allocation
+    </h2>
+
+    <p class="section-description">
+
+        The smart allocation engine considers stock levels,
+        weekly demand, product lifecycle stages and
+        allocation priorities rather than distributing
+        inventory uniformly.
+
+    </p>
+
+
+    <div class="comparison">
+
+
+        <div class="comparison-card">
+
+            <h3>
+                Naive Baseline
+            </h3>
+
+            <div class="metric">
+
+                <span>
+                    Demand Coverage
+                </span>
+
+                <span>
+                    8.77%
+                </span>
+
+            </div>
+
+
+            <div class="metric">
+
+                <span>
+                    High-Demand Coverage
+                </span>
+
+                <span>
+                    8.77%
+                </span>
+
+            </div>
+
+
+            <div class="metric">
+
+                <span>
+                    Total Allocation
+                </span>
+
+                <span>
+                    10,001 units
+                </span>
+
+            </div>
+
+
+            <div class="metric">
+
+                <span>
+                    Unmet Demand
+                </span>
+
+                <span>
+                    104,004
+                </span>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="comparison-card">
+
+            <h3>
+                Smart Allocation
+            </h3>
+
+            <div class="metric">
+
+                <span>
+                    Demand Coverage
+                </span>
+
+                <span class="smart">
+                    20.46%
+                </span>
+
+            </div>
+
+
+            <div class="metric">
+
+                <span>
+                    High-Demand Coverage
+                </span>
+
+                <span class="smart">
+                    20.88%
+                </span>
+
+            </div>
+
+
+            <div class="metric">
+
+                <span>
+                    Total Allocation
+                </span>
+
+                <span class="smart">
+                    23,328 units
+                </span>
+
+            </div>
+
+
+            <div class="metric">
+
+                <span>
+                    Unmet Demand
+                </span>
+
+                <span class="smart">
+                    90,677
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     VISUALIZATIONS
+===================================================== -->
+
+<section class="section">
+
+    <h2 class="section-title">
+        Data Visualizations
+    </h2>
+
+    <p class="section-description">
+        Visual analysis generated from the final MobiMart
+        performance evaluation.
+    </p>
+
+
+    <div class="chart-grid">
+
+
+        <div class="chart-card">
+
+            <h3>
+                Overall Demand Coverage
+            </h3>
+
+            <img
+                src="outputs/overall_demand_coverage.png"
+                alt="Overall Demand Coverage"
+            >
+
+        </div>
+
+
+
+        <div class="chart-card">
+
+            <h3>
+                Unmet Demand Comparison
+            </h3>
+
+            <img
+                src="outputs/unmet_demand_comparison.png"
+                alt="Unmet Demand Comparison"
+            >
+
+        </div>
+
+
+
+        <div class="chart-card">
+
+            <h3>
+                High-Demand Coverage
+            </h3>
+
+            <img
+                src="outputs/high_demand_coverage.png"
+                alt="High Demand Coverage"
+            >
+
+        </div>
+
+
+
+        <div class="chart-card">
+
+            <h3>
+                End-of-Life Actions
+            </h3>
+
+            <img
+                src="outputs/end_of_life_actions.png"
+                alt="End of Life Actions"
+            >
+
+        </div>
+
+
+
+        <div class="chart-card">
+
+            <h3>
+                Replenishment Priority
+            </h3>
+
+            <img
+                src="outputs/replenishment_priority.png"
+                alt="Replenishment Priority"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     END OF LIFE
+===================================================== -->
+
+<section class="section">
+
+    <h2 class="section-title">
+        End-of-Life Inventory Management
+    </h2>
+
+    <p class="section-description">
+
+        The system identifies end-of-life inventory and
+        recommends appropriate actions such as HOLD,
+        TRANSFER and MARKDOWN.
+
+    </p>
+
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>
+                HOLD
+            </h3>
+
+            <div class="number">
+                67
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                TRANSFER
+            </h3>
+
+            <div class="number">
+                51
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                MARKDOWN
+            </h3>
+
+            <div class="number">
+                32
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                Transfer Units
+            </h3>
+
+            <div class="number">
+                274
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     WORKFLOW
+===================================================== -->
+
+<section class="section">
+
+    <h2 class="section-title">
+        System Workflow
+    </h2>
+
+
+    <div class="workflow">
+
+        <ol>
+
+            <li>
+                Generate retail store and phone data
+            </li>
+
+            <li>
+                Generate historical sales data
+            </li>
+
+            <li>
+                Analyze recent product demand
+            </li>
+
+            <li>
+                Analyze inventory levels
+            </li>
+
+            <li>
+                Generate replenishment recommendations
+            </li>
+
+            <li>
+                Apply priority classification
+            </li>
+
+            <li>
+                Apply budget-aware allocation
+            </li>
+
+            <li>
+                Analyze End-of-Life inventory
+            </li>
+
+            <li>
+                Generate stock transfer recommendations
+            </li>
+
+            <li>
+                Generate naive baseline allocation
+            </li>
+
+            <li>
+                Compare smart and naive allocation
+            </li>
+
+            <li>
+                Generate performance visualizations
+            </li>
+
+        </ol>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     TECHNOLOGIES
+===================================================== -->
+
+<section class="section">
+
+    <h2 class="section-title">
+        Technologies Used
+    </h2>
+
+
+    <div class="technologies">
+
+        <span class="technology">
+            Python
+        </span>
+
+        <span class="technology">
+            Pandas
+        </span>
+
+        <span class="technology">
+            NumPy
+        </span>
+
+        <span class="technology">
+            Matplotlib
+        </span>
+
+        <span class="technology">
+            CSV Data Processing
+        </span>
+
+        <span class="technology">
+            Data Analysis
+        </span>
+
+        <span class="technology">
+            Inventory Optimization
+        </span>
+
+        <span class="technology">
+            Demand Analysis
+        </span>
+
+        <span class="technology">
+            HTML
+        </span>
+
+        <span class="technology">
+            Vercel
+        </span>
+
+    </div>
+
+</section>
+
+
+
+</div>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <p>
+        <strong>MobiMart</strong>
+        — Intelligent Inventory Optimization System
+    </p>
+
+    <p>
+        Built as a data-driven inventory optimization
+        project.
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>
