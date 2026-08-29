@@ -1,0 +1,755 @@
+store_id,phone_id,brand,model_name,category,lifecycle_stage,current_stock,avg_weekly_demand,weeks_of_stock,stock_status,final_replenishment,priority
+S001,P002,Apple,Apple iPhone 2,Budget,Growth,44,33.25,1.32,Low Stock,98.0,High
+S001,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,6,3.5,1.71,Low Stock,8.0,High
+S001,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,20,12.5,1.6,Low Stock,30.0,High
+S001,P041,Vivo,Vivo V Series 41,Flagship,Growth,11,7.0,1.57,Low Stock,19.0,High
+S001,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,5,2.75,1.82,Low Stock,6.0,High
+S001,P055,Realme,Realme Realme 55,Flagship,Growth,8,5.5,1.45,Low Stock,15.0,High
+S025,P001,Apple,Apple iPhone 1,Mid-range,Growth,28,16.25,1.72,Low Stock,41.0,High
+S025,P004,Vivo,Vivo V Series 4,Premium,Mature,24,13.0,1.85,Low Stock,28.0,High
+S025,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,56,30.25,1.85,Low Stock,72.0,High
+S025,P016,Motorola,Motorola Edge 16,Flagship,Growth,14,10.5,1.33,Low Stock,31.0,High
+S025,P025,Oppo,Oppo Reno 25,Mid-range,Growth,17,12.5,1.36,Low Stock,36.0,High
+S025,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,19,13.25,1.43,Low Stock,37.0,High
+S024,P040,Apple,Apple iPhone 40,Mid-range,Growth,15,12.5,1.2,Low Stock,38.0,High
+S024,P051,Oppo,Oppo A Series 51,Premium,Growth,13,10.0,1.3,Low Stock,30.0,High
+S024,P053,Motorola,Motorola Edge 53,Budget,Growth,23,16.25,1.42,Low Stock,46.0,High
+S024,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,9,5.75,1.57,Low Stock,15.0,High
+S024,P008,Vivo,Vivo V Series 8,Premium,Growth,22,13.0,1.69,Low Stock,33.0,High
+S024,P011,Oppo,Oppo Reno 11,Budget,Mature,58,30.75,1.89,Low Stock,65.0,High
+S024,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,46,33.25,1.38,Low Stock,87.0,High
+S024,P020,Apple,Apple iPhone 20,Premium,Mature,11,8.75,1.26,Low Stock,24.0,High
+S024,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,34,17.5,1.94,Low Stock,40.0,High
+S024,P028,Realme,Realme Narzo 28,Budget,Mature,57,31.75,1.8,Low Stock,70.0,High
+S024,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,11,7.5,1.47,Low Stock,21.0,High
+S002,P006,Vivo,Vivo V Series 6,Mid-range,Growth,66,44.75,1.47,Low Stock,124.0,High
+S002,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,81,53.25,1.52,Low Stock,145.0,High
+S002,P018,Vivo,Vivo V Series 18,Mid-range,Mature,63,33.5,1.88,Low Stock,71.0,High
+S002,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,23,14.25,1.61,Low Stock,37.0,High
+S023,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,32,22.0,1.45,Low Stock,56.0,High
+S023,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,4,2.5,1.6,Low Stock,6.0,High
+S023,P051,Oppo,Oppo A Series 51,Premium,Growth,18,11.0,1.64,Low Stock,29.0,High
+S023,P056,Vivo,Vivo V Series 56,Budget,Mature,48,29.25,1.64,Low Stock,69.0,High
+S024,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,51,32.25,1.58,Low Stock,86.0,High
+S023,P002,Apple,Apple iPhone 2,Budget,Growth,49,26.25,1.87,Low Stock,62.0,High
+S023,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,37,23.25,1.59,Low Stock,56.0,High
+S023,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,51,30.0,1.7,Low Stock,76.0,High
+S023,P009,Oppo,Oppo Reno 9,Budget,Growth,28,20.25,1.38,Low Stock,58.0,High
+S023,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,57,31.0,1.84,Low Stock,67.0,High
+S023,P018,Vivo,Vivo V Series 18,Mid-range,Mature,50,25.0,2.0,Low Stock,50.0,High
+S023,P020,Apple,Apple iPhone 20,Premium,Mature,11,8.0,1.38,Low Stock,21.0,High
+S023,P040,Apple,Apple iPhone 40,Mid-range,Growth,24,12.25,1.96,Low Stock,28.0,High
+S002,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,21,13.75,1.53,Low Stock,34.0,High
+S002,P041,Vivo,Vivo V Series 41,Flagship,Growth,8,6.75,1.19,Low Stock,21.0,High
+S002,P047,Realme,Realme Narzo 47,Budget,New,78,45.0,1.73,Low Stock,122.0,High
+S002,P060,Realme,Realme Realme 60,Mid-range,Growth,36,18.75,1.92,Low Stock,43.0,High
+S003,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,44,36.5,1.21,Low Stock,112.0,High
+S022,P028,Realme,Realme Narzo 28,Budget,Mature,63,38.0,1.66,Low Stock,89.0,High
+S022,P037,Apple,Apple iPhone 37,Mid-range,Growth,52,27.5,1.89,Low Stock,64.0,High
+S021,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,26,16.75,1.55,Low Stock,41.0,High
+S021,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,3,2.5,1.2,Low Stock,7.0,High
+S021,P055,Realme,Realme Realme 55,Flagship,Growth,7,4.25,1.65,Low Stock,11.0,High
+S022,P001,Apple,Apple iPhone 1,Mid-range,Growth,21,15.0,1.4,Low Stock,43.0,High
+S022,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,57,35.75,1.59,Low Stock,86.0,High
+S003,P007,Vivo,Vivo Y Series 7,Mid-range,New,22,16.75,1.31,Low Stock,54.0,High
+S003,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,63,42.5,1.48,Low Stock,107.0,High
+S003,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,33,20.25,1.63,Low Stock,48.0,High
+S003,P017,Vivo,Vivo Y Series 17,Budget,Growth,66,42.75,1.54,Low Stock,116.0,High
+S003,P020,Apple,Apple iPhone 20,Premium,Mature,20,11.25,1.78,Low Stock,25.0,High
+S021,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,74,47.0,1.57,Low Stock,125.0,High
+S021,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,29,18.5,1.57,Low Stock,45.0,High
+S021,P023,Realme,Realme Narzo 23,Flagship,Mature,13,6.75,1.93,Low Stock,14.0,High
+S021,P024,Oppo,Oppo A Series 24,Premium,Growth,19,11.5,1.65,Low Stock,30.0,High
+S021,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,20,12.75,1.57,Low Stock,34.0,High
+S020,P053,Motorola,Motorola Edge 53,Budget,Growth,20,12.75,1.57,Low Stock,34.0,High
+S021,P001,Apple,Apple iPhone 1,Mid-range,Growth,28,14.0,2.0,Low Stock,31.0,High
+S021,P007,Vivo,Vivo Y Series 7,Mid-range,New,25,14.75,1.69,Low Stock,41.0,High
+S003,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,22,12.25,1.8,Low Stock,27.0,High
+S003,P041,Vivo,Vivo V Series 41,Flagship,Growth,12,7.5,1.6,Low Stock,20.0,High
+S003,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,48,31.25,1.54,Low Stock,85.0,High
+S003,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,6,3.25,1.85,Low Stock,7.0,High
+S003,P057,Apple,Apple iPhone 57,Premium,Growth,12,7.0,1.71,Low Stock,18.0,High
+S020,P034,Vivo,Vivo Y Series 34,Budget,Growth,29,19.5,1.49,Low Stock,54.0,High
+S020,P040,Apple,Apple iPhone 40,Mid-range,Growth,17,9.75,1.74,Low Stock,24.0,High
+S020,P043,Vivo,Vivo V Series 43,Flagship,Growth,5,2.5,2.0,Low Stock,6.0,High
+S019,P055,Realme,Realme Realme 55,Flagship,Growth,10,5.0,2.0,Low Stock,11.0,High
+S019,P059,Oppo,Oppo A Series 59,Mid-range,Mature,31,25.25,1.23,Low Stock,70.0,High
+S020,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,37,19.75,1.87,Low Stock,42.0,High
+S020,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,31,23.25,1.33,Low Stock,68.0,High
+S020,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,21,14.75,1.42,Low Stock,38.0,High
+S020,P016,Motorola,Motorola Edge 16,Flagship,Growth,17,8.75,1.94,Low Stock,20.0,High
+S019,P017,Vivo,Vivo Y Series 17,Budget,Growth,68,41.75,1.63,Low Stock,109.0,High
+S019,P018,Vivo,Vivo V Series 18,Mid-range,Mature,50,31.25,1.6,Low Stock,75.0,High
+S019,P020,Apple,Apple iPhone 20,Premium,Mature,16,9.75,1.64,Low Stock,23.0,High
+S019,P040,Apple,Apple iPhone 40,Mid-range,Growth,24,14.0,1.71,Low Stock,35.0,High
+S019,P051,Oppo,Oppo A Series 51,Premium,Growth,16,12.0,1.33,Low Stock,35.0,High
+S004,P004,Vivo,Vivo V Series 4,Premium,Mature,25,15.0,1.67,Low Stock,35.0,High
+S004,P018,Vivo,Vivo V Series 18,Mid-range,Mature,45,31.5,1.43,Low Stock,81.0,High
+S004,P024,Oppo,Oppo A Series 24,Premium,Growth,25,12.5,2.0,Low Stock,28.0,High
+S018,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,42,22.0,1.91,Low Stock,46.0,High
+S018,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,5,2.75,1.82,Low Stock,6.0,High
+S018,P060,Realme,Realme Realme 60,Mid-range,Growth,28,16.25,1.72,Low Stock,41.0,High
+S018,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,64,33.75,1.9,Low Stock,78.0,High
+S018,P018,Vivo,Vivo V Series 18,Mid-range,Mature,38,29.0,1.31,Low Stock,78.0,High
+S018,P023,Realme,Realme Narzo 23,Flagship,Mature,9,7.25,1.24,Low Stock,20.0,High
+S018,P025,Oppo,Oppo Reno 25,Mid-range,Growth,21,11.5,1.83,Low Stock,28.0,High
+S018,P028,Realme,Realme Narzo 28,Budget,Mature,55,36.5,1.51,Low Stock,91.0,High
+S018,P040,Apple,Apple iPhone 40,Mid-range,Growth,20,14.5,1.38,Low Stock,42.0,High
+S018,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,43,25.25,1.7,Low Stock,58.0,High
+S004,P028,Realme,Realme Narzo 28,Budget,Mature,58,39.25,1.48,Low Stock,99.0,High
+S004,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,68,34.75,1.96,Low Stock,78.0,High
+S004,P045,Vivo,Vivo Y Series 45,Budget,Growth,72,48.75,1.48,Low Stock,135.0,High
+S004,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,59,30.0,1.97,Low Stock,61.0,High
+S004,P051,Oppo,Oppo A Series 51,Premium,Growth,23,14.25,1.61,Low Stock,37.0,High
+S004,P056,Vivo,Vivo V Series 56,Budget,Mature,63,35.75,1.76,Low Stock,80.0,High
+S017,P045,Vivo,Vivo Y Series 45,Budget,Growth,47,27.75,1.69,Low Stock,70.0,High
+S017,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,6,4.75,1.26,Low Stock,14.0,High
+S018,P001,Apple,Apple iPhone 1,Mid-range,Growth,30,16.75,1.79,Low Stock,41.0,High
+S018,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,41,26.75,1.53,Low Stock,66.0,High
+S018,P009,Oppo,Oppo Reno 9,Budget,Growth,40,21.0,1.9,Low Stock,48.0,High
+S018,P011,Oppo,Oppo Reno 11,Budget,Mature,42,34.75,1.21,Low Stock,97.0,High
+S017,P021,Apple,Apple iPhone 21,Mid-range,New,45,24.25,1.86,Low Stock,62.0,High
+S017,P025,Oppo,Oppo Reno 25,Mid-range,Growth,14,8.5,1.65,Low Stock,22.0,High
+S017,P034,Vivo,Vivo Y Series 34,Budget,Growth,34,17.75,1.92,Low Stock,41.0,High
+S017,P036,Motorola,Motorola Moto G 36,Budget,New,37,22.25,1.66,Low Stock,62.0,High
+S017,P040,Apple,Apple iPhone 40,Mid-range,Growth,14,10.5,1.33,Low Stock,31.0,High
+S005,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,40,26.0,1.54,Low Stock,70.0,High
+S005,P017,Vivo,Vivo Y Series 17,Budget,Growth,55,35.5,1.55,Low Stock,96.0,High
+S005,P020,Apple,Apple iPhone 20,Premium,Mature,16,8.75,1.83,Low Stock,19.0,High
+S005,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,23,15.25,1.51,Low Stock,42.0,High
+S016,P043,Vivo,Vivo V Series 43,Flagship,Growth,7,3.75,1.87,Low Stock,9.0,High
+S016,P051,Oppo,Oppo A Series 51,Premium,Growth,20,12.75,1.57,Low Stock,34.0,High
+S016,P059,Oppo,Oppo A Series 59,Mid-range,Mature,39,23.75,1.64,Low Stock,56.0,High
+S017,P002,Apple,Apple iPhone 2,Budget,Growth,37,20.5,1.8,Low Stock,50.0,High
+S016,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,52,36.0,1.44,Low Stock,92.0,High
+S016,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,37,19.75,1.87,Low Stock,42.0,High
+S016,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,19,13.75,1.38,Low Stock,40.0,High
+S016,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,5,2.75,1.82,Low Stock,6.0,High
+S015,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,33,26.75,1.23,Low Stock,81.0,High
+S015,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,5,2.75,1.82,Low Stock,6.0,High
+S015,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,31,18.5,1.68,Low Stock,47.0,High
+S015,P028,Realme,Realme Narzo 28,Budget,Mature,47,32.75,1.44,Low Stock,84.0,High
+S015,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,17,8.75,1.94,Low Stock,20.0,High
+S015,P037,Apple,Apple iPhone 37,Mid-range,Growth,38,24.25,1.57,Low Stock,65.0,High
+S015,P042,Motorola,Motorola Edge 42,Mid-range,New,25,13.0,1.92,Low Stock,32.0,High
+S005,P034,Vivo,Vivo Y Series 34,Budget,Growth,44,26.0,1.69,Low Stock,66.0,High
+S005,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,54,27.5,1.96,Low Stock,62.0,High
+S005,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,25,17.25,1.45,Low Stock,44.0,High
+S005,P051,Oppo,Oppo A Series 51,Premium,Growth,16,11.0,1.45,Low Stock,31.0,High
+S005,P053,Motorola,Motorola Edge 53,Budget,Growth,28,15.25,1.84,Low Stock,36.0,High
+S005,P055,Realme,Realme Realme 55,Flagship,Growth,8,4.0,2.0,Low Stock,9.0,High
+S005,P059,Oppo,Oppo A Series 59,Mid-range,Mature,38,21.75,1.75,Low Stock,49.0,High
+S014,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,37,19.0,1.95,Low Stock,39.0,High
+S014,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,5,2.5,2.0,Low Stock,5.0,High
+S014,P053,Motorola,Motorola Edge 53,Budget,Growth,34,20.0,1.7,Low Stock,51.0,High
+S014,P055,Realme,Realme Realme 55,Flagship,Growth,8,4.75,1.68,Low Stock,12.0,High
+S014,P057,Apple,Apple iPhone 57,Premium,Growth,8,6.0,1.33,Low Stock,18.0,High
+S014,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,11,5.75,1.91,Low Stock,13.0,High
+S015,P001,Apple,Apple iPhone 1,Mid-range,Growth,26,16.75,1.55,Low Stock,45.0,High
+S015,P006,Vivo,Vivo V Series 6,Mid-range,Growth,57,36.0,1.58,Low Stock,96.0,High
+S006,P002,Apple,Apple iPhone 2,Budget,Growth,56,29.25,1.91,Low Stock,67.0,High
+S006,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,38,27.75,1.37,Low Stock,73.0,High
+S006,P007,Vivo,Vivo Y Series 7,Mid-range,New,20,14.0,1.43,Low Stock,43.0,High
+S006,P011,Oppo,Oppo Reno 11,Budget,Mature,50,36.0,1.39,Low Stock,94.0,High
+S006,P020,Apple,Apple iPhone 20,Premium,Mature,21,11.0,1.91,Low Stock,23.0,High
+S006,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,26,19.5,1.33,Low Stock,52.0,High
+S006,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,20,11.75,1.7,Low Stock,27.0,High
+S014,P001,Apple,Apple iPhone 1,Mid-range,Growth,26,14.75,1.76,Low Stock,36.0,High
+S014,P004,Vivo,Vivo V Series 4,Premium,Mature,26,13.25,1.96,Low Stock,27.0,High
+S014,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,67,35.25,1.9,Low Stock,74.0,High
+S014,P016,Motorola,Motorola Edge 16,Flagship,Growth,19,10.25,1.85,Low Stock,24.0,High
+S014,P017,Vivo,Vivo Y Series 17,Budget,Growth,58,38.0,1.53,Low Stock,103.0,High
+S014,P023,Realme,Realme Narzo 23,Flagship,Mature,9,7.25,1.24,Low Stock,20.0,High
+S006,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,30,22.5,1.33,Low Stock,60.0,High
+S006,P055,Realme,Realme Realme 55,Flagship,Growth,9,5.0,1.8,Low Stock,12.0,High
+S006,P057,Apple,Apple iPhone 57,Premium,Growth,13,6.5,2.0,Low Stock,14.0,High
+S006,P060,Realme,Realme Realme 60,Mid-range,Growth,32,18.75,1.71,Low Stock,47.0,High
+S013,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,13,8.0,1.62,Low Stock,21.0,High
+S013,P034,Vivo,Vivo Y Series 34,Budget,Growth,42,24.0,1.75,Low Stock,59.0,High
+S013,P041,Vivo,Vivo V Series 41,Flagship,Growth,8,5.75,1.39,Low Stock,16.0,High
+S013,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,35,24.0,1.46,Low Stock,67.0,High
+S013,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,30,16.25,1.85,Low Stock,35.0,High
+S013,P057,Apple,Apple iPhone 57,Premium,Growth,7,5.75,1.22,Low Stock,18.0,High
+S013,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,40,24.25,1.65,Low Stock,57.0,High
+S013,P011,Oppo,Oppo Reno 11,Budget,Mature,45,32.0,1.41,Low Stock,83.0,High
+S013,P024,Oppo,Oppo A Series 24,Premium,Growth,16,9.5,1.68,Low Stock,24.0,High
+S013,P025,Oppo,Oppo Reno 25,Mid-range,Growth,21,10.5,2.0,Low Stock,23.0,High
+S012,P024,Oppo,Oppo A Series 24,Premium,Growth,21,11.0,1.91,Low Stock,25.0,High
+S012,P025,Oppo,Oppo Reno 25,Mid-range,Growth,24,12.0,2.0,Low Stock,26.0,High
+S012,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,33,21.0,1.57,Low Stock,51.0,High
+S012,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,39,25.0,1.56,Low Stock,67.0,High
+S012,P047,Realme,Realme Narzo 47,Budget,New,82,41.25,1.99,Low Stock,100.0,High
+S012,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,10,6.5,1.54,Low Stock,18.0,High
+S012,P059,Oppo,Oppo A Series 59,Mid-range,Mature,31,22.25,1.39,Low Stock,58.0,High
+S007,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,54,45.0,1.2,Low Stock,139.0,High
+S007,P017,Vivo,Vivo Y Series 17,Budget,Growth,60,38.75,1.55,Low Stock,105.0,High
+S007,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,31,17.0,1.82,Low Stock,41.0,High
+S011,P056,Vivo,Vivo V Series 56,Budget,Mature,52,29.5,1.76,Low Stock,66.0,High
+S011,P057,Apple,Apple iPhone 57,Premium,Growth,8,5.5,1.45,Low Stock,15.0,High
+S012,P001,Apple,Apple iPhone 1,Mid-range,Growth,32,16.75,1.91,Low Stock,38.0,High
+S012,P004,Vivo,Vivo V Series 4,Premium,Mature,22,13.5,1.63,Low Stock,32.0,High
+S012,P017,Vivo,Vivo Y Series 17,Budget,Growth,61,41.25,1.48,Low Stock,114.0,High
+S011,P041,Vivo,Vivo V Series 41,Flagship,Growth,11,6.0,1.83,Low Stock,14.0,High
+S011,P042,Motorola,Motorola Edge 42,Mid-range,New,17,12.0,1.42,Low Stock,37.0,High
+S011,P043,Vivo,Vivo V Series 43,Flagship,Growth,4,3.0,1.33,Low Stock,9.0,High
+S011,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,25,15.0,1.67,Low Stock,35.0,High
+S011,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,28,22.5,1.24,Low Stock,62.0,High
+S007,P057,Apple,Apple iPhone 57,Premium,Growth,13,6.75,1.93,Low Stock,15.0,High
+S007,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,9,6.25,1.44,Low Stock,18.0,High
+S008,P008,Vivo,Vivo V Series 8,Premium,Growth,24,12.5,1.92,Low Stock,29.0,High
+S010,P051,Oppo,Oppo A Series 51,Premium,Growth,14,10.75,1.3,Low Stock,32.0,High
+S010,P060,Realme,Realme Realme 60,Mid-range,Growth,20,15.75,1.27,Low Stock,47.0,High
+S011,P002,Apple,Apple iPhone 2,Budget,Growth,42,26.0,1.62,Low Stock,68.0,High
+S011,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,62,37.75,1.64,Low Stock,98.0,High
+S010,P028,Realme,Realme Narzo 28,Budget,Mature,51,30.0,1.7,Low Stock,69.0,High
+S010,P045,Vivo,Vivo Y Series 45,Budget,Growth,59,36.25,1.63,Low Stock,95.0,High
+S009,P042,Motorola,Motorola Edge 42,Mid-range,New,16,11.0,1.45,Low Stock,34.0,High
+S009,P045,Vivo,Vivo Y Series 45,Budget,Growth,57,37.0,1.54,Low Stock,100.0,High
+S009,P047,Realme,Realme Narzo 47,Budget,New,57,41.0,1.39,Low Stock,128.0,High
+S009,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,26,19.25,1.35,Low Stock,51.0,High
+S009,P054,Realme,Realme Realme 54,Budget,Growth,59,33.75,1.75,Low Stock,84.0,High
+S010,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,43,21.75,1.98,Low Stock,44.0,High
+S008,P042,Motorola,Motorola Edge 42,Mid-range,New,17,10.5,1.62,Low Stock,30.0,High
+S008,P047,Realme,Realme Narzo 47,Budget,New,70,37.75,1.85,Low Stock,97.0,High
+S008,P051,Oppo,Oppo A Series 51,Premium,Growth,16,10.5,1.52,Low Stock,29.0,High
+S009,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,36,29.25,1.23,Low Stock,81.0,High
+S009,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,25,18.75,1.33,Low Stock,50.0,High
+S001,P008,Vivo,Vivo V Series 8,Premium,Growth,27,17.0,1.59,Low Stock,45.0,High
+S001,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,71,52.5,1.35,Low Stock,153.0,High
+S001,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,43,32.25,1.33,Low Stock,95.0,High
+S001,P021,Apple,Apple iPhone 21,Mid-range,New,82,41.5,1.98,Low Stock,101.0,High
+S001,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,37,22.0,1.68,Low Stock,51.0,High
+S025,P043,Vivo,Vivo V Series 43,Flagship,Growth,6,3.75,1.6,Low Stock,10.0,High
+S025,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,39,22.75,1.71,Low Stock,52.0,High
+S025,P054,Realme,Realme Realme 54,Budget,Growth,68,34.25,1.99,Low Stock,76.0,High
+S025,P056,Vivo,Vivo V Series 56,Budget,Mature,107,32.0,3.34,Healthy Stock,21.0,Medium
+S025,P055,Realme,Realme Realme 55,Flagship,Growth,15,4.5,3.33,Healthy Stock,3.0,Medium
+S025,P051,Oppo,Oppo A Series 51,Premium,Growth,34,13.0,2.62,Healthy Stock,20.0,Medium
+S025,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,7,2.5,2.8,Healthy Stock,3.0,Medium
+S025,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,52,19.75,2.63,Healthy Stock,27.0,Medium
+S025,P047,Realme,Realme Narzo 47,Budget,New,93,45.25,2.06,Healthy Stock,106.0,Medium
+S025,P045,Vivo,Vivo Y Series 45,Budget,Growth,128,39.25,3.26,Healthy Stock,32.0,Medium
+S025,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,91,28.25,3.22,Healthy Stock,22.0,Medium
+S025,P042,Motorola,Motorola Edge 42,Mid-range,New,35,14.0,2.5,Healthy Stock,25.0,Medium
+S025,P040,Apple,Apple iPhone 40,Mid-range,Growth,39,13.25,2.94,Healthy Stock,15.0,Medium
+S025,P037,Apple,Apple iPhone 37,Mid-range,Growth,76,26.75,2.84,Healthy Stock,34.0,Medium
+S025,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,37,11.25,3.29,Healthy Stock,8.0,Medium
+S025,P034,Vivo,Vivo Y Series 34,Budget,Growth,91,29.25,3.11,Healthy Stock,29.0,Medium
+S001,P028,Realme,Realme Narzo 28,Budget,Mature,115,39.25,2.93,Healthy Stock,42.0,Medium
+S001,P024,Oppo,Oppo A Series 24,Premium,Growth,27,12.0,2.25,Healthy Stock,23.0,Medium
+S001,P023,Realme,Realme Narzo 23,Flagship,Mature,20,8.0,2.5,Healthy Stock,12.0,Medium
+S001,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,76,23.5,3.23,Healthy Stock,20.0,Medium
+S001,P017,Vivo,Vivo Y Series 17,Budget,Growth,116,51.5,2.25,Healthy Stock,99.0,Medium
+S001,P016,Motorola,Motorola Edge 16,Flagship,Growth,49,12.75,3.84,Healthy Stock,2.0,Medium
+S001,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,151,41.75,3.62,Healthy Stock,16.0,Medium
+S001,P011,Oppo,Oppo Reno 11,Budget,Mature,90,40.0,2.25,Healthy Stock,70.0,Medium
+S001,P009,Oppo,Oppo Reno 9,Budget,Growth,83,25.75,3.22,Healthy Stock,22.0,Medium
+S001,P004,Vivo,Vivo V Series 4,Premium,Mature,36,15.75,2.29,Healthy Stock,27.0,Medium
+S025,P060,Realme,Realme Realme 60,Mid-range,Growth,58,17.75,3.27,Healthy Stock,14.0,Medium
+S009,P036,Motorola,Motorola Moto G 36,Budget,New,78,30.75,2.54,Healthy Stock,54.0,Medium
+S009,P034,Vivo,Vivo Y Series 34,Budget,Growth,82,29.25,2.8,Healthy Stock,38.0,Medium
+S009,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,11,3.25,3.38,Healthy Stock,2.0,Medium
+S009,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,23,8.25,2.79,Healthy Stock,11.0,Medium
+S009,P028,Realme,Realme Narzo 28,Budget,Mature,122,37.5,3.25,Healthy Stock,28.0,Medium
+S009,P023,Realme,Realme Narzo 23,Flagship,Mature,27,7.25,3.72,Healthy Stock,2.0,Medium
+S009,P018,Vivo,Vivo V Series 18,Mid-range,Mature,93,29.5,3.15,Healthy Stock,25.0,Medium
+S009,P016,Motorola,Motorola Edge 16,Flagship,Growth,32,11.5,2.78,Healthy Stock,15.0,Medium
+S009,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,65,28.75,2.26,Healthy Stock,55.0,Medium
+S009,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,85,37.75,2.25,Healthy Stock,66.0,Medium
+S009,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,177,46.25,3.83,Healthy Stock,9.0,Medium
+S009,P008,Vivo,Vivo V Series 8,Premium,Growth,51,15.75,3.24,Healthy Stock,13.0,Medium
+S009,P004,Vivo,Vivo V Series 4,Premium,Mature,35,12.25,2.86,Healthy Stock,14.0,Medium
+S009,P002,Apple,Apple iPhone 2,Budget,Growth,92,30.5,3.02,Healthy Stock,33.0,Medium
+S008,P056,Vivo,Vivo V Series 56,Budget,Mature,88,27.5,3.2,Healthy Stock,22.0,Medium
+S008,P055,Realme,Realme Realme 55,Flagship,Growth,9,4.25,2.12,Healthy Stock,9.0,Medium
+S008,P054,Realme,Realme Realme 54,Budget,Growth,98,30.75,3.19,Healthy Stock,28.0,Medium
+S008,P053,Motorola,Motorola Edge 53,Budget,Growth,65,17.0,3.82,Healthy Stock,3.0,Medium
+S008,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,38,16.25,2.34,Healthy Stock,27.0,Medium
+S008,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,89,23.5,3.79,Healthy Stock,6.0,Medium
+S008,P045,Vivo,Vivo Y Series 45,Budget,Growth,95,34.75,2.73,Healthy Stock,48.0,Medium
+S008,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,53,21.25,2.49,Healthy Stock,32.0,Medium
+S008,P043,Vivo,Vivo V Series 43,Flagship,Growth,7,2.75,2.55,Healthy Stock,4.0,Medium
+S008,P041,Vivo,Vivo V Series 41,Flagship,Growth,14,5.5,2.55,Healthy Stock,9.0,Medium
+S008,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,98,26.5,3.7,Healthy Stock,9.0,Medium
+S008,P036,Motorola,Motorola Moto G 36,Budget,New,67,28.25,2.37,Healthy Stock,55.0,Medium
+S008,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,25,10.25,2.44,Healthy Stock,16.0,Medium
+S010,P009,Oppo,Oppo Reno 9,Budget,Growth,57,19.0,3.0,Healthy Stock,21.0,Medium
+S010,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,120,30.25,3.97,Healthy Stock,1.0,Medium
+S010,P004,Vivo,Vivo V Series 4,Premium,Mature,31,11.5,2.7,Healthy Stock,15.0,Medium
+S009,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,17,5.75,2.96,Healthy Stock,7.0,Medium
+S009,P057,Apple,Apple iPhone 57,Premium,Growth,15,6.0,2.5,Healthy Stock,10.0,Medium
+S009,P056,Vivo,Vivo V Series 56,Budget,Mature,110,32.0,3.44,Healthy Stock,18.0,Medium
+S009,P053,Motorola,Motorola Edge 53,Budget,Growth,67,19.25,3.48,Healthy Stock,11.0,Medium
+S009,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,58,24.5,2.37,Healthy Stock,40.0,Medium
+S009,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,60,26.25,2.29,Healthy Stock,45.0,Medium
+S009,P040,Apple,Apple iPhone 40,Mid-range,Growth,49,14.25,3.44,Healthy Stock,9.0,Medium
+S010,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,57,16.75,3.4,Healthy Stock,10.0,Medium
+S010,P047,Realme,Realme Narzo 47,Budget,New,85,36.0,2.36,Healthy Stock,71.0,Medium
+S010,P042,Motorola,Motorola Edge 42,Mid-range,New,31,12.5,2.48,Healthy Stock,23.0,Medium
+S010,P040,Apple,Apple iPhone 40,Mid-range,Growth,40,12.25,3.27,Healthy Stock,10.0,Medium
+S010,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,106,30.0,3.53,Healthy Stock,15.0,Medium
+S010,P036,Motorola,Motorola Moto G 36,Budget,New,71,28.5,2.49,Healthy Stock,52.0,Medium
+S010,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,8,2.5,3.2,Healthy Stock,2.0,Medium
+S010,P025,Oppo,Oppo Reno 25,Mid-range,Growth,27,9.5,2.84,Healthy Stock,12.0,Medium
+S010,P024,Oppo,Oppo A Series 24,Premium,Growth,33,9.0,3.67,Healthy Stock,3.0,Medium
+S010,P023,Realme,Realme Narzo 23,Flagship,Mature,17,5.75,2.96,Healthy Stock,6.0,Medium
+S010,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,53,16.25,3.26,Healthy Stock,13.0,Medium
+S010,P021,Apple,Apple iPhone 21,Mid-range,New,87,30.5,2.85,Healthy Stock,42.0,Medium
+S010,P016,Motorola,Motorola Edge 16,Flagship,Growth,28,10.5,2.67,Healthy Stock,15.0,Medium
+S010,P011,Oppo,Oppo Reno 11,Budget,Mature,68,31.5,2.16,Healthy Stock,58.0,Medium
+S011,P017,Vivo,Vivo Y Series 17,Budget,Growth,113,34.75,3.25,Healthy Stock,29.0,Medium
+S011,P016,Motorola,Motorola Edge 16,Flagship,Growth,34,9.0,3.78,Healthy Stock,2.0,Medium
+S011,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,58,16.75,3.46,Healthy Stock,9.0,Medium
+S011,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,71,26.75,2.65,Healthy Stock,40.0,Medium
+S011,P011,Oppo,Oppo Reno 11,Budget,Mature,70,31.0,2.26,Healthy Stock,54.0,Medium
+S011,P008,Vivo,Vivo V Series 8,Premium,Growth,46,13.0,3.54,Healthy Stock,7.0,Medium
+S011,P004,Vivo,Vivo V Series 4,Premium,Mature,37,10.5,3.52,Healthy Stock,5.0,Medium
+S010,P059,Oppo,Oppo A Series 59,Mid-range,Mature,47,18.5,2.54,Healthy Stock,27.0,Medium
+S010,P056,Vivo,Vivo V Series 56,Budget,Mature,79,28.0,2.82,Healthy Stock,33.0,Medium
+S010,P054,Realme,Realme Realme 54,Budget,Growth,72,32.25,2.23,Healthy Stock,63.0,Medium
+S010,P053,Motorola,Motorola Edge 53,Budget,Growth,32,15.25,2.1,Healthy Stock,32.0,Medium
+S010,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,8,2.5,3.2,Healthy Stock,2.0,Medium
+S008,P034,Vivo,Vivo Y Series 34,Budget,Growth,94,27.0,3.48,Healthy Stock,15.0,Medium
+S008,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,44,12.25,3.59,Healthy Stock,6.0,Medium
+S008,P020,Apple,Apple iPhone 20,Premium,Mature,33,9.75,3.38,Healthy Stock,6.0,Medium
+S008,P018,Vivo,Vivo V Series 18,Mid-range,Mature,101,26.0,3.88,Healthy Stock,3.0,Medium
+S008,P017,Vivo,Vivo Y Series 17,Budget,Growth,129,37.5,3.44,Healthy Stock,23.0,Medium
+S008,P007,Vivo,Vivo Y Series 7,Mid-range,New,39,12.5,3.12,Healthy Stock,13.0,Medium
+S008,P006,Vivo,Vivo V Series 6,Mid-range,Growth,94,30.75,3.06,Healthy Stock,32.0,Medium
+S008,P002,Apple,Apple iPhone 2,Budget,Growth,92,27.25,3.38,Healthy Stock,19.0,Medium
+S007,P055,Realme,Realme Realme 55,Flagship,Growth,13,5.0,2.6,Healthy Stock,8.0,Medium
+S007,P054,Realme,Realme Realme 54,Budget,Growth,84,36.0,2.33,Healthy Stock,66.0,Medium
+S007,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,67,26.0,2.58,Healthy Stock,37.0,Medium
+S007,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,97,26.5,3.66,Healthy Stock,9.0,Medium
+S007,P042,Motorola,Motorola Edge 42,Mid-range,New,39,11.75,3.32,Healthy Stock,10.0,Medium
+S011,P051,Oppo,Oppo A Series 51,Premium,Growth,36,10.25,3.51,Healthy Stock,6.0,Medium
+S011,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,6,2.5,2.4,Healthy Stock,4.0,Medium
+S011,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,59,22.75,2.59,Healthy Stock,32.0,Medium
+S011,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,77,29.0,2.66,Healthy Stock,43.0,Medium
+S011,P037,Apple,Apple iPhone 37,Mid-range,Growth,60,22.75,2.64,Healthy Stock,34.0,Medium
+S011,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,23,11.0,2.09,Healthy Stock,23.0,Medium
+S011,P025,Oppo,Oppo Reno 25,Mid-range,Growth,31,11.5,2.7,Healthy Stock,16.0,Medium
+S011,P023,Realme,Realme Narzo 23,Flagship,Mature,15,6.5,2.31,Healthy Stock,11.0,Medium
+S011,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,42,15.75,2.67,Healthy Stock,23.0,Medium
+S011,P021,Apple,Apple iPhone 21,Mid-range,New,102,30.25,3.37,Healthy Stock,23.0,Medium
+S011,P020,Apple,Apple iPhone 20,Premium,Mature,25,8.5,2.94,Healthy Stock,9.0,Medium
+S012,P021,Apple,Apple iPhone 21,Mid-range,New,80,36.5,2.19,Healthy Stock,79.0,Medium
+S012,P016,Motorola,Motorola Edge 16,Flagship,Growth,47,12.0,3.92,Healthy Stock,1.0,Medium
+S012,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,64,19.75,3.24,Healthy Stock,15.0,Medium
+S012,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,72,27.5,2.62,Healthy Stock,42.0,Medium
+S012,P011,Oppo,Oppo Reno 11,Budget,Mature,93,30.75,3.02,Healthy Stock,30.0,Medium
+S012,P007,Vivo,Vivo Y Series 7,Mid-range,New,46,14.5,3.17,Healthy Stock,14.0,Medium
+S012,P006,Vivo,Vivo V Series 6,Mid-range,Growth,139,35.75,3.89,Healthy Stock,4.0,Medium
+S012,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,90,37.75,2.38,Healthy Stock,67.0,Medium
+S011,P059,Oppo,Oppo A Series 59,Mid-range,Mature,86,21.75,3.95,Healthy Stock,1.0,Medium
+S011,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,20,5.75,3.48,Healthy Stock,3.0,Medium
+S011,P054,Realme,Realme Realme 54,Budget,Growth,74,30.5,2.43,Healthy Stock,53.0,Medium
+S007,P041,Vivo,Vivo V Series 41,Flagship,Growth,19,7.0,2.71,Healthy Stock,10.0,Medium
+S007,P037,Apple,Apple iPhone 37,Mid-range,Growth,70,26.25,2.67,Healthy Stock,38.0,Medium
+S007,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,35,11.0,3.18,Healthy Stock,9.0,Medium
+S007,P034,Vivo,Vivo Y Series 34,Budget,Growth,107,27.25,3.93,Healthy Stock,2.0,Medium
+S007,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,6,2.75,2.18,Healthy Stock,5.0,Medium
+S007,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,24,11.25,2.13,Healthy Stock,23.0,Medium
+S007,P028,Realme,Realme Narzo 28,Budget,Mature,136,35.25,3.86,Healthy Stock,5.0,Medium
+S007,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,56,20.25,2.77,Healthy Stock,25.0,Medium
+S007,P024,Oppo,Oppo A Series 24,Premium,Growth,40,11.0,3.64,Healthy Stock,4.0,Medium
+S007,P016,Motorola,Motorola Edge 16,Flagship,Growth,31,10.5,2.95,Healthy Stock,12.0,Medium
+S007,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,134,35.5,3.77,Healthy Stock,8.0,Medium
+S007,P008,Vivo,Vivo V Series 8,Premium,Growth,39,16.0,2.44,Healthy Stock,28.0,Medium
+S007,P006,Vivo,Vivo V Series 6,Mid-range,Growth,107,35.25,3.04,Healthy Stock,37.0,Medium
+S012,P057,Apple,Apple iPhone 57,Premium,Growth,21,5.75,3.65,Healthy Stock,2.0,Medium
+S012,P056,Vivo,Vivo V Series 56,Budget,Mature,126,35.0,3.6,Healthy Stock,14.0,Medium
+S012,P051,Oppo,Oppo A Series 51,Premium,Growth,36,13.75,2.62,Healthy Stock,21.0,Medium
+S012,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,50,18.5,2.7,Healthy Stock,24.0,Medium
+S012,P042,Motorola,Motorola Edge 42,Mid-range,New,43,11.25,3.82,Healthy Stock,2.0,Medium
+S012,P041,Vivo,Vivo V Series 41,Flagship,Growth,20,6.25,3.2,Healthy Stock,6.0,Medium
+S012,P034,Vivo,Vivo Y Series 34,Budget,Growth,95,28.0,3.39,Healthy Stock,19.0,Medium
+S012,P028,Realme,Realme Narzo 28,Budget,Mature,123,36.5,3.37,Healthy Stock,23.0,Medium
+S012,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,43,19.25,2.23,Healthy Stock,37.0,Medium
+S013,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,34,11.0,3.09,Healthy Stock,11.0,Medium
+S013,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,53,16.75,3.16,Healthy Stock,14.0,Medium
+S013,P023,Realme,Realme Narzo 23,Flagship,Mature,17,6.25,2.72,Healthy Stock,8.0,Medium
+S013,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,55,17.25,3.19,Healthy Stock,15.0,Medium
+S013,P021,Apple,Apple iPhone 21,Mid-range,New,114,33.0,3.45,Healthy Stock,22.0,Medium
+S013,P016,Motorola,Motorola Edge 16,Flagship,Growth,21,10.25,2.05,Healthy Stock,22.0,Medium
+S013,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,87,25.25,3.45,Healthy Stock,15.0,Medium
+S013,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,94,37.5,2.51,Healthy Stock,62.0,Medium
+S013,P006,Vivo,Vivo V Series 6,Mid-range,Growth,131,33.0,3.97,Healthy Stock,1.0,Medium
+S013,P002,Apple,Apple iPhone 2,Budget,Growth,62,25.75,2.41,Healthy Stock,45.0,Medium
+S013,P001,Apple,Apple iPhone 1,Mid-range,Growth,37,13.5,2.74,Healthy Stock,19.0,Medium
+S012,P060,Realme,Realme Realme 60,Mid-range,Growth,60,18.25,3.29,Healthy Stock,14.0,Medium
+S013,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,19,6.0,3.17,Healthy Stock,6.0,Medium
+S013,P056,Vivo,Vivo V Series 56,Budget,Mature,72,26.75,2.69,Healthy Stock,35.0,Medium
+S013,P051,Oppo,Oppo A Series 51,Premium,Growth,38,10.75,3.53,Healthy Stock,6.0,Medium
+S013,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,52,20.25,2.57,Healthy Stock,29.0,Medium
+S013,P047,Realme,Realme Narzo 47,Budget,New,98,39.5,2.48,Healthy Stock,72.0,Medium
+S013,P045,Vivo,Vivo Y Series 45,Budget,Growth,113,34.0,3.32,Healthy Stock,25.0,Medium
+S013,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,75,21.0,3.57,Healthy Stock,9.0,Medium
+S013,P042,Motorola,Motorola Edge 42,Mid-range,New,38,10.25,3.71,Healthy Stock,4.0,Medium
+S013,P040,Apple,Apple iPhone 40,Mid-range,Growth,39,11.5,3.39,Healthy Stock,8.0,Medium
+S013,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,6,2.5,2.4,Healthy Stock,4.0,Medium
+S007,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,130,35.5,3.66,Healthy Stock,13.0,Medium
+S007,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,71,26.25,2.7,Healthy Stock,34.0,Medium
+S007,P001,Apple,Apple iPhone 1,Mid-range,Growth,47,14.25,3.3,Healthy Stock,11.0,Medium
+S006,P059,Oppo,Oppo A Series 59,Mid-range,Mature,51,20.75,2.46,Healthy Stock,32.0,Medium
+S006,P053,Motorola,Motorola Edge 53,Budget,Growth,74,19.5,3.79,Healthy Stock,4.0,Medium
+S006,P051,Oppo,Oppo A Series 51,Premium,Growth,41,13.25,3.09,Healthy Stock,13.0,Medium
+S006,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,65,25.5,2.55,Healthy Stock,37.0,Medium
+S006,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,78,28.0,2.79,Healthy Stock,37.0,Medium
+S006,P045,Vivo,Vivo Y Series 45,Budget,Growth,78,36.75,2.12,Healthy Stock,76.0,Medium
+S006,P043,Vivo,Vivo V Series 43,Flagship,Growth,8,3.5,2.29,Healthy Stock,7.0,Medium
+S006,P041,Vivo,Vivo V Series 41,Flagship,Growth,17,6.5,2.62,Healthy Stock,10.0,Medium
+S006,P040,Apple,Apple iPhone 40,Mid-range,Growth,47,13.75,3.42,Healthy Stock,9.0,Medium
+S014,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,40,12.0,3.33,Healthy Stock,9.0,Medium
+S014,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,46,18.5,2.49,Healthy Stock,31.0,Medium
+S014,P020,Apple,Apple iPhone 20,Premium,Mature,28,9.75,2.87,Healthy Stock,11.0,Medium
+S014,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,62,29.25,2.12,Healthy Stock,61.0,Medium
+S014,P011,Oppo,Oppo Reno 11,Budget,Mature,114,33.5,3.4,Healthy Stock,20.0,Medium
+S014,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,164,47.25,3.47,Healthy Stock,28.0,Medium
+S014,P009,Oppo,Oppo Reno 9,Budget,Growth,79,22.5,3.51,Healthy Stock,12.0,Medium
+S014,P008,Vivo,Vivo V Series 8,Premium,Growth,47,14.75,3.19,Healthy Stock,13.0,Medium
+S014,P006,Vivo,Vivo V Series 6,Mid-range,Growth,87,33.5,2.6,Healthy Stock,52.0,Medium
+S013,P059,Oppo,Oppo A Series 59,Mid-range,Mature,47,20.5,2.29,Healthy Stock,35.0,Medium
+S006,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,6,2.5,2.4,Healthy Stock,4.0,Medium
+S006,P028,Realme,Realme Narzo 28,Budget,Mature,104,37.25,2.79,Healthy Stock,45.0,Medium
+S006,P016,Motorola,Motorola Edge 16,Flagship,Growth,45,11.5,3.91,Healthy Stock,1.0,Medium
+S006,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,64,22.0,2.91,Healthy Stock,24.0,Medium
+S006,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,114,39.0,2.92,Healthy Stock,42.0,Medium
+S006,P008,Vivo,Vivo V Series 8,Premium,Growth,51,17.25,2.96,Healthy Stock,20.0,Medium
+S006,P006,Vivo,Vivo V Series 6,Mid-range,Growth,108,33.25,3.25,Healthy Stock,28.0,Medium
+S006,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,142,36.75,3.86,Healthy Stock,6.0,Medium
+S006,P004,Vivo,Vivo V Series 4,Premium,Mature,37,12.5,2.96,Healthy Stock,13.0,Medium
+S015,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,106,34.25,3.09,Healthy Stock,34.0,Medium
+S015,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,72,29.0,2.48,Healthy Stock,44.0,Medium
+S014,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,69,22.75,3.03,Healthy Stock,22.0,Medium
+S014,P042,Motorola,Motorola Edge 42,Mid-range,New,43,12.5,3.44,Healthy Stock,8.0,Medium
+S014,P041,Vivo,Vivo V Series 41,Flagship,Growth,17,6.25,2.72,Healthy Stock,9.0,Medium
+S014,P040,Apple,Apple iPhone 40,Mid-range,Growth,47,14.75,3.19,Healthy Stock,13.0,Medium
+S014,P037,Apple,Apple iPhone 37,Mid-range,Growth,55,23.25,2.37,Healthy Stock,42.0,Medium
+S014,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,8,2.75,2.91,Healthy Stock,3.0,Medium
+S005,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,24,6.25,3.84,Healthy Stock,1.0,Medium
+S005,P056,Vivo,Vivo V Series 56,Budget,Mature,96,29.0,3.31,Healthy Stock,20.0,Medium
+S005,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,54,22.5,2.4,Healthy Stock,40.0,Medium
+S005,P045,Vivo,Vivo Y Series 45,Budget,Growth,125,34.5,3.62,Healthy Stock,14.0,Medium
+S005,P042,Motorola,Motorola Edge 42,Mid-range,New,28,9.75,2.87,Healthy Stock,13.0,Medium
+S005,P041,Vivo,Vivo V Series 41,Flagship,Growth,13,5.75,2.26,Healthy Stock,11.0,Medium
+S005,P040,Apple,Apple iPhone 40,Mid-range,Growth,31,12.0,2.58,Healthy Stock,19.0,Medium
+S005,P036,Motorola,Motorola Moto G 36,Budget,New,67,27.0,2.48,Healthy Stock,49.0,Medium
+S005,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,29,7.5,3.87,Healthy Stock,1.0,Medium
+S015,P040,Apple,Apple iPhone 40,Mid-range,Growth,30,12.75,2.35,Healthy Stock,23.0,Medium
+S015,P036,Motorola,Motorola Moto G 36,Budget,New,57,28.25,2.02,Healthy Stock,67.0,Medium
+S015,P034,Vivo,Vivo Y Series 34,Budget,Growth,116,29.5,3.93,Healthy Stock,2.0,Medium
+S015,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,12,3.25,3.69,Healthy Stock,1.0,Medium
+S015,P025,Oppo,Oppo Reno 25,Mid-range,Growth,42,12.75,3.29,Healthy Stock,10.0,Medium
+S015,P021,Apple,Apple iPhone 21,Mid-range,New,116,35.25,3.29,Healthy Stock,30.0,Medium
+S015,P018,Vivo,Vivo V Series 18,Mid-range,Mature,76,29.5,2.58,Healthy Stock,42.0,Medium
+S015,P016,Motorola,Motorola Edge 16,Flagship,Growth,26,11.25,2.31,Healthy Stock,21.0,Medium
+S015,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,98,27.75,3.53,Healthy Stock,14.0,Medium
+S015,P009,Oppo,Oppo Reno 9,Budget,Growth,87,23.25,3.74,Healthy Stock,7.0,Medium
+S015,P007,Vivo,Vivo Y Series 7,Mid-range,New,37,13.25,2.79,Healthy Stock,19.0,Medium
+S016,P008,Vivo,Vivo V Series 8,Premium,Growth,39,15.5,2.52,Healthy Stock,25.0,Medium
+S016,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,94,36.0,2.61,Healthy Stock,55.0,Medium
+S016,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,119,30.0,3.97,Healthy Stock,1.0,Medium
+S016,P002,Apple,Apple iPhone 2,Budget,Growth,112,28.5,3.93,Healthy Stock,2.0,Medium
+S016,P001,Apple,Apple iPhone 1,Mid-range,Growth,38,16.25,2.34,Healthy Stock,30.0,Medium
+S015,P060,Realme,Realme Realme 60,Mid-range,Growth,60,17.0,3.53,Healthy Stock,9.0,Medium
+S015,P059,Oppo,Oppo A Series 59,Mid-range,Mature,72,23.5,3.06,Healthy Stock,22.0,Medium
+S015,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,12,5.75,2.09,Healthy Stock,12.0,Medium
+S015,P056,Vivo,Vivo V Series 56,Budget,Mature,67,27.75,2.41,Healthy Stock,44.0,Medium
+S015,P055,Realme,Realme Realme 55,Flagship,Growth,15,4.5,3.33,Healthy Stock,3.0,Medium
+S015,P051,Oppo,Oppo A Series 51,Premium,Growth,46,14.0,3.29,Healthy Stock,11.0,Medium
+S015,P045,Vivo,Vivo Y Series 45,Budget,Growth,99,41.0,2.41,Healthy Stock,72.0,Medium
+S015,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,63,26.0,2.42,Healthy Stock,41.0,Medium
+S015,P043,Vivo,Vivo V Series 43,Flagship,Growth,11,3.25,3.38,Healthy Stock,2.0,Medium
+S016,P042,Motorola,Motorola Edge 42,Mid-range,New,33,13.0,2.54,Healthy Stock,23.0,Medium
+S016,P041,Vivo,Vivo V Series 41,Flagship,Growth,21,5.75,3.65,Healthy Stock,2.0,Medium
+S016,P040,Apple,Apple iPhone 40,Mid-range,Growth,43,14.5,2.97,Healthy Stock,16.0,Medium
+S016,P037,Apple,Apple iPhone 37,Mid-range,Growth,62,28.75,2.16,Healthy Stock,58.0,Medium
+S016,P036,Motorola,Motorola Moto G 36,Budget,New,93,29.0,3.21,Healthy Stock,28.0,Medium
+S016,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,33,12.0,2.75,Healthy Stock,15.0,Medium
+S016,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,21,7.25,2.9,Healthy Stock,9.0,Medium
+S016,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,41,17.25,2.38,Healthy Stock,31.0,Medium
+S016,P021,Apple,Apple iPhone 21,Mid-range,New,77,36.5,2.11,Healthy Stock,83.0,Medium
+S016,P020,Apple,Apple iPhone 20,Premium,Mature,23,10.0,2.3,Healthy Stock,17.0,Medium
+S016,P016,Motorola,Motorola Edge 16,Flagship,Growth,31,12.0,2.58,Healthy Stock,19.0,Medium
+S016,P009,Oppo,Oppo Reno 9,Budget,Growth,84,21.5,3.91,Healthy Stock,2.0,Medium
+S017,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,110,31.75,3.46,Healthy Stock,19.0,Medium
+S017,P008,Vivo,Vivo V Series 8,Premium,Growth,35,11.75,2.98,Healthy Stock,13.0,Medium
+S017,P006,Vivo,Vivo V Series 6,Mid-range,Growth,74,24.5,3.02,Healthy Stock,26.0,Medium
+S017,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,57,23.25,2.45,Healthy Stock,40.0,Medium
+S017,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,56,18.75,2.99,Healthy Stock,19.0,Medium
+S017,P001,Apple,Apple iPhone 1,Mid-range,Growth,27,10.75,2.51,Healthy Stock,18.0,Medium
+S016,P060,Realme,Realme Realme 60,Mid-range,Growth,53,17.0,3.12,Healthy Stock,16.0,Medium
+S016,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,23,6.0,3.83,Healthy Stock,1.0,Medium
+S016,P056,Vivo,Vivo V Series 56,Budget,Mature,88,28.25,3.12,Healthy Stock,25.0,Medium
+S016,P053,Motorola,Motorola Edge 53,Budget,Growth,41,17.75,2.31,Healthy Stock,33.0,Medium
+S016,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,9,2.75,3.27,Healthy Stock,2.0,Medium
+S016,P047,Realme,Realme Narzo 47,Budget,New,118,45.25,2.61,Healthy Stock,76.0,Medium
+S005,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,64,16.75,3.82,Healthy Stock,3.0,Medium
+S005,P025,Oppo,Oppo Reno 25,Mid-range,Growth,36,10.75,3.35,Healthy Stock,8.0,Medium
+S005,P024,Oppo,Oppo A Series 24,Premium,Growth,25,9.75,2.56,Healthy Stock,15.0,Medium
+S005,P023,Realme,Realme Narzo 23,Flagship,Mature,13,5.5,2.36,Healthy Stock,9.0,Medium
+S005,P021,Apple,Apple iPhone 21,Mid-range,New,94,32.75,2.87,Healthy Stock,44.0,Medium
+S005,P018,Vivo,Vivo V Series 18,Mid-range,Mature,61,27.5,2.22,Healthy Stock,49.0,Medium
+S005,P011,Oppo,Oppo Reno 11,Budget,Mature,85,31.25,2.72,Healthy Stock,40.0,Medium
+S005,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,106,40.25,2.63,Healthy Stock,61.0,Medium
+S005,P008,Vivo,Vivo V Series 8,Premium,Growth,44,14.25,3.09,Healthy Stock,14.0,Medium
+S005,P007,Vivo,Vivo Y Series 7,Mid-range,New,26,11.0,2.36,Healthy Stock,22.0,Medium
+S005,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,66,30.25,2.18,Healthy Stock,61.0,Medium
+S005,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,92,24.75,3.72,Healthy Stock,7.0,Medium
+S017,P042,Motorola,Motorola Edge 42,Mid-range,New,29,8.75,3.31,Healthy Stock,7.0,Medium
+S017,P041,Vivo,Vivo V Series 41,Flagship,Growth,12,4.0,3.0,Healthy Stock,4.0,Medium
+S017,P037,Apple,Apple iPhone 37,Mid-range,Growth,72,20.25,3.56,Healthy Stock,10.0,Medium
+S017,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,26,8.25,3.15,Healthy Stock,7.0,Medium
+S017,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,18,5.75,3.13,Healthy Stock,6.0,Medium
+S017,P028,Realme,Realme Narzo 28,Budget,Mature,77,22.75,3.38,Healthy Stock,14.0,Medium
+S017,P024,Oppo,Oppo A Series 24,Premium,Growth,30,8.5,3.53,Healthy Stock,4.0,Medium
+S017,P023,Realme,Realme Narzo 23,Flagship,Mature,13,5.0,2.6,Healthy Stock,7.0,Medium
+S017,P020,Apple,Apple iPhone 20,Premium,Mature,24,7.5,3.2,Healthy Stock,6.0,Medium
+S017,P017,Vivo,Vivo Y Series 17,Budget,Growth,90,26.25,3.43,Healthy Stock,16.0,Medium
+S017,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,61,22.0,2.77,Healthy Stock,30.0,Medium
+S018,P008,Vivo,Vivo V Series 8,Premium,Growth,42,15.0,2.8,Healthy Stock,20.0,Medium
+S018,P006,Vivo,Vivo V Series 6,Mid-range,Growth,77,34.5,2.23,Healthy Stock,67.0,Medium
+S018,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,73,33.25,2.2,Healthy Stock,66.0,Medium
+S018,P002,Apple,Apple iPhone 2,Budget,Growth,120,30.75,3.9,Healthy Stock,3.0,Medium
+S017,P060,Realme,Realme Realme 60,Mid-range,Growth,29,12.25,2.37,Healthy Stock,22.0,Medium
+S017,P054,Realme,Realme Realme 54,Budget,Growth,93,27.5,3.38,Healthy Stock,19.0,Medium
+S017,P051,Oppo,Oppo A Series 51,Premium,Growth,17,8.25,2.06,Healthy Stock,18.0,Medium
+S017,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,5,1.75,2.86,Healthy Stock,2.0,Medium
+S017,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,45,15.5,2.9,Healthy Stock,17.0,Medium
+S017,P047,Realme,Realme Narzo 47,Budget,New,103,27.0,3.81,Healthy Stock,6.0,Medium
+S005,P001,Apple,Apple iPhone 1,Mid-range,Growth,43,13.5,3.19,Healthy Stock,12.0,Medium
+S004,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,17,7.0,2.43,Healthy Stock,12.0,Medium
+S004,P055,Realme,Realme Realme 55,Flagship,Growth,13,5.75,2.26,Healthy Stock,11.0,Medium
+S004,P047,Realme,Realme Narzo 47,Budget,New,178,49.25,3.61,Healthy Stock,23.0,Medium
+S004,P043,Vivo,Vivo V Series 43,Flagship,Growth,14,3.75,3.73,Healthy Stock,1.0,Medium
+S004,P040,Apple,Apple iPhone 40,Mid-range,Growth,45,17.0,2.65,Healthy Stock,25.0,Medium
+S004,P037,Apple,Apple iPhone 37,Mid-range,Growth,122,31.5,3.87,Healthy Stock,4.0,Medium
+S004,P034,Vivo,Vivo Y Series 34,Budget,Growth,101,31.25,3.23,Healthy Stock,26.0,Medium
+S004,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,10,3.0,3.33,Healthy Stock,2.0,Medium
+S004,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,45,14.75,3.05,Healthy Stock,15.0,Medium
+S018,P043,Vivo,Vivo V Series 43,Flagship,Growth,10,3.0,3.33,Healthy Stock,2.0,Medium
+S018,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,7,3.25,2.15,Healthy Stock,6.0,Medium
+S018,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,29,8.5,3.41,Healthy Stock,6.0,Medium
+S018,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,44,13.0,3.38,Healthy Stock,9.0,Medium
+S018,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,68,21.25,3.2,Healthy Stock,17.0,Medium
+S018,P024,Oppo,Oppo A Series 24,Premium,Growth,28,11.25,2.49,Healthy Stock,19.0,Medium
+S018,P020,Apple,Apple iPhone 20,Premium,Mature,33,11.25,2.93,Healthy Stock,12.0,Medium
+S018,P016,Motorola,Motorola Edge 16,Flagship,Growth,22,10.75,2.05,Healthy Stock,23.0,Medium
+S018,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,44,18.5,2.38,Healthy Stock,30.0,Medium
+S019,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,76,31.5,2.41,Healthy Stock,55.0,Medium
+S019,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,102,37.75,2.7,Healthy Stock,49.0,Medium
+S019,P011,Oppo,Oppo Reno 11,Budget,Mature,84,31.0,2.71,Healthy Stock,40.0,Medium
+S019,P009,Oppo,Oppo Reno 9,Budget,Growth,81,26.0,3.12,Healthy Stock,25.0,Medium
+S019,P007,Vivo,Vivo Y Series 7,Mid-range,New,49,15.25,3.21,Healthy Stock,14.0,Medium
+S019,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,117,35.75,3.27,Healthy Stock,29.0,Medium
+S019,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,104,27.0,3.85,Healthy Stock,4.0,Medium
+S018,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,21,6.5,3.23,Healthy Stock,6.0,Medium
+S018,P057,Apple,Apple iPhone 57,Premium,Growth,23,6.25,3.68,Healthy Stock,2.0,Medium
+S018,P056,Vivo,Vivo V Series 56,Budget,Mature,81,31.0,2.61,Healthy Stock,43.0,Medium
+S018,P054,Realme,Realme Realme 54,Budget,Growth,109,36.0,3.03,Healthy Stock,38.0,Medium
+S018,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,51,18.5,2.76,Healthy Stock,23.0,Medium
+S018,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,93,28.0,3.32,Healthy Stock,21.0,Medium
+S004,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,50,22.25,2.25,Healthy Stock,39.0,Medium
+S004,P025,Oppo,Oppo Reno 25,Mid-range,Growth,42,12.0,3.5,Healthy Stock,7.0,Medium
+S004,P017,Vivo,Vivo Y Series 17,Budget,Growth,169,44.0,3.84,Healthy Stock,8.0,Medium
+S004,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,67,20.0,3.35,Healthy Stock,13.0,Medium
+S004,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,89,37.25,2.39,Healthy Stock,66.0,Medium
+S004,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,104,41.0,2.54,Healthy Stock,60.0,Medium
+S004,P011,Oppo,Oppo Reno 11,Budget,Mature,124,38.5,3.22,Healthy Stock,30.0,Medium
+S004,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,167,49.75,3.36,Healthy Stock,35.0,Medium
+S004,P009,Oppo,Oppo Reno 9,Budget,Growth,49,23.25,2.11,Healthy Stock,48.0,Medium
+S004,P008,Vivo,Vivo V Series 8,Premium,Growth,44,18.5,2.38,Healthy Stock,33.0,Medium
+S004,P006,Vivo,Vivo V Series 6,Mid-range,Growth,114,40.25,2.83,Healthy Stock,52.0,Medium
+S004,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,137,43.75,3.13,Healthy Stock,42.0,Medium
+S003,P060,Realme,Realme Realme 60,Mid-range,Growth,69,20.0,3.45,Healthy Stock,12.0,Medium
+S019,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,103,26.0,3.96,Healthy Stock,1.0,Medium
+S019,P042,Motorola,Motorola Edge 42,Mid-range,New,36,12.25,2.94,Healthy Stock,16.0,Medium
+S019,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,80,35.0,2.29,Healthy Stock,66.0,Medium
+S019,P037,Apple,Apple iPhone 37,Mid-range,Growth,63,28.5,2.21,Healthy Stock,56.0,Medium
+S019,P036,Motorola,Motorola Moto G 36,Budget,New,120,30.25,3.97,Healthy Stock,1.0,Medium
+S019,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,35,12.25,2.86,Healthy Stock,14.0,Medium
+S019,P028,Realme,Realme Narzo 28,Budget,Mature,112,38.75,2.89,Healthy Stock,43.0,Medium
+S019,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,58,21.0,2.76,Healthy Stock,26.0,Medium
+S019,P025,Oppo,Oppo Reno 25,Mid-range,Growth,53,13.5,3.93,Healthy Stock,1.0,Medium
+S019,P023,Realme,Realme Narzo 23,Flagship,Mature,29,7.5,3.87,Healthy Stock,1.0,Medium
+S019,P016,Motorola,Motorola Edge 16,Flagship,Growth,40,11.5,3.48,Healthy Stock,7.0,Medium
+S020,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,77,19.5,3.95,Healthy Stock,1.0,Medium
+S020,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,102,34.25,2.98,Healthy Stock,38.0,Medium
+S020,P009,Oppo,Oppo Reno 9,Budget,Growth,44,15.5,2.84,Healthy Stock,20.0,Medium
+S020,P008,Vivo,Vivo V Series 8,Premium,Growth,33,10.25,3.22,Healthy Stock,9.0,Medium
+S020,P007,Vivo,Vivo Y Series 7,Mid-range,New,23,10.25,2.24,Healthy Stock,22.0,Medium
+S020,P002,Apple,Apple iPhone 2,Budget,Growth,62,20.0,3.1,Healthy Stock,20.0,Medium
+S020,P001,Apple,Apple iPhone 1,Mid-range,Growth,41,10.5,3.9,Healthy Stock,1.0,Medium
+S019,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,16,5.75,2.78,Healthy Stock,8.0,Medium
+S019,P057,Apple,Apple iPhone 57,Premium,Growth,16,6.0,2.67,Healthy Stock,9.0,Medium
+S019,P054,Realme,Realme Realme 54,Budget,Growth,86,34.75,2.47,Healthy Stock,58.0,Medium
+S020,P045,Vivo,Vivo Y Series 45,Budget,Growth,62,26.75,2.32,Healthy Stock,50.0,Medium
+S020,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,71,19.0,3.74,Healthy Stock,5.0,Medium
+S020,P042,Motorola,Motorola Edge 42,Mid-range,New,31,9.5,3.26,Healthy Stock,8.0,Medium
+S020,P041,Vivo,Vivo V Series 41,Flagship,Growth,16,4.5,3.56,Healthy Stock,2.0,Medium
+S020,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,60,23.25,2.58,Healthy Stock,36.0,Medium
+S020,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,15,6.75,2.22,Healthy Stock,12.0,Medium
+S020,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,12,5.5,2.18,Healthy Stock,11.0,Medium
+S020,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,39,13.75,2.84,Healthy Stock,16.0,Medium
+S020,P025,Oppo,Oppo Reno 25,Mid-range,Growth,33,9.0,3.67,Healthy Stock,3.0,Medium
+S020,P024,Oppo,Oppo A Series 24,Premium,Growth,18,8.25,2.18,Healthy Stock,16.0,Medium
+S020,P023,Realme,Realme Narzo 23,Flagship,Mature,16,5.0,3.2,Healthy Stock,4.0,Medium
+S020,P021,Apple,Apple iPhone 21,Mid-range,New,81,25.0,3.24,Healthy Stock,23.0,Medium
+S020,P020,Apple,Apple iPhone 20,Premium,Mature,24,7.25,3.31,Healthy Stock,5.0,Medium
+S003,P059,Oppo,Oppo A Series 59,Mid-range,Mature,89,27.5,3.24,Healthy Stock,21.0,Medium
+S003,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,24,7.25,3.31,Healthy Stock,6.0,Medium
+S003,P056,Vivo,Vivo V Series 56,Budget,Mature,78,36.75,2.12,Healthy Stock,69.0,Medium
+S003,P053,Motorola,Motorola Edge 53,Budget,Growth,75,21.75,3.45,Healthy Stock,13.0,Medium
+S003,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,58,26.0,2.23,Healthy Stock,46.0,Medium
+S003,P047,Realme,Realme Narzo 47,Budget,New,117,50.0,2.34,Healthy Stock,100.0,Medium
+S003,P043,Vivo,Vivo V Series 43,Flagship,Growth,7,3.25,2.15,Healthy Stock,7.0,Medium
+S003,P040,Apple,Apple iPhone 40,Mid-range,Growth,38,16.75,2.27,Healthy Stock,32.0,Medium
+S003,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,81,35.25,2.3,Healthy Stock,66.0,Medium
+S003,P037,Apple,Apple iPhone 37,Mid-range,Growth,83,29.5,2.81,Healthy Stock,38.0,Medium
+S003,P036,Motorola,Motorola Moto G 36,Budget,New,80,35.25,2.27,Healthy Stock,73.0,Medium
+S021,P008,Vivo,Vivo V Series 8,Premium,Growth,48,14.5,3.31,Healthy Stock,11.0,Medium
+S021,P006,Vivo,Vivo V Series 6,Mid-range,Growth,116,35.25,3.29,Healthy Stock,28.0,Medium
+S021,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,109,37.25,2.93,Healthy Stock,44.0,Medium
+S021,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,91,26.75,3.4,Healthy Stock,16.0,Medium
+S020,P059,Oppo,Oppo A Series 59,Mid-range,Mature,53,17.0,3.12,Healthy Stock,15.0,Medium
+S020,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,13,5.0,2.6,Healthy Stock,8.0,Medium
+S020,P056,Vivo,Vivo V Series 56,Budget,Mature,75,23.75,3.16,Healthy Stock,20.0,Medium
+S020,P055,Realme,Realme Realme 55,Flagship,Growth,11,3.5,3.14,Healthy Stock,3.0,Medium
+S020,P054,Realme,Realme Realme 54,Budget,Growth,67,24.75,2.71,Healthy Stock,35.0,Medium
+S020,P051,Oppo,Oppo A Series 51,Premium,Growth,26,8.0,3.25,Healthy Stock,7.0,Medium
+S020,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,50,16.25,3.08,Healthy Stock,15.0,Medium
+S020,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,36,12.5,2.88,Healthy Stock,14.0,Medium
+S020,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,79,20.25,3.9,Healthy Stock,2.0,Medium
+S021,P042,Motorola,Motorola Edge 42,Mid-range,New,45,13.5,3.33,Healthy Stock,11.0,Medium
+S021,P041,Vivo,Vivo V Series 41,Flagship,Growth,18,6.5,2.77,Healthy Stock,9.0,Medium
+S021,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,94,34.25,2.74,Healthy Stock,47.0,Medium
+S021,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,30,8.75,3.43,Healthy Stock,6.0,Medium
+S021,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,41,20.25,2.02,Healthy Stock,40.0,Medium
+S021,P025,Oppo,Oppo Reno 25,Mid-range,Growth,32,13.0,2.46,Healthy Stock,22.0,Medium
+S021,P020,Apple,Apple iPhone 20,Premium,Mature,30,10.25,2.93,Healthy Stock,11.0,Medium
+S021,P018,Vivo,Vivo V Series 18,Mid-range,Mature,58,27.25,2.13,Healthy Stock,51.0,Medium
+S021,P017,Vivo,Vivo Y Series 17,Budget,Growth,150,40.0,3.75,Healthy Stock,11.0,Medium
+S021,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,74,32.5,2.28,Healthy Stock,62.0,Medium
+S021,P009,Oppo,Oppo Reno 9,Budget,Growth,65,20.75,3.13,Healthy Stock,20.0,Medium
+S003,P034,Vivo,Vivo Y Series 34,Budget,Growth,121,32.75,3.69,Healthy Stock,11.0,Medium
+S003,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,12,3.5,3.43,Healthy Stock,2.0,Medium
+S003,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,31,14.5,2.14,Healthy Stock,30.0,Medium
+S003,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,51,23.0,2.22,Healthy Stock,41.0,Medium
+S003,P025,Oppo,Oppo Reno 25,Mid-range,Growth,45,14.0,3.21,Healthy Stock,12.0,Medium
+S003,P023,Realme,Realme Narzo 23,Flagship,Mature,20,8.25,2.42,Healthy Stock,13.0,Medium
+S003,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,84,22.0,3.82,Healthy Stock,4.0,Medium
+S003,P021,Apple,Apple iPhone 21,Mid-range,New,150,43.0,3.49,Healthy Stock,26.0,Medium
+S003,P016,Motorola,Motorola Edge 16,Flagship,Growth,46,13.0,3.54,Healthy Stock,7.0,Medium
+S003,P011,Oppo,Oppo Reno 11,Budget,Mature,94,35.0,2.69,Healthy Stock,46.0,Medium
+S003,P006,Vivo,Vivo V Series 6,Mid-range,Growth,112,40.5,2.77,Healthy Stock,55.0,Medium
+S022,P020,Apple,Apple iPhone 20,Premium,Mature,32,10.75,2.98,Healthy Stock,11.0,Medium
+S022,P017,Vivo,Vivo Y Series 17,Budget,Growth,145,39.0,3.72,Healthy Stock,12.0,Medium
+S022,P008,Vivo,Vivo V Series 8,Premium,Growth,48,14.25,3.37,Healthy Stock,10.0,Medium
+S022,P006,Vivo,Vivo V Series 6,Mid-range,Growth,123,34.0,3.62,Healthy Stock,14.0,Medium
+S022,P004,Vivo,Vivo V Series 4,Premium,Mature,25,11.75,2.13,Healthy Stock,22.0,Medium
+S022,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,100,25.25,3.96,Healthy Stock,1.0,Medium
+S021,P057,Apple,Apple iPhone 57,Premium,Growth,20,6.5,3.08,Healthy Stock,7.0,Medium
+S021,P051,Oppo,Oppo A Series 51,Premium,Growth,40,13.5,2.96,Healthy Stock,15.0,Medium
+S021,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,86,25.25,3.41,Healthy Stock,15.0,Medium
+S021,P047,Realme,Realme Narzo 47,Budget,New,129,44.5,2.9,Healthy Stock,59.0,Medium
+S021,P043,Vivo,Vivo V Series 43,Flagship,Growth,11,3.25,3.38,Healthy Stock,2.0,Medium
+S023,P001,Apple,Apple iPhone 1,Mid-range,Growth,32,14.0,2.29,Healthy Stock,26.0,Medium
+S022,P060,Realme,Realme Realme 60,Mid-range,Growth,61,17.25,3.54,Healthy Stock,9.0,Medium
+S022,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,14,6.5,2.15,Healthy Stock,13.0,Medium
+S022,P057,Apple,Apple iPhone 57,Premium,Growth,12,5.75,2.09,Healthy Stock,12.0,Medium
+S022,P056,Vivo,Vivo V Series 56,Budget,Mature,90,30.5,2.95,Healthy Stock,32.0,Medium
+S022,P055,Realme,Realme Realme 55,Flagship,Growth,13,4.5,2.89,Healthy Stock,6.0,Medium
+S022,P054,Realme,Realme Realme 54,Budget,Growth,114,35.25,3.23,Healthy Stock,30.0,Medium
+S022,P045,Vivo,Vivo Y Series 45,Budget,Growth,126,41.75,3.02,Healthy Stock,45.0,Medium
+S022,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,72,26.75,2.69,Healthy Stock,35.0,Medium
+S022,P041,Vivo,Vivo V Series 41,Flagship,Growth,18,5.75,3.13,Healthy Stock,6.0,Medium
+S022,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,34,12.0,2.83,Healthy Stock,14.0,Medium
+S022,P023,Realme,Realme Narzo 23,Flagship,Mature,18,6.5,2.77,Healthy Stock,8.0,Medium
+S022,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,62,19.75,3.14,Healthy Stock,19.0,Medium
+S022,P021,Apple,Apple iPhone 21,Mid-range,New,92,36.0,2.56,Healthy Stock,62.0,Medium
+S003,P004,Vivo,Vivo V Series 4,Premium,Mature,53,14.25,3.72,Healthy Stock,4.0,Medium
+S003,P002,Apple,Apple iPhone 2,Budget,Growth,123,32.5,3.78,Healthy Stock,8.0,Medium
+S002,P057,Apple,Apple iPhone 57,Premium,Growth,18,7.0,2.57,Healthy Stock,11.0,Medium
+S002,P054,Realme,Realme Realme 54,Budget,Growth,94,45.5,2.07,Healthy Stock,97.0,Medium
+S002,P053,Motorola,Motorola Edge 53,Budget,Growth,75,20.75,3.61,Healthy Stock,9.0,Medium
+S002,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,95,28.0,3.39,Healthy Stock,17.0,Medium
+S002,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,71,21.5,3.3,Healthy Stock,15.0,Medium
+S002,P045,Vivo,Vivo Y Series 45,Budget,Growth,109,44.0,2.48,Healthy Stock,74.0,Medium
+S002,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,110,29.25,3.76,Healthy Stock,7.0,Medium
+S002,P036,Motorola,Motorola Moto G 36,Budget,New,117,38.5,3.04,Healthy Stock,44.0,Medium
+S002,P034,Vivo,Vivo Y Series 34,Budget,Growth,102,31.75,3.21,Healthy Stock,28.0,Medium
+S023,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,96,30.0,3.2,Healthy Stock,26.0,Medium
+S023,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,33,10.0,3.3,Healthy Stock,7.0,Medium
+S023,P034,Vivo,Vivo Y Series 34,Budget,Growth,99,25.25,3.92,Healthy Stock,2.0,Medium
+S023,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,14,6.5,2.15,Healthy Stock,13.0,Medium
+S023,P028,Realme,Realme Narzo 28,Budget,Mature,76,32.5,2.34,Healthy Stock,54.0,Medium
+S023,P021,Apple,Apple iPhone 21,Mid-range,New,100,33.75,2.96,Healthy Stock,42.0,Medium
+S023,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,75,25.0,3.0,Healthy Stock,28.0,Medium
+S023,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,109,38.75,2.81,Healthy Stock,51.0,Medium
+S024,P006,Vivo,Vivo V Series 6,Mid-range,Growth,70,30.75,2.28,Healthy Stock,58.0,Medium
+S024,P004,Vivo,Vivo V Series 4,Premium,Mature,31,10.25,3.02,Healthy Stock,10.0,Medium
+S024,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,70,23.25,3.01,Healthy Stock,23.0,Medium
+S024,P002,Apple,Apple iPhone 2,Budget,Growth,85,27.5,3.09,Healthy Stock,28.0,Medium
+S024,P001,Apple,Apple iPhone 1,Mid-range,Growth,47,14.75,3.19,Healthy Stock,13.0,Medium
+S023,P054,Realme,Realme Realme 54,Budget,Growth,114,31.0,3.68,Healthy Stock,11.0,Medium
+S023,P053,Motorola,Motorola Edge 53,Budget,Growth,60,18.0,3.33,Healthy Stock,13.0,Medium
+S023,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,74,20.0,3.7,Healthy Stock,6.0,Medium
+S023,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,72,24.25,2.97,Healthy Stock,28.0,Medium
+S023,P045,Vivo,Vivo Y Series 45,Budget,Growth,130,37.0,3.51,Healthy Stock,20.0,Medium
+S023,P041,Vivo,Vivo V Series 41,Flagship,Growth,12,5.5,2.18,Healthy Stock,11.0,Medium
+S002,P028,Realme,Realme Narzo 28,Budget,Mature,143,39.25,3.64,Healthy Stock,14.0,Medium
+S002,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,50,22.0,2.27,Healthy Stock,38.0,Medium
+S002,P025,Oppo,Oppo Reno 25,Mid-range,Growth,43,13.75,3.13,Healthy Stock,13.0,Medium
+S002,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,51,20.75,2.46,Healthy Stock,35.0,Medium
+S002,P021,Apple,Apple iPhone 21,Mid-range,New,157,40.25,3.9,Healthy Stock,5.0,Medium
+S002,P020,Apple,Apple iPhone 20,Premium,Mature,26,10.75,2.42,Healthy Stock,17.0,Medium
+S002,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,84,23.25,3.61,Healthy Stock,9.0,Medium
+S002,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,155,39.5,3.92,Healthy Stock,3.0,Medium
+S002,P009,Oppo,Oppo Reno 9,Budget,Growth,71,22.75,3.12,Healthy Stock,22.0,Medium
+S002,P004,Vivo,Vivo V Series 4,Premium,Mature,41,14.75,2.78,Healthy Stock,18.0,Medium
+S002,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,71,31.5,2.25,Healthy Stock,55.0,Medium
+S001,P060,Realme,Realme Realme 60,Mid-range,Growth,53,21.25,2.49,Healthy Stock,35.0,Medium
+S024,P037,Apple,Apple iPhone 37,Mid-range,Growth,86,21.75,3.95,Healthy Stock,1.0,Medium
+S024,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,38,10.0,3.8,Healthy Stock,2.0,Medium
+S024,P034,Vivo,Vivo Y Series 34,Budget,Growth,90,25.0,3.6,Healthy Stock,11.0,Medium
+S024,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,27,11.5,2.35,Healthy Stock,21.0,Medium
+S024,P025,Oppo,Oppo Reno 25,Mid-range,Growth,37,11.5,3.22,Healthy Stock,10.0,Medium
+S024,P021,Apple,Apple iPhone 21,Mid-range,New,61,27.5,2.22,Healthy Stock,59.0,Medium
+S024,P017,Vivo,Vivo Y Series 17,Budget,Growth,130,37.75,3.44,Healthy Stock,23.0,Medium
+S024,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,117,41.75,2.8,Healthy Stock,55.0,Medium
+S024,P007,Vivo,Vivo Y Series 7,Mid-range,New,31,11.25,2.76,Healthy Stock,17.0,Medium
+S024,P059,Oppo,Oppo A Series 59,Mid-range,Mature,51,21.5,2.37,Healthy Stock,35.0,Medium
+S024,P057,Apple,Apple iPhone 57,Premium,Growth,17,5.75,2.96,Healthy Stock,7.0,Medium
+S024,P055,Realme,Realme Realme 55,Flagship,Growth,14,4.75,2.95,Healthy Stock,6.0,Medium
+S024,P054,Realme,Realme Realme 54,Budget,Growth,89,29.25,3.04,Healthy Stock,31.0,Medium
+S024,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,9,2.5,3.6,Healthy Stock,1.0,Medium
+S024,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,66,17.25,3.83,Healthy Stock,3.0,Medium
+S024,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,70,23.75,2.95,Healthy Stock,28.0,Medium
+S024,P045,Vivo,Vivo Y Series 45,Budget,Growth,127,34.25,3.71,Healthy Stock,11.0,Medium
+S024,P043,Vivo,Vivo V Series 43,Flagship,Growth,6,2.75,2.18,Healthy Stock,6.0,Medium
+S024,P042,Motorola,Motorola Edge 42,Mid-range,New,40,10.25,3.9,Healthy Stock,1.0,Medium
+S024,P041,Vivo,Vivo V Series 41,Flagship,Growth,16,5.5,2.91,Healthy Stock,7.0,Medium
+S024,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,77,29.5,2.61,Healthy Stock,45.0,Medium
+S025,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,8,2.5,3.2,Healthy Stock,2.0,Medium
+S025,P024,Oppo,Oppo A Series 24,Premium,Growth,35,10.0,3.5,Healthy Stock,6.0,Medium
+S025,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,61,19.75,3.09,Healthy Stock,20.0,Medium
+S025,P021,Apple,Apple iPhone 21,Mid-range,New,99,36.75,2.69,Healthy Stock,58.0,Medium
+S025,P020,Apple,Apple iPhone 20,Premium,Mature,24,8.75,2.74,Healthy Stock,11.0,Medium
+S025,P017,Vivo,Vivo Y Series 17,Budget,Growth,79,36.5,2.16,Healthy Stock,74.0,Medium
+S025,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,80,38.75,2.06,Healthy Stock,75.0,Medium
+S025,P011,Oppo,Oppo Reno 11,Budget,Mature,114,32.5,3.51,Healthy Stock,16.0,Medium
+S025,P006,Vivo,Vivo V Series 6,Mid-range,Growth,96,34.0,2.82,Healthy Stock,44.0,Medium
+S025,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,110,38.0,2.89,Healthy Stock,46.0,Medium
+S001,P059,Oppo,Oppo A Series 59,Mid-range,Mature,93,27.25,3.41,Healthy Stock,16.0,Medium
+S001,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,19,8.0,2.38,Healthy Stock,14.0,Medium
+S001,P057,Apple,Apple iPhone 57,Premium,Growth,27,7.25,3.72,Healthy Stock,2.0,Medium
+S001,P051,Oppo,Oppo A Series 51,Premium,Growth,41,14.0,2.93,Healthy Stock,16.0,Medium
+S001,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,69,20.5,3.37,Healthy Stock,13.0,Medium
+S001,P047,Realme,Realme Narzo 47,Budget,New,141,46.5,3.03,Healthy Stock,54.0,Medium
+S001,P040,Apple,Apple iPhone 40,Mid-range,Growth,30,14.25,2.11,Healthy Stock,30.0,Medium
+S001,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,117,40.0,2.92,Healthy Stock,47.0,Medium
+S001,P036,Motorola,Motorola Moto G 36,Budget,New,89,34.0,2.62,Healthy Stock,56.0,Medium
+S001,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,29,8.5,3.41,Healthy Stock,6.0,Medium
+S001,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,36,12.75,2.82,Healthy Stock,16.0,Medium
+S001,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,79,31.25,2.53,Healthy Stock,46.0,Medium

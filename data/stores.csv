@@ -1,0 +1,26 @@
+store_id,store_name,city,location_type,footfall,income_level,store_size,demand_multiplier
+S001,MobiMart Jayanagar,Bangalore,Premium,High,High,Large,1.3
+S002,MobiMart Indiranagar,Bangalore,Premium,High,High,Large,1.3
+S003,MobiMart Koramangala,Bangalore,Premium,High,High,Large,1.3
+S004,MobiMart Whitefield,Bangalore,Premium,High,High,Large,1.3
+S005,MobiMart Malleshwaram,Bangalore,Urban,Medium,Medium,Small,1.0
+S006,MobiMart Rajajinagar,Bangalore,Urban,High,Medium,Large,1.15
+S007,MobiMart Electronic City,Bangalore,Urban,High,Medium,Large,1.15
+S008,MobiMart Yelahanka,Bangalore,Suburban,Medium,Medium,Small,1.0
+S009,MobiMart Mysore Central,Mysore,Urban,High,Medium,Large,1.15
+S010,MobiMart Mysore South,Mysore,Urban,Medium,Medium,Small,1.0
+S011,MobiMart Mysore East,Mysore,Suburban,Medium,Medium,Small,1.0
+S012,MobiMart Hubli Central,Hubli,Urban,High,Medium,Large,1.15
+S013,MobiMart Hubli North,Hubli,Urban,Medium,Medium,Small,1.0
+S014,MobiMart Hubli Market,Hubli,Budget,High,Low,Medium,1.15
+S015,MobiMart Tumkur Central,Tumkur,Urban,High,Medium,Large,1.15
+S016,MobiMart Tumkur Market,Tumkur,Budget,High,Low,Medium,1.15
+S017,MobiMart Tumkur North,Tumkur,Suburban,Medium,Low,Small,0.8
+S018,MobiMart Davangere Central,Davangere,Urban,High,Medium,Large,1.15
+S019,MobiMart Davangere Market,Davangere,Budget,High,Low,Medium,1.15
+S020,MobiMart Davangere East,Davangere,Budget,Medium,Low,Small,0.8
+S021,MobiMart Mangalore Central,Mangalore,Urban,High,Medium,Large,1.15
+S022,MobiMart Belgaum Central,Belgaum,Urban,High,Medium,Large,1.15
+S023,MobiMart Hassan Central,Hassan,Urban,Medium,Medium,Small,1.0
+S024,MobiMart Shivamogga Central,Shivamogga,Urban,Medium,Medium,Small,1.0
+S025,MobiMart Kolar Market,Kolar,Budget,High,Low,Medium,1.15

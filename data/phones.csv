@@ -1,0 +1,61 @@
+phone_id,brand,model_name,category,price,unit_cost,launch_date,lifecycle_stage,base_weekly_demand,successor_launch_risk
+P001,Apple,Apple iPhone 1,Mid-range,19012,16079.23,2026-01-13,Growth,10,Low
+P002,Apple,Apple iPhone 2,Budget,7535,6146.27,2026-01-18,Growth,19,Low
+P003,Samsung,Samsung Galaxy S 3,Budget,14928,12067.75,2025-06-26,Mature,19,Medium
+P004,Vivo,Vivo V Series 4,Premium,35231,27695.91,2025-06-23,Mature,9,Medium
+P005,OnePlus,OnePlus OnePlus 5,Budget,12224,10514.77,2026-05-22,Growth,23,Low
+P006,Vivo,Vivo V Series 6,Mid-range,23785,19009.2,2026-04-24,Growth,22,Low
+P007,Vivo,Vivo Y Series 7,Mid-range,26543,22189.0,2026-06-19,New,8,Low
+P008,Vivo,Vivo V Series 8,Premium,58392,45904.09,2026-05-18,Growth,10,Low
+P009,Oppo,Oppo Reno 9,Budget,9432,7820.89,2025-11-29,Growth,14,Low
+P010,Xiaomi,Xiaomi Redmi Note 10,Budget,12216,9510.77,2025-11-26,Growth,29,Low
+P011,Oppo,Oppo Reno 11,Budget,6525,5120.86,2025-10-10,Mature,24,Medium
+P012,OnePlus,OnePlus OnePlus 12,Budget,14179,10897.6,2025-07-20,Mature,26,Medium
+P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,23830,19683.49,2025-12-03,Growth,19,Low
+P014,Realme,Realme Realme 14,Budget,8266,6297.19,2025-03-26,End-of-Life,27,High
+P015,Samsung,Samsung Galaxy A 15,Budget,8621,6896.97,2025-06-23,Mature,14,Medium
+P016,Motorola,Motorola Edge 16,Flagship,61504,53202.34,2026-05-04,Growth,7,Low
+P017,Vivo,Vivo Y Series 17,Budget,13123,9847.79,2026-03-21,Growth,26,Low
+P018,Vivo,Vivo V Series 18,Mid-range,16743,13947.98,2025-10-28,Mature,21,Medium
+P019,OnePlus,OnePlus Nord 19,Budget,8646,7033.68,2026-08-29,New,22,Low
+P020,Apple,Apple iPhone 20,Premium,57252,43370.12,2025-10-19,Mature,7,Medium
+P021,Apple,Apple iPhone 21,Mid-range,28369,23241.35,2026-06-20,New,20,Low
+P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,24007,19652.07,2026-03-13,Growth,12,Low
+P023,Realme,Realme Narzo 23,Flagship,86365,75946.74,2025-10-14,Mature,5,Medium
+P024,Oppo,Oppo A Series 24,Premium,44794,34903.96,2026-04-28,Growth,7,Low
+P025,Oppo,Oppo Reno 25,Mid-range,18770,14250.73,2026-01-16,Growth,8,Low
+P026,Samsung,Samsung Galaxy A 26,Budget,6514,5320.9,2025-09-25,Mature,14,Medium
+P027,Vivo,Vivo Y Series 27,Budget,8167,6958.29,2025-05-02,End-of-Life,19,High
+P028,Realme,Realme Narzo 28,Budget,13062,10494.58,2025-09-01,Mature,25,Medium
+P029,Samsung,Samsung Galaxy S 29,Mid-range,25587,20529.49,2026-05-21,Growth,8,Low
+P030,Oppo,Oppo Reno 30,Budget,9116,7336.96,2025-05-27,End-of-Life,16,High
+P031,Vivo,Vivo Y Series 31,Budget,7235,5518.34,2025-06-02,End-of-Life,29,High
+P032,Samsung,Samsung Galaxy A 32,Flagship,90982,73980.5,2026-03-12,Growth,5,Low
+P033,OnePlus,OnePlus OnePlus 33,Flagship,81579,71633.72,2025-08-06,Mature,2,Medium
+P034,Vivo,Vivo Y Series 34,Budget,13973,11018.72,2026-03-24,Growth,18,Low
+P035,Samsung,Samsung Galaxy S 35,Mid-range,15998,12102.78,2025-10-12,Mature,8,Medium
+P036,Motorola,Motorola Moto G 36,Budget,14320,10867.56,2026-06-08,New,17,Low
+P037,Apple,Apple iPhone 37,Mid-range,29586,24476.13,2025-12-20,Growth,17,Low
+P038,Apple,Apple iPhone 38,Mid-range,24260,21142.88,2025-03-12,End-of-Life,13,High
+P039,OnePlus,OnePlus OnePlus 39,Budget,12484,10105.04,2026-04-17,Growth,21,Low
+P040,Apple,Apple iPhone 40,Mid-range,24224,19861.08,2026-05-19,Growth,9,Low
+P041,Vivo,Vivo V Series 41,Flagship,69016,54318.93,2025-12-22,Growth,4,Low
+P042,Motorola,Motorola Edge 42,Mid-range,28223,24165.2,2026-08-21,New,18,Low
+P043,Vivo,Vivo V Series 43,Flagship,77601,67176.29,2025-12-02,Growth,2,Low
+P044,Xiaomi,Xiaomi Redmi 44,Budget,9450,7932.09,2025-09-12,Mature,18,Medium
+P045,Vivo,Vivo Y Series 45,Budget,6832,5860.59,2026-05-27,Growth,25,Low
+P046,Samsung,Samsung Galaxy A 46,Budget,8143,6891.91,2025-12-04,Growth,17,Low
+P047,Realme,Realme Narzo 47,Budget,8442,6970.78,2026-07-24,New,23,Low
+P048,Xiaomi,Xiaomi Redmi 48,Budget,11050,9578.81,2025-08-21,Mature,13,Medium
+P049,OnePlus,OnePlus Nord 49,Mid-range,20794,17621.5,2025-07-09,Mature,17,Medium
+P050,OnePlus,OnePlus Nord 50,Flagship,83206,64344.6,2025-07-03,Mature,2,Medium
+P051,Oppo,Oppo A Series 51,Premium,58313,44941.58,2025-12-18,Growth,8,Low
+P052,Apple,Apple iPhone 52,Premium,58134,45108.76,2025-05-05,End-of-Life,7,High
+P053,Motorola,Motorola Edge 53,Budget,9728,8130.7,2026-01-13,Growth,12,Low
+P054,Realme,Realme Realme 54,Budget,7137,5947.92,2025-11-17,Growth,23,Low
+P055,Realme,Realme Realme 55,Flagship,75118,62008.16,2025-12-05,Growth,3,Low
+P056,Vivo,Vivo V Series 56,Budget,13119,10583.51,2025-09-10,Mature,22,Medium
+P057,Apple,Apple iPhone 57,Premium,36228,30509.12,2025-12-12,Growth,4,Low
+P058,Samsung,Samsung Galaxy S 58,Flagship,130575,105252.42,2026-02-09,Growth,4,Low
+P059,Oppo,Oppo A Series 59,Mid-range,17041,13465.92,2025-10-26,Mature,16,Medium
+P060,Realme,Realme Realme 60,Mid-range,19844,15967.63,2026-04-21,Growth,11,Low

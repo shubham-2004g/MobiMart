@@ -1,0 +1,755 @@
+store_id,phone_id,brand,model_name,category,lifecycle_stage,current_stock,avg_weekly_demand,weeks_of_stock,priority,final_replenishment,unit_cost,allocation_cost,allocation_reason
+S001,P002,Apple,Apple iPhone 2,Budget,Growth,44,33.25,1.32,High,98.0,6146.27,602334.46,Low stock; High weekly demand; Growth-stage product
+S001,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,6,3.5,1.71,High,8.0,71633.72,573069.76,Low stock; Low weekly demand; Stable demand product
+S001,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,20,12.5,1.6,High,30.0,12102.78,363083.4,Low stock; Moderate weekly demand; Stable demand product
+S001,P041,Vivo,Vivo V Series 41,Flagship,Growth,11,7.0,1.57,High,19.0,54318.93,1032059.67,Low stock; Low weekly demand; Growth-stage product
+S001,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,5,2.75,1.82,High,6.0,64344.6,386067.6,Low stock; Low weekly demand; Stable demand product
+S001,P055,Realme,Realme Realme 55,Flagship,Growth,8,5.5,1.45,High,15.0,62008.16,930122.4,Low stock; Low weekly demand; Growth-stage product
+S025,P001,Apple,Apple iPhone 1,Mid-range,Growth,28,16.25,1.72,High,41.0,16079.23,659248.43,Low stock; Moderate weekly demand; Growth-stage product
+S025,P004,Vivo,Vivo V Series 4,Premium,Mature,24,13.0,1.85,High,28.0,27695.91,775485.48,Low stock; Moderate weekly demand; Stable demand product
+S025,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,56,30.25,1.85,High,72.0,19683.49,1417211.28,Low stock; High weekly demand; Growth-stage product
+S025,P016,Motorola,Motorola Edge 16,Flagship,Growth,14,10.5,1.33,High,31.0,53202.34,1649272.54,Low stock; Moderate weekly demand; Growth-stage product
+S025,P025,Oppo,Oppo Reno 25,Mid-range,Growth,17,12.5,1.36,High,36.0,14250.73,513026.28,Low stock; Moderate weekly demand; Growth-stage product
+S025,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,19,13.25,1.43,High,37.0,20529.49,759591.13,Low stock; Moderate weekly demand; Growth-stage product
+S024,P040,Apple,Apple iPhone 40,Mid-range,Growth,15,12.5,1.2,High,38.0,19861.08,754721.04,Low stock; Moderate weekly demand; Growth-stage product
+S024,P051,Oppo,Oppo A Series 51,Premium,Growth,13,10.0,1.3,High,30.0,44941.58,1348247.4,Low stock; Moderate weekly demand; Growth-stage product
+S024,P053,Motorola,Motorola Edge 53,Budget,Growth,23,16.25,1.42,High,46.0,8130.7,374012.2,Low stock; Moderate weekly demand; Growth-stage product
+S024,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,9,5.75,1.57,High,15.0,105252.42,1578786.3,Low stock; Low weekly demand; Growth-stage product
+S024,P008,Vivo,Vivo V Series 8,Premium,Growth,22,13.0,1.69,High,33.0,45904.09,1514834.97,Low stock; Moderate weekly demand; Growth-stage product
+S024,P011,Oppo,Oppo Reno 11,Budget,Mature,58,30.75,1.89,High,65.0,5120.86,332855.9,Low stock; High weekly demand; Stable demand product
+S024,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,46,33.25,1.38,High,87.0,10897.6,948091.2,Low stock; High weekly demand; Stable demand product
+S024,P020,Apple,Apple iPhone 20,Premium,Mature,11,8.75,1.26,High,24.0,43370.12,1040882.88,Low stock; Low weekly demand; Stable demand product
+S024,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,34,17.5,1.94,High,40.0,19652.07,786082.8,Low stock; Moderate weekly demand; Growth-stage product
+S024,P028,Realme,Realme Narzo 28,Budget,Mature,57,31.75,1.8,High,70.0,10494.58,734620.6,Low stock; High weekly demand; Stable demand product
+S024,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,11,7.5,1.47,High,21.0,73980.5,1553590.5,Low stock; Low weekly demand; Growth-stage product
+S002,P006,Vivo,Vivo V Series 6,Mid-range,Growth,66,44.75,1.47,High,124.0,19009.2,2357140.8,Low stock; High weekly demand; Growth-stage product
+S002,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,81,53.25,1.52,High,145.0,9510.77,1379061.65,Low stock; High weekly demand; Growth-stage product
+S002,P018,Vivo,Vivo V Series 18,Mid-range,Mature,63,33.5,1.88,High,71.0,13947.98,990306.58,Low stock; High weekly demand; Stable demand product
+S002,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,23,14.25,1.61,High,37.0,20529.49,759591.13,Low stock; Moderate weekly demand; Growth-stage product
+S023,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,32,22.0,1.45,High,56.0,7932.09,444197.04,Low stock; Moderate weekly demand; Stable demand product
+S023,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,4,2.5,1.6,High,6.0,64344.6,386067.6,Low stock; Low weekly demand; Stable demand product
+S023,P051,Oppo,Oppo A Series 51,Premium,Growth,18,11.0,1.64,High,29.0,44941.58,1303305.82,Low stock; Moderate weekly demand; Growth-stage product
+S023,P056,Vivo,Vivo V Series 56,Budget,Mature,48,29.25,1.64,High,69.0,10583.51,730262.19,Low stock; High weekly demand; Stable demand product
+S024,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,51,32.25,1.58,High,86.0,10514.77,904270.22,Low stock; High weekly demand; Growth-stage product
+S023,P002,Apple,Apple iPhone 2,Budget,Growth,49,26.25,1.87,High,62.0,6146.27,381068.74,Low stock; High weekly demand; Growth-stage product
+S023,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,37,23.25,1.59,High,56.0,12067.75,675794.0,Low stock; Moderate weekly demand; Stable demand product
+S023,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,51,30.0,1.7,High,76.0,10514.77,799122.52,Low stock; High weekly demand; Growth-stage product
+S023,P009,Oppo,Oppo Reno 9,Budget,Growth,28,20.25,1.38,High,58.0,7820.89,453611.62,Low stock; Moderate weekly demand; Growth-stage product
+S023,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,57,31.0,1.84,High,67.0,10897.6,730139.2,Low stock; High weekly demand; Stable demand product
+S023,P018,Vivo,Vivo V Series 18,Mid-range,Mature,50,25.0,2.0,High,50.0,13947.98,697399.0,Low stock; High weekly demand; Stable demand product
+S023,P020,Apple,Apple iPhone 20,Premium,Mature,11,8.0,1.38,High,21.0,43370.12,910772.52,Low stock; Low weekly demand; Stable demand product
+S023,P040,Apple,Apple iPhone 40,Mid-range,Growth,24,12.25,1.96,High,28.0,19861.08,556110.24,Low stock; Moderate weekly demand; Growth-stage product
+S002,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,21,13.75,1.53,High,34.0,12102.78,411494.52,Low stock; Moderate weekly demand; Stable demand product
+S002,P041,Vivo,Vivo V Series 41,Flagship,Growth,8,6.75,1.19,High,21.0,54318.93,1140697.53,Low stock; Low weekly demand; Growth-stage product
+S002,P047,Realme,Realme Narzo 47,Budget,New,78,45.0,1.73,High,122.0,6970.78,850435.16,Low stock; High weekly demand; New product with higher buffer
+S002,P060,Realme,Realme Realme 60,Mid-range,Growth,36,18.75,1.92,High,43.0,15967.63,686608.09,Low stock; Moderate weekly demand; Growth-stage product
+S003,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,44,36.5,1.21,High,112.0,10514.77,1177654.24,Low stock; High weekly demand; Growth-stage product
+S022,P028,Realme,Realme Narzo 28,Budget,Mature,63,38.0,1.66,High,89.0,10494.58,934017.62,Low stock; High weekly demand; Stable demand product
+S022,P037,Apple,Apple iPhone 37,Mid-range,Growth,52,27.5,1.89,High,64.0,24476.13,1566472.32,Low stock; High weekly demand; Growth-stage product
+S021,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,26,16.75,1.55,High,41.0,9578.81,392731.21,Low stock; Moderate weekly demand; Stable demand product
+S021,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,3,2.5,1.2,High,7.0,64344.6,450412.2,Low stock; Low weekly demand; Stable demand product
+S021,P055,Realme,Realme Realme 55,Flagship,Growth,7,4.25,1.65,High,11.0,62008.16,682089.76,Low stock; Low weekly demand; Growth-stage product
+S022,P001,Apple,Apple iPhone 1,Mid-range,Growth,21,15.0,1.4,High,43.0,16079.23,691406.89,Low stock; Moderate weekly demand; Growth-stage product
+S022,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,57,35.75,1.59,High,86.0,10897.6,937193.6,Low stock; High weekly demand; Stable demand product
+S003,P007,Vivo,Vivo Y Series 7,Mid-range,New,22,16.75,1.31,High,54.0,22189.0,1198206.0,Low stock; Moderate weekly demand; New product with higher buffer
+S003,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,63,42.5,1.48,High,107.0,10897.6,1166043.2,Low stock; High weekly demand; Stable demand product
+S003,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,33,20.25,1.63,High,48.0,6896.97,331054.56,Low stock; Moderate weekly demand; Stable demand product
+S003,P017,Vivo,Vivo Y Series 17,Budget,Growth,66,42.75,1.54,High,116.0,9847.79,1142343.64,Low stock; High weekly demand; Growth-stage product
+S003,P020,Apple,Apple iPhone 20,Premium,Mature,20,11.25,1.78,High,25.0,43370.12,1084253.0,Low stock; Moderate weekly demand; Stable demand product
+S021,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,74,47.0,1.57,High,125.0,9510.77,1188846.25,Low stock; High weekly demand; Growth-stage product
+S021,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,29,18.5,1.57,High,45.0,6896.97,310363.65,Low stock; Moderate weekly demand; Stable demand product
+S021,P023,Realme,Realme Narzo 23,Flagship,Mature,13,6.75,1.93,High,14.0,75946.74,1063254.36,Low stock; Low weekly demand; Stable demand product
+S021,P024,Oppo,Oppo A Series 24,Premium,Growth,19,11.5,1.65,High,30.0,34903.96,1047118.8,Low stock; Moderate weekly demand; Growth-stage product
+S021,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,20,12.75,1.57,High,34.0,20529.49,698002.66,Low stock; Moderate weekly demand; Growth-stage product
+S020,P053,Motorola,Motorola Edge 53,Budget,Growth,20,12.75,1.57,High,34.0,8130.7,276443.8,Low stock; Moderate weekly demand; Growth-stage product
+S021,P001,Apple,Apple iPhone 1,Mid-range,Growth,28,14.0,2.0,High,31.0,16079.23,498456.13,Low stock; Moderate weekly demand; Growth-stage product
+S021,P007,Vivo,Vivo Y Series 7,Mid-range,New,25,14.75,1.69,High,41.0,22189.0,909749.0,Low stock; Moderate weekly demand; New product with higher buffer
+S003,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,22,12.25,1.8,High,27.0,12102.78,326775.06,Low stock; Moderate weekly demand; Stable demand product
+S003,P041,Vivo,Vivo V Series 41,Flagship,Growth,12,7.5,1.6,High,20.0,54318.93,1086378.6,Low stock; Low weekly demand; Growth-stage product
+S003,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,48,31.25,1.54,High,85.0,6891.91,585812.35,Low stock; High weekly demand; Growth-stage product
+S003,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,6,3.25,1.85,High,7.0,64344.6,450412.2,Low stock; Low weekly demand; Stable demand product
+S003,P057,Apple,Apple iPhone 57,Premium,Growth,12,7.0,1.71,High,18.0,30509.12,549164.16,Low stock; Low weekly demand; Growth-stage product
+S020,P034,Vivo,Vivo Y Series 34,Budget,Growth,29,19.5,1.49,High,54.0,11018.72,595010.88,Low stock; Moderate weekly demand; Growth-stage product
+S020,P040,Apple,Apple iPhone 40,Mid-range,Growth,17,9.75,1.74,High,24.0,19861.08,476665.92,Low stock; Low weekly demand; Growth-stage product
+S020,P043,Vivo,Vivo V Series 43,Flagship,Growth,5,2.5,2.0,High,6.0,67176.29,403057.74,Low stock; Low weekly demand; Growth-stage product
+S019,P055,Realme,Realme Realme 55,Flagship,Growth,10,5.0,2.0,High,11.0,62008.16,682089.76,Low stock; Low weekly demand; Growth-stage product
+S019,P059,Oppo,Oppo A Series 59,Mid-range,Mature,31,25.25,1.23,High,70.0,13465.92,942614.4,Low stock; High weekly demand; Stable demand product
+S020,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,37,19.75,1.87,High,42.0,12067.75,506845.5,Low stock; Moderate weekly demand; Stable demand product
+S020,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,31,23.25,1.33,High,68.0,10514.77,715004.36,Low stock; Moderate weekly demand; Growth-stage product
+S020,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,21,14.75,1.42,High,38.0,6896.97,262084.86,Low stock; Moderate weekly demand; Stable demand product
+S020,P016,Motorola,Motorola Edge 16,Flagship,Growth,17,8.75,1.94,High,20.0,53202.34,1064046.8,Low stock; Low weekly demand; Growth-stage product
+S019,P017,Vivo,Vivo Y Series 17,Budget,Growth,68,41.75,1.63,High,109.0,9847.79,1073409.11,Low stock; High weekly demand; Growth-stage product
+S019,P018,Vivo,Vivo V Series 18,Mid-range,Mature,50,31.25,1.6,High,75.0,13947.98,1046098.5,Low stock; High weekly demand; Stable demand product
+S019,P020,Apple,Apple iPhone 20,Premium,Mature,16,9.75,1.64,High,23.0,43370.12,997512.76,Low stock; Low weekly demand; Stable demand product
+S019,P040,Apple,Apple iPhone 40,Mid-range,Growth,24,14.0,1.71,High,35.0,19861.08,695137.8,Low stock; Moderate weekly demand; Growth-stage product
+S019,P051,Oppo,Oppo A Series 51,Premium,Growth,16,12.0,1.33,High,35.0,44941.58,1572955.3,Low stock; Moderate weekly demand; Growth-stage product
+S004,P004,Vivo,Vivo V Series 4,Premium,Mature,25,15.0,1.67,High,35.0,27695.91,969356.85,Low stock; Moderate weekly demand; Stable demand product
+S004,P018,Vivo,Vivo V Series 18,Mid-range,Mature,45,31.5,1.43,High,81.0,13947.98,1129786.38,Low stock; High weekly demand; Stable demand product
+S004,P024,Oppo,Oppo A Series 24,Premium,Growth,25,12.5,2.0,High,28.0,34903.96,977310.88,Low stock; Moderate weekly demand; Growth-stage product
+S018,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,42,22.0,1.91,High,46.0,17621.5,810589.0,Low stock; Moderate weekly demand; Stable demand product
+S018,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,5,2.75,1.82,High,6.0,64344.6,386067.6,Low stock; Low weekly demand; Stable demand product
+S018,P060,Realme,Realme Realme 60,Mid-range,Growth,28,16.25,1.72,High,41.0,15967.63,654672.83,Low stock; Moderate weekly demand; Growth-stage product
+S018,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,64,33.75,1.9,High,78.0,19683.49,1535312.22,Low stock; High weekly demand; Growth-stage product
+S018,P018,Vivo,Vivo V Series 18,Mid-range,Mature,38,29.0,1.31,High,78.0,13947.98,1087942.44,Low stock; High weekly demand; Stable demand product
+S018,P023,Realme,Realme Narzo 23,Flagship,Mature,9,7.25,1.24,High,20.0,75946.74,1518934.8,Low stock; Low weekly demand; Stable demand product
+S018,P025,Oppo,Oppo Reno 25,Mid-range,Growth,21,11.5,1.83,High,28.0,14250.73,399020.44,Low stock; Moderate weekly demand; Growth-stage product
+S018,P028,Realme,Realme Narzo 28,Budget,Mature,55,36.5,1.51,High,91.0,10494.58,955006.78,Low stock; High weekly demand; Stable demand product
+S018,P040,Apple,Apple iPhone 40,Mid-range,Growth,20,14.5,1.38,High,42.0,19861.08,834165.36,Low stock; Moderate weekly demand; Growth-stage product
+S018,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,43,25.25,1.7,High,58.0,7932.09,460061.22,Low stock; High weekly demand; Stable demand product
+S004,P028,Realme,Realme Narzo 28,Budget,Mature,58,39.25,1.48,High,99.0,10494.58,1038963.42,Low stock; High weekly demand; Stable demand product
+S004,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,68,34.75,1.96,High,78.0,10105.04,788193.12,Low stock; High weekly demand; Growth-stage product
+S004,P045,Vivo,Vivo Y Series 45,Budget,Growth,72,48.75,1.48,High,135.0,5860.59,791179.65,Low stock; High weekly demand; Growth-stage product
+S004,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,59,30.0,1.97,High,61.0,17621.5,1074911.5,Low stock; High weekly demand; Stable demand product
+S004,P051,Oppo,Oppo A Series 51,Premium,Growth,23,14.25,1.61,High,37.0,44941.58,1662838.46,Low stock; Moderate weekly demand; Growth-stage product
+S004,P056,Vivo,Vivo V Series 56,Budget,Mature,63,35.75,1.76,High,80.0,10583.51,846680.8,Low stock; High weekly demand; Stable demand product
+S017,P045,Vivo,Vivo Y Series 45,Budget,Growth,47,27.75,1.69,High,70.0,5860.59,410241.3,Low stock; High weekly demand; Growth-stage product
+S017,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,6,4.75,1.26,High,14.0,105252.42,1473533.88,Low stock; Low weekly demand; Growth-stage product
+S018,P001,Apple,Apple iPhone 1,Mid-range,Growth,30,16.75,1.79,High,41.0,16079.23,659248.43,Low stock; Moderate weekly demand; Growth-stage product
+S018,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,41,26.75,1.53,High,66.0,12067.75,796471.5,Low stock; High weekly demand; Stable demand product
+S018,P009,Oppo,Oppo Reno 9,Budget,Growth,40,21.0,1.9,High,48.0,7820.89,375402.72,Low stock; Moderate weekly demand; Growth-stage product
+S018,P011,Oppo,Oppo Reno 11,Budget,Mature,42,34.75,1.21,High,97.0,5120.86,496723.42,Low stock; High weekly demand; Stable demand product
+S017,P021,Apple,Apple iPhone 21,Mid-range,New,45,24.25,1.86,High,62.0,23241.35,1440963.7,Low stock; Moderate weekly demand; New product with higher buffer
+S017,P025,Oppo,Oppo Reno 25,Mid-range,Growth,14,8.5,1.65,High,22.0,14250.73,313516.06,Low stock; Low weekly demand; Growth-stage product
+S017,P034,Vivo,Vivo Y Series 34,Budget,Growth,34,17.75,1.92,High,41.0,11018.72,451767.52,Low stock; Moderate weekly demand; Growth-stage product
+S017,P036,Motorola,Motorola Moto G 36,Budget,New,37,22.25,1.66,High,62.0,10867.56,673788.72,Low stock; Moderate weekly demand; New product with higher buffer
+S017,P040,Apple,Apple iPhone 40,Mid-range,Growth,14,10.5,1.33,High,31.0,19861.08,615693.48,Low stock; Moderate weekly demand; Growth-stage product
+S005,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,40,26.0,1.54,High,70.0,19683.49,1377844.3,Low stock; High weekly demand; Growth-stage product
+S005,P017,Vivo,Vivo Y Series 17,Budget,Growth,55,35.5,1.55,High,96.0,9847.79,945387.84,Low stock; High weekly demand; Growth-stage product
+S005,P020,Apple,Apple iPhone 20,Premium,Mature,16,8.75,1.83,High,19.0,43370.12,824032.28,Low stock; Low weekly demand; Stable demand product
+S005,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,23,15.25,1.51,High,42.0,19652.07,825386.94,Low stock; Moderate weekly demand; Growth-stage product
+S016,P043,Vivo,Vivo V Series 43,Flagship,Growth,7,3.75,1.87,High,9.0,67176.29,604586.61,Low stock; Low weekly demand; Growth-stage product
+S016,P051,Oppo,Oppo A Series 51,Premium,Growth,20,12.75,1.57,High,34.0,44941.58,1528013.72,Low stock; Moderate weekly demand; Growth-stage product
+S016,P059,Oppo,Oppo A Series 59,Mid-range,Mature,39,23.75,1.64,High,56.0,13465.92,754091.52,Low stock; Moderate weekly demand; Stable demand product
+S017,P002,Apple,Apple iPhone 2,Budget,Growth,37,20.5,1.8,High,50.0,6146.27,307313.5,Low stock; Moderate weekly demand; Growth-stage product
+S016,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,52,36.0,1.44,High,92.0,10897.6,1002579.2,Low stock; High weekly demand; Stable demand product
+S016,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,37,19.75,1.87,High,42.0,5320.9,223477.8,Low stock; Moderate weekly demand; Stable demand product
+S016,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,19,13.75,1.38,High,40.0,20529.49,821179.6,Low stock; Moderate weekly demand; Growth-stage product
+S016,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,5,2.75,1.82,High,6.0,71633.72,429802.32,Low stock; Low weekly demand; Stable demand product
+S015,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,33,26.75,1.23,High,81.0,6891.91,558244.71,Low stock; High weekly demand; Growth-stage product
+S015,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,5,2.75,1.82,High,6.0,64344.6,386067.6,Low stock; Low weekly demand; Stable demand product
+S015,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,31,18.5,1.68,High,47.0,19652.07,923647.29,Low stock; Moderate weekly demand; Growth-stage product
+S015,P028,Realme,Realme Narzo 28,Budget,Mature,47,32.75,1.44,High,84.0,10494.58,881544.72,Low stock; High weekly demand; Stable demand product
+S015,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,17,8.75,1.94,High,20.0,73980.5,1479610.0,Low stock; Low weekly demand; Growth-stage product
+S015,P037,Apple,Apple iPhone 37,Mid-range,Growth,38,24.25,1.57,High,65.0,24476.13,1590948.45,Low stock; Moderate weekly demand; Growth-stage product
+S015,P042,Motorola,Motorola Edge 42,Mid-range,New,25,13.0,1.92,High,32.0,24165.2,773286.4,Low stock; Moderate weekly demand; New product with higher buffer
+S005,P034,Vivo,Vivo Y Series 34,Budget,Growth,44,26.0,1.69,High,66.0,11018.72,727235.52,Low stock; High weekly demand; Growth-stage product
+S005,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,54,27.5,1.96,High,62.0,10105.04,626512.48,Low stock; High weekly demand; Growth-stage product
+S005,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,25,17.25,1.45,High,44.0,9578.81,421467.64,Low stock; Moderate weekly demand; Stable demand product
+S005,P051,Oppo,Oppo A Series 51,Premium,Growth,16,11.0,1.45,High,31.0,44941.58,1393188.98,Low stock; Moderate weekly demand; Growth-stage product
+S005,P053,Motorola,Motorola Edge 53,Budget,Growth,28,15.25,1.84,High,36.0,8130.7,292705.2,Low stock; Moderate weekly demand; Growth-stage product
+S005,P055,Realme,Realme Realme 55,Flagship,Growth,8,4.0,2.0,High,9.0,62008.16,558073.44,Low stock; Low weekly demand; Growth-stage product
+S005,P059,Oppo,Oppo A Series 59,Mid-range,Mature,38,21.75,1.75,High,49.0,13465.92,659830.08,Low stock; Moderate weekly demand; Stable demand product
+S014,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,37,19.0,1.95,High,39.0,9578.81,373573.59,Low stock; Moderate weekly demand; Stable demand product
+S014,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,5,2.5,2.0,High,5.0,64344.6,321723.0,Low stock; Low weekly demand; Stable demand product
+S014,P053,Motorola,Motorola Edge 53,Budget,Growth,34,20.0,1.7,High,51.0,8130.7,414665.7,Low stock; Moderate weekly demand; Growth-stage product
+S014,P055,Realme,Realme Realme 55,Flagship,Growth,8,4.75,1.68,High,12.0,62008.16,744097.92,Low stock; Low weekly demand; Growth-stage product
+S014,P057,Apple,Apple iPhone 57,Premium,Growth,8,6.0,1.33,High,18.0,30509.12,549164.16,Low stock; Low weekly demand; Growth-stage product
+S014,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,11,5.75,1.91,High,13.0,105252.42,1368281.46,Low stock; Low weekly demand; Growth-stage product
+S015,P001,Apple,Apple iPhone 1,Mid-range,Growth,26,16.75,1.55,High,45.0,16079.23,723565.35,Low stock; Moderate weekly demand; Growth-stage product
+S015,P006,Vivo,Vivo V Series 6,Mid-range,Growth,57,36.0,1.58,High,96.0,19009.2,1824883.2,Low stock; High weekly demand; Growth-stage product
+S006,P002,Apple,Apple iPhone 2,Budget,Growth,56,29.25,1.91,High,67.0,6146.27,411800.09,Low stock; High weekly demand; Growth-stage product
+S006,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,38,27.75,1.37,High,73.0,12067.75,880945.75,Low stock; High weekly demand; Stable demand product
+S006,P007,Vivo,Vivo Y Series 7,Mid-range,New,20,14.0,1.43,High,43.0,22189.0,954127.0,Low stock; Moderate weekly demand; New product with higher buffer
+S006,P011,Oppo,Oppo Reno 11,Budget,Mature,50,36.0,1.39,High,94.0,5120.86,481360.84,Low stock; High weekly demand; Stable demand product
+S006,P020,Apple,Apple iPhone 20,Premium,Mature,21,11.0,1.91,High,23.0,43370.12,997512.76,Low stock; Moderate weekly demand; Stable demand product
+S006,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,26,19.5,1.33,High,52.0,5320.9,276686.8,Low stock; Moderate weekly demand; Stable demand product
+S006,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,20,11.75,1.7,High,27.0,12102.78,326775.06,Low stock; Moderate weekly demand; Stable demand product
+S014,P001,Apple,Apple iPhone 1,Mid-range,Growth,26,14.75,1.76,High,36.0,16079.23,578852.28,Low stock; Moderate weekly demand; Growth-stage product
+S014,P004,Vivo,Vivo V Series 4,Premium,Mature,26,13.25,1.96,High,27.0,27695.91,747789.57,Low stock; Moderate weekly demand; Stable demand product
+S014,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,67,35.25,1.9,High,74.0,10897.6,806422.4,Low stock; High weekly demand; Stable demand product
+S014,P016,Motorola,Motorola Edge 16,Flagship,Growth,19,10.25,1.85,High,24.0,53202.34,1276856.16,Low stock; Moderate weekly demand; Growth-stage product
+S014,P017,Vivo,Vivo Y Series 17,Budget,Growth,58,38.0,1.53,High,103.0,9847.79,1014322.37,Low stock; High weekly demand; Growth-stage product
+S014,P023,Realme,Realme Narzo 23,Flagship,Mature,9,7.25,1.24,High,20.0,75946.74,1518934.8,Low stock; Low weekly demand; Stable demand product
+S006,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,30,22.5,1.33,High,60.0,7932.09,475925.4,Low stock; Moderate weekly demand; Stable demand product
+S006,P055,Realme,Realme Realme 55,Flagship,Growth,9,5.0,1.8,High,12.0,62008.16,744097.92,Low stock; Low weekly demand; Growth-stage product
+S006,P057,Apple,Apple iPhone 57,Premium,Growth,13,6.5,2.0,High,14.0,30509.12,427127.68,Low stock; Low weekly demand; Growth-stage product
+S006,P060,Realme,Realme Realme 60,Mid-range,Growth,32,18.75,1.71,High,47.0,15967.63,750478.61,Low stock; Moderate weekly demand; Growth-stage product
+S013,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,13,8.0,1.62,High,21.0,73980.5,1553590.5,Low stock; Low weekly demand; Growth-stage product
+S013,P034,Vivo,Vivo Y Series 34,Budget,Growth,42,24.0,1.75,High,59.0,11018.72,650104.48,Low stock; Moderate weekly demand; Growth-stage product
+S013,P041,Vivo,Vivo V Series 41,Flagship,Growth,8,5.75,1.39,High,16.0,54318.93,869102.88,Low stock; Low weekly demand; Growth-stage product
+S013,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,35,24.0,1.46,High,67.0,6891.91,461757.97,Low stock; Moderate weekly demand; Growth-stage product
+S013,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,30,16.25,1.85,High,35.0,9578.81,335258.35,Low stock; Moderate weekly demand; Stable demand product
+S013,P057,Apple,Apple iPhone 57,Premium,Growth,7,5.75,1.22,High,18.0,30509.12,549164.16,Low stock; Low weekly demand; Growth-stage product
+S013,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,40,24.25,1.65,High,57.0,12067.75,687861.75,Low stock; Moderate weekly demand; Stable demand product
+S013,P011,Oppo,Oppo Reno 11,Budget,Mature,45,32.0,1.41,High,83.0,5120.86,425031.38,Low stock; High weekly demand; Stable demand product
+S013,P024,Oppo,Oppo A Series 24,Premium,Growth,16,9.5,1.68,High,24.0,34903.96,837695.04,Low stock; Low weekly demand; Growth-stage product
+S013,P025,Oppo,Oppo Reno 25,Mid-range,Growth,21,10.5,2.0,High,23.0,14250.73,327766.79,Low stock; Moderate weekly demand; Growth-stage product
+S012,P024,Oppo,Oppo A Series 24,Premium,Growth,21,11.0,1.91,High,25.0,34903.96,872599.0,Low stock; Moderate weekly demand; Growth-stage product
+S012,P025,Oppo,Oppo Reno 25,Mid-range,Growth,24,12.0,2.0,High,26.0,14250.73,370518.98,Low stock; Moderate weekly demand; Growth-stage product
+S012,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,33,21.0,1.57,High,51.0,5320.9,271365.9,Low stock; Moderate weekly demand; Stable demand product
+S012,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,39,25.0,1.56,High,67.0,6891.91,461757.97,Low stock; High weekly demand; Growth-stage product
+S012,P047,Realme,Realme Narzo 47,Budget,New,82,41.25,1.99,High,100.0,6970.78,697078.0,Low stock; High weekly demand; New product with higher buffer
+S012,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,10,6.5,1.54,High,18.0,105252.42,1894543.56,Low stock; Low weekly demand; Growth-stage product
+S012,P059,Oppo,Oppo A Series 59,Mid-range,Mature,31,22.25,1.39,High,58.0,13465.92,781023.36,Low stock; Moderate weekly demand; Stable demand product
+S007,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,54,45.0,1.2,High,139.0,9510.77,1321997.03,Low stock; High weekly demand; Growth-stage product
+S007,P017,Vivo,Vivo Y Series 17,Budget,Growth,60,38.75,1.55,High,105.0,9847.79,1034017.95,Low stock; High weekly demand; Growth-stage product
+S007,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,31,17.0,1.82,High,41.0,19652.07,805734.87,Low stock; Moderate weekly demand; Growth-stage product
+S011,P056,Vivo,Vivo V Series 56,Budget,Mature,52,29.5,1.76,High,66.0,10583.51,698511.66,Low stock; High weekly demand; Stable demand product
+S011,P057,Apple,Apple iPhone 57,Premium,Growth,8,5.5,1.45,High,15.0,30509.12,457636.8,Low stock; Low weekly demand; Growth-stage product
+S012,P001,Apple,Apple iPhone 1,Mid-range,Growth,32,16.75,1.91,High,38.0,16079.23,611010.74,Low stock; Moderate weekly demand; Growth-stage product
+S012,P004,Vivo,Vivo V Series 4,Premium,Mature,22,13.5,1.63,High,32.0,27695.91,886269.12,Low stock; Moderate weekly demand; Stable demand product
+S012,P017,Vivo,Vivo Y Series 17,Budget,Growth,61,41.25,1.48,High,114.0,9847.79,1122648.06,Low stock; High weekly demand; Growth-stage product
+S011,P041,Vivo,Vivo V Series 41,Flagship,Growth,11,6.0,1.83,High,14.0,54318.93,760465.02,Low stock; Low weekly demand; Growth-stage product
+S011,P042,Motorola,Motorola Edge 42,Mid-range,New,17,12.0,1.42,High,37.0,24165.2,894112.4,Low stock; Moderate weekly demand; New product with higher buffer
+S011,P043,Vivo,Vivo V Series 43,Flagship,Growth,4,3.0,1.33,High,9.0,67176.29,604586.61,Low stock; Low weekly demand; Growth-stage product
+S011,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,25,15.0,1.67,High,35.0,9578.81,335258.35,Low stock; Moderate weekly demand; Stable demand product
+S011,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,28,22.5,1.24,High,62.0,17621.5,1092533.0,Low stock; Moderate weekly demand; Stable demand product
+S007,P057,Apple,Apple iPhone 57,Premium,Growth,13,6.75,1.93,High,15.0,30509.12,457636.8,Low stock; Low weekly demand; Growth-stage product
+S007,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,9,6.25,1.44,High,18.0,105252.42,1894543.56,Low stock; Low weekly demand; Growth-stage product
+S008,P008,Vivo,Vivo V Series 8,Premium,Growth,24,12.5,1.92,High,29.0,45904.09,1331218.61,Low stock; Moderate weekly demand; Growth-stage product
+S010,P051,Oppo,Oppo A Series 51,Premium,Growth,14,10.75,1.3,High,32.0,44941.58,1438130.56,Low stock; Moderate weekly demand; Growth-stage product
+S010,P060,Realme,Realme Realme 60,Mid-range,Growth,20,15.75,1.27,High,47.0,15967.63,750478.61,Low stock; Moderate weekly demand; Growth-stage product
+S011,P002,Apple,Apple iPhone 2,Budget,Growth,42,26.0,1.62,High,68.0,6146.27,417946.36,Low stock; High weekly demand; Growth-stage product
+S011,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,62,37.75,1.64,High,98.0,9510.77,932055.46,Low stock; High weekly demand; Growth-stage product
+S010,P028,Realme,Realme Narzo 28,Budget,Mature,51,30.0,1.7,High,69.0,10494.58,724126.02,Low stock; High weekly demand; Stable demand product
+S010,P045,Vivo,Vivo Y Series 45,Budget,Growth,59,36.25,1.63,High,95.0,5860.59,556756.05,Low stock; High weekly demand; Growth-stage product
+S009,P042,Motorola,Motorola Edge 42,Mid-range,New,16,11.0,1.45,High,34.0,24165.2,821616.8,Low stock; Moderate weekly demand; New product with higher buffer
+S009,P045,Vivo,Vivo Y Series 45,Budget,Growth,57,37.0,1.54,High,100.0,5860.59,586059.0,Low stock; High weekly demand; Growth-stage product
+S009,P047,Realme,Realme Narzo 47,Budget,New,57,41.0,1.39,High,128.0,6970.78,892259.84,Low stock; High weekly demand; New product with higher buffer
+S009,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,26,19.25,1.35,High,51.0,9578.81,488519.31,Low stock; Moderate weekly demand; Stable demand product
+S009,P054,Realme,Realme Realme 54,Budget,Growth,59,33.75,1.75,High,84.0,5947.92,499625.28,Low stock; High weekly demand; Growth-stage product
+S010,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,43,21.75,1.98,High,44.0,12067.75,530981.0,Low stock; Moderate weekly demand; Stable demand product
+S008,P042,Motorola,Motorola Edge 42,Mid-range,New,17,10.5,1.62,High,30.0,24165.2,724956.0,Low stock; Moderate weekly demand; New product with higher buffer
+S008,P047,Realme,Realme Narzo 47,Budget,New,70,37.75,1.85,High,97.0,6970.78,676165.66,Low stock; High weekly demand; New product with higher buffer
+S008,P051,Oppo,Oppo A Series 51,Premium,Growth,16,10.5,1.52,High,29.0,44941.58,1303305.82,Low stock; Moderate weekly demand; Growth-stage product
+S009,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,36,29.25,1.23,High,81.0,12067.75,977487.75,Low stock; High weekly demand; Stable demand product
+S009,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,25,18.75,1.33,High,50.0,6896.97,344848.5,Low stock; Moderate weekly demand; Stable demand product
+S001,P008,Vivo,Vivo V Series 8,Premium,Growth,27,17.0,1.59,High,45.0,45904.09,2065684.05,Low stock; Moderate weekly demand; Growth-stage product
+S001,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,71,52.5,1.35,High,153.0,9510.77,1455147.81,Low stock; High weekly demand; Growth-stage product
+S001,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,43,32.25,1.33,High,95.0,19683.49,1869931.55,Low stock; High weekly demand; Growth-stage product
+S001,P021,Apple,Apple iPhone 21,Mid-range,New,82,41.5,1.98,High,101.0,23241.35,2347376.35,Low stock; High weekly demand; New product with higher buffer
+S001,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,37,22.0,1.68,High,51.0,5320.9,271365.9,Low stock; Moderate weekly demand; Stable demand product
+S025,P043,Vivo,Vivo V Series 43,Flagship,Growth,6,3.75,1.6,High,10.0,67176.29,671762.9,Low stock; Low weekly demand; Growth-stage product
+S025,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,39,22.75,1.71,High,52.0,17621.5,916318.0,Low stock; Moderate weekly demand; Stable demand product
+S025,P054,Realme,Realme Realme 54,Budget,Growth,68,34.25,1.99,High,76.0,5947.92,452041.92,Low stock; High weekly demand; Growth-stage product
+S025,P056,Vivo,Vivo V Series 56,Budget,Mature,107,32.0,3.34,Medium,21.0,10583.51,222253.71,Stock below target level; High weekly demand; Stable demand product
+S025,P055,Realme,Realme Realme 55,Flagship,Growth,15,4.5,3.33,Medium,3.0,62008.16,186024.48,Stock below target level; Low weekly demand; Growth-stage product
+S025,P051,Oppo,Oppo A Series 51,Premium,Growth,34,13.0,2.62,Medium,20.0,44941.58,898831.6,Stock below target level; Moderate weekly demand; Growth-stage product
+S025,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,7,2.5,2.8,Medium,3.0,64344.6,193033.8,Stock below target level; Low weekly demand; Stable demand product
+S025,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,52,19.75,2.63,Medium,27.0,9578.81,258627.87,Stock below target level; Moderate weekly demand; Stable demand product
+S025,P047,Realme,Realme Narzo 47,Budget,New,93,45.25,2.06,Medium,106.0,6970.78,738902.68,Stock below target level; High weekly demand; New product with higher buffer
+S025,P045,Vivo,Vivo Y Series 45,Budget,Growth,128,39.25,3.26,Medium,32.0,5860.59,187538.88,Stock below target level; High weekly demand; Growth-stage product
+S025,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,91,28.25,3.22,Medium,22.0,7932.09,174505.98,Stock below target level; High weekly demand; Stable demand product
+S025,P042,Motorola,Motorola Edge 42,Mid-range,New,35,14.0,2.5,Medium,25.0,24165.2,604130.0,Stock below target level; Moderate weekly demand; New product with higher buffer
+S025,P040,Apple,Apple iPhone 40,Mid-range,Growth,39,13.25,2.94,Medium,15.0,19861.08,297916.2,Stock below target level; Moderate weekly demand; Growth-stage product
+S025,P037,Apple,Apple iPhone 37,Mid-range,Growth,76,26.75,2.84,Medium,34.0,24476.13,832188.42,Stock below target level; High weekly demand; Growth-stage product
+S025,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,37,11.25,3.29,Medium,8.0,12102.78,96822.24,Stock below target level; Moderate weekly demand; Stable demand product
+S025,P034,Vivo,Vivo Y Series 34,Budget,Growth,91,29.25,3.11,Medium,29.0,11018.72,319542.88,Stock below target level; High weekly demand; Growth-stage product
+S001,P028,Realme,Realme Narzo 28,Budget,Mature,115,39.25,2.93,Medium,42.0,10494.58,440772.36,Stock below target level; High weekly demand; Stable demand product
+S001,P024,Oppo,Oppo A Series 24,Premium,Growth,27,12.0,2.25,Medium,23.0,34903.96,802791.08,Stock below target level; Moderate weekly demand; Growth-stage product
+S001,P023,Realme,Realme Narzo 23,Flagship,Mature,20,8.0,2.5,Medium,12.0,75946.74,911360.88,Stock below target level; Low weekly demand; Stable demand product
+S001,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,76,23.5,3.23,Medium,20.0,19652.07,393041.4,Stock below target level; Moderate weekly demand; Growth-stage product
+S001,P017,Vivo,Vivo Y Series 17,Budget,Growth,116,51.5,2.25,Medium,99.0,9847.79,974931.21,Stock below target level; High weekly demand; Growth-stage product
+S001,P016,Motorola,Motorola Edge 16,Flagship,Growth,49,12.75,3.84,Medium,2.0,53202.34,106404.68,Stock below target level; Moderate weekly demand; Growth-stage product
+S001,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,151,41.75,3.62,Medium,16.0,10897.6,174361.6,Stock below target level; High weekly demand; Stable demand product
+S001,P011,Oppo,Oppo Reno 11,Budget,Mature,90,40.0,2.25,Medium,70.0,5120.86,358460.2,Stock below target level; High weekly demand; Stable demand product
+S001,P009,Oppo,Oppo Reno 9,Budget,Growth,83,25.75,3.22,Medium,22.0,7820.89,172059.58,Stock below target level; High weekly demand; Growth-stage product
+S001,P004,Vivo,Vivo V Series 4,Premium,Mature,36,15.75,2.29,Medium,27.0,27695.91,747789.57,Stock below target level; Moderate weekly demand; Stable demand product
+S025,P060,Realme,Realme Realme 60,Mid-range,Growth,58,17.75,3.27,Medium,14.0,15967.63,223546.82,Stock below target level; Moderate weekly demand; Growth-stage product
+S009,P036,Motorola,Motorola Moto G 36,Budget,New,78,30.75,2.54,Medium,54.0,10867.56,586848.24,Stock below target level; High weekly demand; New product with higher buffer
+S009,P034,Vivo,Vivo Y Series 34,Budget,Growth,82,29.25,2.8,Medium,38.0,11018.72,418711.36,Stock below target level; High weekly demand; Growth-stage product
+S009,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,11,3.25,3.38,Medium,2.0,71633.72,143267.44,Stock below target level; Low weekly demand; Stable demand product
+S009,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,23,8.25,2.79,Medium,11.0,73980.5,813785.5,Stock below target level; Low weekly demand; Growth-stage product
+S009,P028,Realme,Realme Narzo 28,Budget,Mature,122,37.5,3.25,Medium,28.0,10494.58,293848.24,Stock below target level; High weekly demand; Stable demand product
+S009,P023,Realme,Realme Narzo 23,Flagship,Mature,27,7.25,3.72,Medium,2.0,75946.74,151893.48,Stock below target level; Low weekly demand; Stable demand product
+S009,P018,Vivo,Vivo V Series 18,Mid-range,Mature,93,29.5,3.15,Medium,25.0,13947.98,348699.5,Stock below target level; High weekly demand; Stable demand product
+S009,P016,Motorola,Motorola Edge 16,Flagship,Growth,32,11.5,2.78,Medium,15.0,53202.34,798035.1,Stock below target level; Moderate weekly demand; Growth-stage product
+S009,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,65,28.75,2.26,Medium,55.0,19683.49,1082591.95,Stock below target level; High weekly demand; Growth-stage product
+S009,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,85,37.75,2.25,Medium,66.0,10897.6,719241.6,Stock below target level; High weekly demand; Stable demand product
+S009,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,177,46.25,3.83,Medium,9.0,9510.77,85596.93,Stock below target level; High weekly demand; Growth-stage product
+S009,P008,Vivo,Vivo V Series 8,Premium,Growth,51,15.75,3.24,Medium,13.0,45904.09,596753.17,Stock below target level; Moderate weekly demand; Growth-stage product
+S009,P004,Vivo,Vivo V Series 4,Premium,Mature,35,12.25,2.86,Medium,14.0,27695.91,387742.74,Stock below target level; Moderate weekly demand; Stable demand product
+S009,P002,Apple,Apple iPhone 2,Budget,Growth,92,30.5,3.02,Medium,33.0,6146.27,202826.91,Stock below target level; High weekly demand; Growth-stage product
+S008,P056,Vivo,Vivo V Series 56,Budget,Mature,88,27.5,3.2,Medium,22.0,10583.51,232837.22,Stock below target level; High weekly demand; Stable demand product
+S008,P055,Realme,Realme Realme 55,Flagship,Growth,9,4.25,2.12,Medium,9.0,62008.16,558073.44,Stock below target level; Low weekly demand; Growth-stage product
+S008,P054,Realme,Realme Realme 54,Budget,Growth,98,30.75,3.19,Medium,28.0,5947.92,166541.76,Stock below target level; High weekly demand; Growth-stage product
+S008,P053,Motorola,Motorola Edge 53,Budget,Growth,65,17.0,3.82,Medium,3.0,8130.7,24392.1,Stock below target level; Moderate weekly demand; Growth-stage product
+S008,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,38,16.25,2.34,Medium,27.0,9578.81,258627.87,Stock below target level; Moderate weekly demand; Stable demand product
+S008,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,89,23.5,3.79,Medium,6.0,6891.91,41351.46,Stock below target level; Moderate weekly demand; Growth-stage product
+S008,P045,Vivo,Vivo Y Series 45,Budget,Growth,95,34.75,2.73,Medium,48.0,5860.59,281308.32,Stock below target level; High weekly demand; Growth-stage product
+S008,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,53,21.25,2.49,Medium,32.0,7932.09,253826.88,Stock below target level; Moderate weekly demand; Stable demand product
+S008,P043,Vivo,Vivo V Series 43,Flagship,Growth,7,2.75,2.55,Medium,4.0,67176.29,268705.16,Stock below target level; Low weekly demand; Growth-stage product
+S008,P041,Vivo,Vivo V Series 41,Flagship,Growth,14,5.5,2.55,Medium,9.0,54318.93,488870.37,Stock below target level; Low weekly demand; Growth-stage product
+S008,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,98,26.5,3.7,Medium,9.0,10105.04,90945.36,Stock below target level; High weekly demand; Growth-stage product
+S008,P036,Motorola,Motorola Moto G 36,Budget,New,67,28.25,2.37,Medium,55.0,10867.56,597715.8,Stock below target level; High weekly demand; New product with higher buffer
+S008,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,25,10.25,2.44,Medium,16.0,12102.78,193644.48,Stock below target level; Moderate weekly demand; Stable demand product
+S010,P009,Oppo,Oppo Reno 9,Budget,Growth,57,19.0,3.0,Medium,21.0,7820.89,164238.69,Stock below target level; Moderate weekly demand; Growth-stage product
+S010,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,120,30.25,3.97,Medium,1.0,10514.77,10514.77,Stock below target level; High weekly demand; Growth-stage product
+S010,P004,Vivo,Vivo V Series 4,Premium,Mature,31,11.5,2.7,Medium,15.0,27695.91,415438.65,Stock below target level; Moderate weekly demand; Stable demand product
+S009,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,17,5.75,2.96,Medium,7.0,105252.42,736766.94,Stock below target level; Low weekly demand; Growth-stage product
+S009,P057,Apple,Apple iPhone 57,Premium,Growth,15,6.0,2.5,Medium,10.0,30509.12,305091.2,Stock below target level; Low weekly demand; Growth-stage product
+S009,P056,Vivo,Vivo V Series 56,Budget,Mature,110,32.0,3.44,Medium,18.0,10583.51,190503.18,Stock below target level; High weekly demand; Stable demand product
+S009,P053,Motorola,Motorola Edge 53,Budget,Growth,67,19.25,3.48,Medium,11.0,8130.7,89437.7,Stock below target level; Moderate weekly demand; Growth-stage product
+S009,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,58,24.5,2.37,Medium,40.0,17621.5,704860.0,Stock below target level; Moderate weekly demand; Stable demand product
+S009,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,60,26.25,2.29,Medium,45.0,7932.09,356944.05,Stock below target level; High weekly demand; Stable demand product
+S009,P040,Apple,Apple iPhone 40,Mid-range,Growth,49,14.25,3.44,Medium,9.0,19861.08,178749.72,Stock below target level; Moderate weekly demand; Growth-stage product
+S010,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,57,16.75,3.4,Medium,10.0,9578.81,95788.1,Stock below target level; Moderate weekly demand; Stable demand product
+S010,P047,Realme,Realme Narzo 47,Budget,New,85,36.0,2.36,Medium,71.0,6970.78,494925.38,Stock below target level; High weekly demand; New product with higher buffer
+S010,P042,Motorola,Motorola Edge 42,Mid-range,New,31,12.5,2.48,Medium,23.0,24165.2,555799.6,Stock below target level; Moderate weekly demand; New product with higher buffer
+S010,P040,Apple,Apple iPhone 40,Mid-range,Growth,40,12.25,3.27,Medium,10.0,19861.08,198610.8,Stock below target level; Moderate weekly demand; Growth-stage product
+S010,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,106,30.0,3.53,Medium,15.0,10105.04,151575.6,Stock below target level; High weekly demand; Growth-stage product
+S010,P036,Motorola,Motorola Moto G 36,Budget,New,71,28.5,2.49,Medium,52.0,10867.56,565113.12,Stock below target level; High weekly demand; New product with higher buffer
+S010,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,8,2.5,3.2,Medium,2.0,71633.72,143267.44,Stock below target level; Low weekly demand; Stable demand product
+S010,P025,Oppo,Oppo Reno 25,Mid-range,Growth,27,9.5,2.84,Medium,12.0,14250.73,171008.76,Stock below target level; Low weekly demand; Growth-stage product
+S010,P024,Oppo,Oppo A Series 24,Premium,Growth,33,9.0,3.67,Medium,3.0,34903.96,104711.88,Stock below target level; Low weekly demand; Growth-stage product
+S010,P023,Realme,Realme Narzo 23,Flagship,Mature,17,5.75,2.96,Medium,6.0,75946.74,455680.44,Stock below target level; Low weekly demand; Stable demand product
+S010,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,53,16.25,3.26,Medium,13.0,19652.07,255476.91,Stock below target level; Moderate weekly demand; Growth-stage product
+S010,P021,Apple,Apple iPhone 21,Mid-range,New,87,30.5,2.85,Medium,42.0,23241.35,976136.7,Stock below target level; High weekly demand; New product with higher buffer
+S010,P016,Motorola,Motorola Edge 16,Flagship,Growth,28,10.5,2.67,Medium,15.0,53202.34,798035.1,Stock below target level; Moderate weekly demand; Growth-stage product
+S010,P011,Oppo,Oppo Reno 11,Budget,Mature,68,31.5,2.16,Medium,58.0,5120.86,297009.88,Stock below target level; High weekly demand; Stable demand product
+S011,P017,Vivo,Vivo Y Series 17,Budget,Growth,113,34.75,3.25,Medium,29.0,9847.79,285585.91,Stock below target level; High weekly demand; Growth-stage product
+S011,P016,Motorola,Motorola Edge 16,Flagship,Growth,34,9.0,3.78,Medium,2.0,53202.34,106404.68,Stock below target level; Low weekly demand; Growth-stage product
+S011,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,58,16.75,3.46,Medium,9.0,6896.97,62072.73,Stock below target level; Moderate weekly demand; Stable demand product
+S011,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,71,26.75,2.65,Medium,40.0,19683.49,787339.6,Stock below target level; High weekly demand; Growth-stage product
+S011,P011,Oppo,Oppo Reno 11,Budget,Mature,70,31.0,2.26,Medium,54.0,5120.86,276526.44,Stock below target level; High weekly demand; Stable demand product
+S011,P008,Vivo,Vivo V Series 8,Premium,Growth,46,13.0,3.54,Medium,7.0,45904.09,321328.63,Stock below target level; Moderate weekly demand; Growth-stage product
+S011,P004,Vivo,Vivo V Series 4,Premium,Mature,37,10.5,3.52,Medium,5.0,27695.91,138479.55,Stock below target level; Moderate weekly demand; Stable demand product
+S010,P059,Oppo,Oppo A Series 59,Mid-range,Mature,47,18.5,2.54,Medium,27.0,13465.92,363579.84,Stock below target level; Moderate weekly demand; Stable demand product
+S010,P056,Vivo,Vivo V Series 56,Budget,Mature,79,28.0,2.82,Medium,33.0,10583.51,349255.83,Stock below target level; High weekly demand; Stable demand product
+S010,P054,Realme,Realme Realme 54,Budget,Growth,72,32.25,2.23,Medium,63.0,5947.92,374718.96,Stock below target level; High weekly demand; Growth-stage product
+S010,P053,Motorola,Motorola Edge 53,Budget,Growth,32,15.25,2.1,Medium,32.0,8130.7,260182.4,Stock below target level; Moderate weekly demand; Growth-stage product
+S010,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,8,2.5,3.2,Medium,2.0,64344.6,128689.2,Stock below target level; Low weekly demand; Stable demand product
+S008,P034,Vivo,Vivo Y Series 34,Budget,Growth,94,27.0,3.48,Medium,15.0,11018.72,165280.8,Stock below target level; High weekly demand; Growth-stage product
+S008,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,44,12.25,3.59,Medium,6.0,20529.49,123176.94,Stock below target level; Moderate weekly demand; Growth-stage product
+S008,P020,Apple,Apple iPhone 20,Premium,Mature,33,9.75,3.38,Medium,6.0,43370.12,260220.72,Stock below target level; Low weekly demand; Stable demand product
+S008,P018,Vivo,Vivo V Series 18,Mid-range,Mature,101,26.0,3.88,Medium,3.0,13947.98,41843.94,Stock below target level; High weekly demand; Stable demand product
+S008,P017,Vivo,Vivo Y Series 17,Budget,Growth,129,37.5,3.44,Medium,23.0,9847.79,226499.17,Stock below target level; High weekly demand; Growth-stage product
+S008,P007,Vivo,Vivo Y Series 7,Mid-range,New,39,12.5,3.12,Medium,13.0,22189.0,288457.0,Stock below target level; Moderate weekly demand; New product with higher buffer
+S008,P006,Vivo,Vivo V Series 6,Mid-range,Growth,94,30.75,3.06,Medium,32.0,19009.2,608294.4,Stock below target level; High weekly demand; Growth-stage product
+S008,P002,Apple,Apple iPhone 2,Budget,Growth,92,27.25,3.38,Medium,19.0,6146.27,116779.13,Stock below target level; High weekly demand; Growth-stage product
+S007,P055,Realme,Realme Realme 55,Flagship,Growth,13,5.0,2.6,Medium,8.0,62008.16,496065.28,Stock below target level; Low weekly demand; Growth-stage product
+S007,P054,Realme,Realme Realme 54,Budget,Growth,84,36.0,2.33,Medium,66.0,5947.92,392562.72,Stock below target level; High weekly demand; Growth-stage product
+S007,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,67,26.0,2.58,Medium,37.0,17621.5,651995.5,Stock below target level; High weekly demand; Stable demand product
+S007,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,97,26.5,3.66,Medium,9.0,7932.09,71388.81,Stock below target level; High weekly demand; Stable demand product
+S007,P042,Motorola,Motorola Edge 42,Mid-range,New,39,11.75,3.32,Medium,10.0,24165.2,241652.0,Stock below target level; Moderate weekly demand; New product with higher buffer
+S011,P051,Oppo,Oppo A Series 51,Premium,Growth,36,10.25,3.51,Medium,6.0,44941.58,269649.48,Stock below target level; Moderate weekly demand; Growth-stage product
+S011,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,6,2.5,2.4,Medium,4.0,64344.6,257378.4,Stock below target level; Low weekly demand; Stable demand product
+S011,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,59,22.75,2.59,Medium,32.0,7932.09,253826.88,Stock below target level; Moderate weekly demand; Stable demand product
+S011,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,77,29.0,2.66,Medium,43.0,10105.04,434516.72,Stock below target level; High weekly demand; Growth-stage product
+S011,P037,Apple,Apple iPhone 37,Mid-range,Growth,60,22.75,2.64,Medium,34.0,24476.13,832188.42,Stock below target level; Moderate weekly demand; Growth-stage product
+S011,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,23,11.0,2.09,Medium,23.0,20529.49,472178.27,Stock below target level; Moderate weekly demand; Growth-stage product
+S011,P025,Oppo,Oppo Reno 25,Mid-range,Growth,31,11.5,2.7,Medium,16.0,14250.73,228011.68,Stock below target level; Moderate weekly demand; Growth-stage product
+S011,P023,Realme,Realme Narzo 23,Flagship,Mature,15,6.5,2.31,Medium,11.0,75946.74,835414.14,Stock below target level; Low weekly demand; Stable demand product
+S011,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,42,15.75,2.67,Medium,23.0,19652.07,451997.61,Stock below target level; Moderate weekly demand; Growth-stage product
+S011,P021,Apple,Apple iPhone 21,Mid-range,New,102,30.25,3.37,Medium,23.0,23241.35,534551.05,Stock below target level; High weekly demand; New product with higher buffer
+S011,P020,Apple,Apple iPhone 20,Premium,Mature,25,8.5,2.94,Medium,9.0,43370.12,390331.08,Stock below target level; Low weekly demand; Stable demand product
+S012,P021,Apple,Apple iPhone 21,Mid-range,New,80,36.5,2.19,Medium,79.0,23241.35,1836066.65,Stock below target level; High weekly demand; New product with higher buffer
+S012,P016,Motorola,Motorola Edge 16,Flagship,Growth,47,12.0,3.92,Medium,1.0,53202.34,53202.34,Stock below target level; Moderate weekly demand; Growth-stage product
+S012,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,64,19.75,3.24,Medium,15.0,6896.97,103454.55,Stock below target level; Moderate weekly demand; Stable demand product
+S012,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,72,27.5,2.62,Medium,42.0,19683.49,826706.58,Stock below target level; High weekly demand; Growth-stage product
+S012,P011,Oppo,Oppo Reno 11,Budget,Mature,93,30.75,3.02,Medium,30.0,5120.86,153625.8,Stock below target level; High weekly demand; Stable demand product
+S012,P007,Vivo,Vivo Y Series 7,Mid-range,New,46,14.5,3.17,Medium,14.0,22189.0,310646.0,Stock below target level; Moderate weekly demand; New product with higher buffer
+S012,P006,Vivo,Vivo V Series 6,Mid-range,Growth,139,35.75,3.89,Medium,4.0,19009.2,76036.8,Stock below target level; High weekly demand; Growth-stage product
+S012,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,90,37.75,2.38,Medium,67.0,10514.77,704489.59,Stock below target level; High weekly demand; Growth-stage product
+S011,P059,Oppo,Oppo A Series 59,Mid-range,Mature,86,21.75,3.95,Medium,1.0,13465.92,13465.92,Stock below target level; Moderate weekly demand; Stable demand product
+S011,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,20,5.75,3.48,Medium,3.0,105252.42,315757.26,Stock below target level; Low weekly demand; Growth-stage product
+S011,P054,Realme,Realme Realme 54,Budget,Growth,74,30.5,2.43,Medium,53.0,5947.92,315239.76,Stock below target level; High weekly demand; Growth-stage product
+S007,P041,Vivo,Vivo V Series 41,Flagship,Growth,19,7.0,2.71,Medium,10.0,54318.93,543189.3,Stock below target level; Low weekly demand; Growth-stage product
+S007,P037,Apple,Apple iPhone 37,Mid-range,Growth,70,26.25,2.67,Medium,38.0,24476.13,930092.94,Stock below target level; High weekly demand; Growth-stage product
+S007,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,35,11.0,3.18,Medium,9.0,12102.78,108925.02,Stock below target level; Moderate weekly demand; Stable demand product
+S007,P034,Vivo,Vivo Y Series 34,Budget,Growth,107,27.25,3.93,Medium,2.0,11018.72,22037.44,Stock below target level; High weekly demand; Growth-stage product
+S007,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,6,2.75,2.18,Medium,5.0,71633.72,358168.6,Stock below target level; Low weekly demand; Stable demand product
+S007,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,24,11.25,2.13,Medium,23.0,20529.49,472178.27,Stock below target level; Moderate weekly demand; Growth-stage product
+S007,P028,Realme,Realme Narzo 28,Budget,Mature,136,35.25,3.86,Medium,5.0,10494.58,52472.9,Stock below target level; High weekly demand; Stable demand product
+S007,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,56,20.25,2.77,Medium,25.0,5320.9,133022.5,Stock below target level; Moderate weekly demand; Stable demand product
+S007,P024,Oppo,Oppo A Series 24,Premium,Growth,40,11.0,3.64,Medium,4.0,34903.96,139615.84,Stock below target level; Moderate weekly demand; Growth-stage product
+S007,P016,Motorola,Motorola Edge 16,Flagship,Growth,31,10.5,2.95,Medium,12.0,53202.34,638428.08,Stock below target level; Moderate weekly demand; Growth-stage product
+S007,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,134,35.5,3.77,Medium,8.0,10897.6,87180.8,Stock below target level; High weekly demand; Stable demand product
+S007,P008,Vivo,Vivo V Series 8,Premium,Growth,39,16.0,2.44,Medium,28.0,45904.09,1285314.52,Stock below target level; Moderate weekly demand; Growth-stage product
+S007,P006,Vivo,Vivo V Series 6,Mid-range,Growth,107,35.25,3.04,Medium,37.0,19009.2,703340.4,Stock below target level; High weekly demand; Growth-stage product
+S012,P057,Apple,Apple iPhone 57,Premium,Growth,21,5.75,3.65,Medium,2.0,30509.12,61018.24,Stock below target level; Low weekly demand; Growth-stage product
+S012,P056,Vivo,Vivo V Series 56,Budget,Mature,126,35.0,3.6,Medium,14.0,10583.51,148169.14,Stock below target level; High weekly demand; Stable demand product
+S012,P051,Oppo,Oppo A Series 51,Premium,Growth,36,13.75,2.62,Medium,21.0,44941.58,943773.18,Stock below target level; Moderate weekly demand; Growth-stage product
+S012,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,50,18.5,2.7,Medium,24.0,9578.81,229891.44,Stock below target level; Moderate weekly demand; Stable demand product
+S012,P042,Motorola,Motorola Edge 42,Mid-range,New,43,11.25,3.82,Medium,2.0,24165.2,48330.4,Stock below target level; Moderate weekly demand; New product with higher buffer
+S012,P041,Vivo,Vivo V Series 41,Flagship,Growth,20,6.25,3.2,Medium,6.0,54318.93,325913.58,Stock below target level; Low weekly demand; Growth-stage product
+S012,P034,Vivo,Vivo Y Series 34,Budget,Growth,95,28.0,3.39,Medium,19.0,11018.72,209355.68,Stock below target level; High weekly demand; Growth-stage product
+S012,P028,Realme,Realme Narzo 28,Budget,Mature,123,36.5,3.37,Medium,23.0,10494.58,241375.34,Stock below target level; High weekly demand; Stable demand product
+S012,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,43,19.25,2.23,Medium,37.0,19652.07,727126.59,Stock below target level; Moderate weekly demand; Growth-stage product
+S013,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,34,11.0,3.09,Medium,11.0,20529.49,225824.39,Stock below target level; Moderate weekly demand; Growth-stage product
+S013,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,53,16.75,3.16,Medium,14.0,5320.9,74492.6,Stock below target level; Moderate weekly demand; Stable demand product
+S013,P023,Realme,Realme Narzo 23,Flagship,Mature,17,6.25,2.72,Medium,8.0,75946.74,607573.92,Stock below target level; Low weekly demand; Stable demand product
+S013,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,55,17.25,3.19,Medium,15.0,19652.07,294781.05,Stock below target level; Moderate weekly demand; Growth-stage product
+S013,P021,Apple,Apple iPhone 21,Mid-range,New,114,33.0,3.45,Medium,22.0,23241.35,511309.7,Stock below target level; High weekly demand; New product with higher buffer
+S013,P016,Motorola,Motorola Edge 16,Flagship,Growth,21,10.25,2.05,Medium,22.0,53202.34,1170451.48,Stock below target level; Moderate weekly demand; Growth-stage product
+S013,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,87,25.25,3.45,Medium,15.0,19683.49,295252.35,Stock below target level; High weekly demand; Growth-stage product
+S013,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,94,37.5,2.51,Medium,62.0,9510.77,589667.74,Stock below target level; High weekly demand; Growth-stage product
+S013,P006,Vivo,Vivo V Series 6,Mid-range,Growth,131,33.0,3.97,Medium,1.0,19009.2,19009.2,Stock below target level; High weekly demand; Growth-stage product
+S013,P002,Apple,Apple iPhone 2,Budget,Growth,62,25.75,2.41,Medium,45.0,6146.27,276582.15,Stock below target level; High weekly demand; Growth-stage product
+S013,P001,Apple,Apple iPhone 1,Mid-range,Growth,37,13.5,2.74,Medium,19.0,16079.23,305505.37,Stock below target level; Moderate weekly demand; Growth-stage product
+S012,P060,Realme,Realme Realme 60,Mid-range,Growth,60,18.25,3.29,Medium,14.0,15967.63,223546.82,Stock below target level; Moderate weekly demand; Growth-stage product
+S013,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,19,6.0,3.17,Medium,6.0,105252.42,631514.52,Stock below target level; Low weekly demand; Growth-stage product
+S013,P056,Vivo,Vivo V Series 56,Budget,Mature,72,26.75,2.69,Medium,35.0,10583.51,370422.85,Stock below target level; High weekly demand; Stable demand product
+S013,P051,Oppo,Oppo A Series 51,Premium,Growth,38,10.75,3.53,Medium,6.0,44941.58,269649.48,Stock below target level; Moderate weekly demand; Growth-stage product
+S013,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,52,20.25,2.57,Medium,29.0,17621.5,511023.5,Stock below target level; Moderate weekly demand; Stable demand product
+S013,P047,Realme,Realme Narzo 47,Budget,New,98,39.5,2.48,Medium,72.0,6970.78,501896.16,Stock below target level; High weekly demand; New product with higher buffer
+S013,P045,Vivo,Vivo Y Series 45,Budget,Growth,113,34.0,3.32,Medium,25.0,5860.59,146514.75,Stock below target level; High weekly demand; Growth-stage product
+S013,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,75,21.0,3.57,Medium,9.0,7932.09,71388.81,Stock below target level; Moderate weekly demand; Stable demand product
+S013,P042,Motorola,Motorola Edge 42,Mid-range,New,38,10.25,3.71,Medium,4.0,24165.2,96660.8,Stock below target level; Moderate weekly demand; New product with higher buffer
+S013,P040,Apple,Apple iPhone 40,Mid-range,Growth,39,11.5,3.39,Medium,8.0,19861.08,158888.64,Stock below target level; Moderate weekly demand; Growth-stage product
+S013,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,6,2.5,2.4,Medium,4.0,71633.72,286534.88,Stock below target level; Low weekly demand; Stable demand product
+S007,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,130,35.5,3.66,Medium,13.0,10514.77,136692.01,Stock below target level; High weekly demand; Growth-stage product
+S007,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,71,26.25,2.7,Medium,34.0,12067.75,410303.5,Stock below target level; High weekly demand; Stable demand product
+S007,P001,Apple,Apple iPhone 1,Mid-range,Growth,47,14.25,3.3,Medium,11.0,16079.23,176871.53,Stock below target level; Moderate weekly demand; Growth-stage product
+S006,P059,Oppo,Oppo A Series 59,Mid-range,Mature,51,20.75,2.46,Medium,32.0,13465.92,430909.44,Stock below target level; Moderate weekly demand; Stable demand product
+S006,P053,Motorola,Motorola Edge 53,Budget,Growth,74,19.5,3.79,Medium,4.0,8130.7,32522.8,Stock below target level; Moderate weekly demand; Growth-stage product
+S006,P051,Oppo,Oppo A Series 51,Premium,Growth,41,13.25,3.09,Medium,13.0,44941.58,584240.54,Stock below target level; Moderate weekly demand; Growth-stage product
+S006,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,65,25.5,2.55,Medium,37.0,17621.5,651995.5,Stock below target level; High weekly demand; Stable demand product
+S006,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,78,28.0,2.79,Medium,37.0,6891.91,255000.67,Stock below target level; High weekly demand; Growth-stage product
+S006,P045,Vivo,Vivo Y Series 45,Budget,Growth,78,36.75,2.12,Medium,76.0,5860.59,445404.84,Stock below target level; High weekly demand; Growth-stage product
+S006,P043,Vivo,Vivo V Series 43,Flagship,Growth,8,3.5,2.29,Medium,7.0,67176.29,470234.03,Stock below target level; Low weekly demand; Growth-stage product
+S006,P041,Vivo,Vivo V Series 41,Flagship,Growth,17,6.5,2.62,Medium,10.0,54318.93,543189.3,Stock below target level; Low weekly demand; Growth-stage product
+S006,P040,Apple,Apple iPhone 40,Mid-range,Growth,47,13.75,3.42,Medium,9.0,19861.08,178749.72,Stock below target level; Moderate weekly demand; Growth-stage product
+S014,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,40,12.0,3.33,Medium,9.0,20529.49,184765.41,Stock below target level; Moderate weekly demand; Growth-stage product
+S014,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,46,18.5,2.49,Medium,31.0,19652.07,609214.17,Stock below target level; Moderate weekly demand; Growth-stage product
+S014,P020,Apple,Apple iPhone 20,Premium,Mature,28,9.75,2.87,Medium,11.0,43370.12,477071.32,Stock below target level; Low weekly demand; Stable demand product
+S014,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,62,29.25,2.12,Medium,61.0,19683.49,1200692.89,Stock below target level; High weekly demand; Growth-stage product
+S014,P011,Oppo,Oppo Reno 11,Budget,Mature,114,33.5,3.4,Medium,20.0,5120.86,102417.2,Stock below target level; High weekly demand; Stable demand product
+S014,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,164,47.25,3.47,Medium,28.0,9510.77,266301.56,Stock below target level; High weekly demand; Growth-stage product
+S014,P009,Oppo,Oppo Reno 9,Budget,Growth,79,22.5,3.51,Medium,12.0,7820.89,93850.68,Stock below target level; Moderate weekly demand; Growth-stage product
+S014,P008,Vivo,Vivo V Series 8,Premium,Growth,47,14.75,3.19,Medium,13.0,45904.09,596753.17,Stock below target level; Moderate weekly demand; Growth-stage product
+S014,P006,Vivo,Vivo V Series 6,Mid-range,Growth,87,33.5,2.6,Medium,52.0,19009.2,988478.4,Stock below target level; High weekly demand; Growth-stage product
+S013,P059,Oppo,Oppo A Series 59,Mid-range,Mature,47,20.5,2.29,Medium,35.0,13465.92,471307.2,Stock below target level; Moderate weekly demand; Stable demand product
+S006,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,6,2.5,2.4,Medium,4.0,71633.72,286534.88,Stock below target level; Low weekly demand; Stable demand product
+S006,P028,Realme,Realme Narzo 28,Budget,Mature,104,37.25,2.79,Medium,45.0,10494.58,472256.1,Stock below target level; High weekly demand; Stable demand product
+S006,P016,Motorola,Motorola Edge 16,Flagship,Growth,45,11.5,3.91,Medium,1.0,53202.34,53202.34,Stock below target level; Moderate weekly demand; Growth-stage product
+S006,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,64,22.0,2.91,Medium,24.0,6896.97,165527.28,Stock below target level; Moderate weekly demand; Stable demand product
+S006,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,114,39.0,2.92,Medium,42.0,10897.6,457699.2,Stock below target level; High weekly demand; Stable demand product
+S006,P008,Vivo,Vivo V Series 8,Premium,Growth,51,17.25,2.96,Medium,20.0,45904.09,918081.8,Stock below target level; Moderate weekly demand; Growth-stage product
+S006,P006,Vivo,Vivo V Series 6,Mid-range,Growth,108,33.25,3.25,Medium,28.0,19009.2,532257.6,Stock below target level; High weekly demand; Growth-stage product
+S006,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,142,36.75,3.86,Medium,6.0,10514.77,63088.62,Stock below target level; High weekly demand; Growth-stage product
+S006,P004,Vivo,Vivo V Series 4,Premium,Mature,37,12.5,2.96,Medium,13.0,27695.91,360046.83,Stock below target level; Moderate weekly demand; Stable demand product
+S015,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,106,34.25,3.09,Medium,34.0,10514.77,357502.18,Stock below target level; High weekly demand; Growth-stage product
+S015,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,72,29.0,2.48,Medium,44.0,12067.75,530981.0,Stock below target level; High weekly demand; Stable demand product
+S014,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,69,22.75,3.03,Medium,22.0,7932.09,174505.98,Stock below target level; Moderate weekly demand; Stable demand product
+S014,P042,Motorola,Motorola Edge 42,Mid-range,New,43,12.5,3.44,Medium,8.0,24165.2,193321.6,Stock below target level; Moderate weekly demand; New product with higher buffer
+S014,P041,Vivo,Vivo V Series 41,Flagship,Growth,17,6.25,2.72,Medium,9.0,54318.93,488870.37,Stock below target level; Low weekly demand; Growth-stage product
+S014,P040,Apple,Apple iPhone 40,Mid-range,Growth,47,14.75,3.19,Medium,13.0,19861.08,258194.04,Stock below target level; Moderate weekly demand; Growth-stage product
+S014,P037,Apple,Apple iPhone 37,Mid-range,Growth,55,23.25,2.37,Medium,42.0,24476.13,1027997.46,Stock below target level; Moderate weekly demand; Growth-stage product
+S014,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,8,2.75,2.91,Medium,3.0,71633.72,214901.16,Stock below target level; Low weekly demand; Stable demand product
+S005,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,24,6.25,3.84,Medium,1.0,105252.42,105252.42,Stock below target level; Low weekly demand; Growth-stage product
+S005,P056,Vivo,Vivo V Series 56,Budget,Mature,96,29.0,3.31,Medium,20.0,10583.51,211670.2,Stock below target level; High weekly demand; Stable demand product
+S005,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,54,22.5,2.4,Medium,40.0,6891.91,275676.4,Stock below target level; Moderate weekly demand; Growth-stage product
+S005,P045,Vivo,Vivo Y Series 45,Budget,Growth,125,34.5,3.62,Medium,14.0,5860.59,82048.26,Stock below target level; High weekly demand; Growth-stage product
+S005,P042,Motorola,Motorola Edge 42,Mid-range,New,28,9.75,2.87,Medium,13.0,24165.2,314147.6,Stock below target level; Low weekly demand; New product with higher buffer
+S005,P041,Vivo,Vivo V Series 41,Flagship,Growth,13,5.75,2.26,Medium,11.0,54318.93,597508.23,Stock below target level; Low weekly demand; Growth-stage product
+S005,P040,Apple,Apple iPhone 40,Mid-range,Growth,31,12.0,2.58,Medium,19.0,19861.08,377360.52,Stock below target level; Moderate weekly demand; Growth-stage product
+S005,P036,Motorola,Motorola Moto G 36,Budget,New,67,27.0,2.48,Medium,49.0,10867.56,532510.44,Stock below target level; High weekly demand; New product with higher buffer
+S005,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,29,7.5,3.87,Medium,1.0,73980.5,73980.5,Stock below target level; Low weekly demand; Growth-stage product
+S015,P040,Apple,Apple iPhone 40,Mid-range,Growth,30,12.75,2.35,Medium,23.0,19861.08,456804.84,Stock below target level; Moderate weekly demand; Growth-stage product
+S015,P036,Motorola,Motorola Moto G 36,Budget,New,57,28.25,2.02,Medium,67.0,10867.56,728126.52,Stock below target level; High weekly demand; New product with higher buffer
+S015,P034,Vivo,Vivo Y Series 34,Budget,Growth,116,29.5,3.93,Medium,2.0,11018.72,22037.44,Stock below target level; High weekly demand; Growth-stage product
+S015,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,12,3.25,3.69,Medium,1.0,71633.72,71633.72,Stock below target level; Low weekly demand; Stable demand product
+S015,P025,Oppo,Oppo Reno 25,Mid-range,Growth,42,12.75,3.29,Medium,10.0,14250.73,142507.3,Stock below target level; Moderate weekly demand; Growth-stage product
+S015,P021,Apple,Apple iPhone 21,Mid-range,New,116,35.25,3.29,Medium,30.0,23241.35,697240.5,Stock below target level; High weekly demand; New product with higher buffer
+S015,P018,Vivo,Vivo V Series 18,Mid-range,Mature,76,29.5,2.58,Medium,42.0,13947.98,585815.16,Stock below target level; High weekly demand; Stable demand product
+S015,P016,Motorola,Motorola Edge 16,Flagship,Growth,26,11.25,2.31,Medium,21.0,53202.34,1117249.14,Stock below target level; Moderate weekly demand; Growth-stage product
+S015,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,98,27.75,3.53,Medium,14.0,19683.49,275568.86,Stock below target level; High weekly demand; Growth-stage product
+S015,P009,Oppo,Oppo Reno 9,Budget,Growth,87,23.25,3.74,Medium,7.0,7820.89,54746.23,Stock below target level; Moderate weekly demand; Growth-stage product
+S015,P007,Vivo,Vivo Y Series 7,Mid-range,New,37,13.25,2.79,Medium,19.0,22189.0,421591.0,Stock below target level; Moderate weekly demand; New product with higher buffer
+S016,P008,Vivo,Vivo V Series 8,Premium,Growth,39,15.5,2.52,Medium,25.0,45904.09,1147602.25,Stock below target level; Moderate weekly demand; Growth-stage product
+S016,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,94,36.0,2.61,Medium,55.0,10514.77,578312.35,Stock below target level; High weekly demand; Growth-stage product
+S016,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,119,30.0,3.97,Medium,1.0,12067.75,12067.75,Stock below target level; High weekly demand; Stable demand product
+S016,P002,Apple,Apple iPhone 2,Budget,Growth,112,28.5,3.93,Medium,2.0,6146.27,12292.54,Stock below target level; High weekly demand; Growth-stage product
+S016,P001,Apple,Apple iPhone 1,Mid-range,Growth,38,16.25,2.34,Medium,30.0,16079.23,482376.9,Stock below target level; Moderate weekly demand; Growth-stage product
+S015,P060,Realme,Realme Realme 60,Mid-range,Growth,60,17.0,3.53,Medium,9.0,15967.63,143708.67,Stock below target level; Moderate weekly demand; Growth-stage product
+S015,P059,Oppo,Oppo A Series 59,Mid-range,Mature,72,23.5,3.06,Medium,22.0,13465.92,296250.24,Stock below target level; Moderate weekly demand; Stable demand product
+S015,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,12,5.75,2.09,Medium,12.0,105252.42,1263029.04,Stock below target level; Low weekly demand; Growth-stage product
+S015,P056,Vivo,Vivo V Series 56,Budget,Mature,67,27.75,2.41,Medium,44.0,10583.51,465674.44,Stock below target level; High weekly demand; Stable demand product
+S015,P055,Realme,Realme Realme 55,Flagship,Growth,15,4.5,3.33,Medium,3.0,62008.16,186024.48,Stock below target level; Low weekly demand; Growth-stage product
+S015,P051,Oppo,Oppo A Series 51,Premium,Growth,46,14.0,3.29,Medium,11.0,44941.58,494357.38,Stock below target level; Moderate weekly demand; Growth-stage product
+S015,P045,Vivo,Vivo Y Series 45,Budget,Growth,99,41.0,2.41,Medium,72.0,5860.59,421962.48,Stock below target level; High weekly demand; Growth-stage product
+S015,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,63,26.0,2.42,Medium,41.0,7932.09,325215.69,Stock below target level; High weekly demand; Stable demand product
+S015,P043,Vivo,Vivo V Series 43,Flagship,Growth,11,3.25,3.38,Medium,2.0,67176.29,134352.58,Stock below target level; Low weekly demand; Growth-stage product
+S016,P042,Motorola,Motorola Edge 42,Mid-range,New,33,13.0,2.54,Medium,23.0,24165.2,555799.6,Stock below target level; Moderate weekly demand; New product with higher buffer
+S016,P041,Vivo,Vivo V Series 41,Flagship,Growth,21,5.75,3.65,Medium,2.0,54318.93,108637.86,Stock below target level; Low weekly demand; Growth-stage product
+S016,P040,Apple,Apple iPhone 40,Mid-range,Growth,43,14.5,2.97,Medium,16.0,19861.08,317777.28,Stock below target level; Moderate weekly demand; Growth-stage product
+S016,P037,Apple,Apple iPhone 37,Mid-range,Growth,62,28.75,2.16,Medium,58.0,24476.13,1419615.54,Stock below target level; High weekly demand; Growth-stage product
+S016,P036,Motorola,Motorola Moto G 36,Budget,New,93,29.0,3.21,Medium,28.0,10867.56,304291.68,Stock below target level; High weekly demand; New product with higher buffer
+S016,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,33,12.0,2.75,Medium,15.0,12102.78,181541.7,Stock below target level; Moderate weekly demand; Stable demand product
+S016,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,21,7.25,2.9,Medium,9.0,73980.5,665824.5,Stock below target level; Low weekly demand; Growth-stage product
+S016,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,41,17.25,2.38,Medium,31.0,19652.07,609214.17,Stock below target level; Moderate weekly demand; Growth-stage product
+S016,P021,Apple,Apple iPhone 21,Mid-range,New,77,36.5,2.11,Medium,83.0,23241.35,1929032.05,Stock below target level; High weekly demand; New product with higher buffer
+S016,P020,Apple,Apple iPhone 20,Premium,Mature,23,10.0,2.3,Medium,17.0,43370.12,737292.04,Stock below target level; Moderate weekly demand; Stable demand product
+S016,P016,Motorola,Motorola Edge 16,Flagship,Growth,31,12.0,2.58,Medium,19.0,53202.34,1010844.46,Stock below target level; Moderate weekly demand; Growth-stage product
+S016,P009,Oppo,Oppo Reno 9,Budget,Growth,84,21.5,3.91,Medium,2.0,7820.89,15641.78,Stock below target level; Moderate weekly demand; Growth-stage product
+S017,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,110,31.75,3.46,Medium,19.0,9510.77,180704.63,Stock below target level; High weekly demand; Growth-stage product
+S017,P008,Vivo,Vivo V Series 8,Premium,Growth,35,11.75,2.98,Medium,13.0,45904.09,596753.17,Stock below target level; Moderate weekly demand; Growth-stage product
+S017,P006,Vivo,Vivo V Series 6,Mid-range,Growth,74,24.5,3.02,Medium,26.0,19009.2,494239.2,Stock below target level; Moderate weekly demand; Growth-stage product
+S017,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,57,23.25,2.45,Medium,40.0,10514.77,420590.8,Stock below target level; Moderate weekly demand; Growth-stage product
+S017,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,56,18.75,2.99,Medium,19.0,12067.75,229287.25,Stock below target level; Moderate weekly demand; Stable demand product
+S017,P001,Apple,Apple iPhone 1,Mid-range,Growth,27,10.75,2.51,Medium,18.0,16079.23,289426.14,Stock below target level; Moderate weekly demand; Growth-stage product
+S016,P060,Realme,Realme Realme 60,Mid-range,Growth,53,17.0,3.12,Medium,16.0,15967.63,255482.08,Stock below target level; Moderate weekly demand; Growth-stage product
+S016,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,23,6.0,3.83,Medium,1.0,105252.42,105252.42,Stock below target level; Low weekly demand; Growth-stage product
+S016,P056,Vivo,Vivo V Series 56,Budget,Mature,88,28.25,3.12,Medium,25.0,10583.51,264587.75,Stock below target level; High weekly demand; Stable demand product
+S016,P053,Motorola,Motorola Edge 53,Budget,Growth,41,17.75,2.31,Medium,33.0,8130.7,268313.1,Stock below target level; Moderate weekly demand; Growth-stage product
+S016,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,9,2.75,3.27,Medium,2.0,64344.6,128689.2,Stock below target level; Low weekly demand; Stable demand product
+S016,P047,Realme,Realme Narzo 47,Budget,New,118,45.25,2.61,Medium,76.0,6970.78,529779.28,Stock below target level; High weekly demand; New product with higher buffer
+S005,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,64,16.75,3.82,Medium,3.0,5320.9,15962.7,Stock below target level; Moderate weekly demand; Stable demand product
+S005,P025,Oppo,Oppo Reno 25,Mid-range,Growth,36,10.75,3.35,Medium,8.0,14250.73,114005.84,Stock below target level; Moderate weekly demand; Growth-stage product
+S005,P024,Oppo,Oppo A Series 24,Premium,Growth,25,9.75,2.56,Medium,15.0,34903.96,523559.4,Stock below target level; Low weekly demand; Growth-stage product
+S005,P023,Realme,Realme Narzo 23,Flagship,Mature,13,5.5,2.36,Medium,9.0,75946.74,683520.66,Stock below target level; Low weekly demand; Stable demand product
+S005,P021,Apple,Apple iPhone 21,Mid-range,New,94,32.75,2.87,Medium,44.0,23241.35,1022619.4,Stock below target level; High weekly demand; New product with higher buffer
+S005,P018,Vivo,Vivo V Series 18,Mid-range,Mature,61,27.5,2.22,Medium,49.0,13947.98,683451.02,Stock below target level; High weekly demand; Stable demand product
+S005,P011,Oppo,Oppo Reno 11,Budget,Mature,85,31.25,2.72,Medium,40.0,5120.86,204834.4,Stock below target level; High weekly demand; Stable demand product
+S005,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,106,40.25,2.63,Medium,61.0,9510.77,580156.97,Stock below target level; High weekly demand; Growth-stage product
+S005,P008,Vivo,Vivo V Series 8,Premium,Growth,44,14.25,3.09,Medium,14.0,45904.09,642657.26,Stock below target level; Moderate weekly demand; Growth-stage product
+S005,P007,Vivo,Vivo Y Series 7,Mid-range,New,26,11.0,2.36,Medium,22.0,22189.0,488158.0,Stock below target level; Moderate weekly demand; New product with higher buffer
+S005,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,66,30.25,2.18,Medium,61.0,10514.77,641400.97,Stock below target level; High weekly demand; Growth-stage product
+S005,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,92,24.75,3.72,Medium,7.0,12067.75,84474.25,Stock below target level; Moderate weekly demand; Stable demand product
+S017,P042,Motorola,Motorola Edge 42,Mid-range,New,29,8.75,3.31,Medium,7.0,24165.2,169156.4,Stock below target level; Low weekly demand; New product with higher buffer
+S017,P041,Vivo,Vivo V Series 41,Flagship,Growth,12,4.0,3.0,Medium,4.0,54318.93,217275.72,Stock below target level; Low weekly demand; Growth-stage product
+S017,P037,Apple,Apple iPhone 37,Mid-range,Growth,72,20.25,3.56,Medium,10.0,24476.13,244761.3,Stock below target level; Moderate weekly demand; Growth-stage product
+S017,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,26,8.25,3.15,Medium,7.0,12102.78,84719.46,Stock below target level; Low weekly demand; Stable demand product
+S017,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,18,5.75,3.13,Medium,6.0,73980.5,443883.0,Stock below target level; Low weekly demand; Growth-stage product
+S017,P028,Realme,Realme Narzo 28,Budget,Mature,77,22.75,3.38,Medium,14.0,10494.58,146924.12,Stock below target level; Moderate weekly demand; Stable demand product
+S017,P024,Oppo,Oppo A Series 24,Premium,Growth,30,8.5,3.53,Medium,4.0,34903.96,139615.84,Stock below target level; Low weekly demand; Growth-stage product
+S017,P023,Realme,Realme Narzo 23,Flagship,Mature,13,5.0,2.6,Medium,7.0,75946.74,531627.18,Stock below target level; Low weekly demand; Stable demand product
+S017,P020,Apple,Apple iPhone 20,Premium,Mature,24,7.5,3.2,Medium,6.0,43370.12,260220.72,Stock below target level; Low weekly demand; Stable demand product
+S017,P017,Vivo,Vivo Y Series 17,Budget,Growth,90,26.25,3.43,Medium,16.0,9847.79,157564.64,Stock below target level; High weekly demand; Growth-stage product
+S017,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,61,22.0,2.77,Medium,30.0,19683.49,590504.7,Stock below target level; Moderate weekly demand; Growth-stage product
+S018,P008,Vivo,Vivo V Series 8,Premium,Growth,42,15.0,2.8,Medium,20.0,45904.09,918081.8,Stock below target level; Moderate weekly demand; Growth-stage product
+S018,P006,Vivo,Vivo V Series 6,Mid-range,Growth,77,34.5,2.23,Medium,67.0,19009.2,1273616.4,Stock below target level; High weekly demand; Growth-stage product
+S018,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,73,33.25,2.2,Medium,66.0,10514.77,693974.82,Stock below target level; High weekly demand; Growth-stage product
+S018,P002,Apple,Apple iPhone 2,Budget,Growth,120,30.75,3.9,Medium,3.0,6146.27,18438.81,Stock below target level; High weekly demand; Growth-stage product
+S017,P060,Realme,Realme Realme 60,Mid-range,Growth,29,12.25,2.37,Medium,22.0,15967.63,351287.86,Stock below target level; Moderate weekly demand; Growth-stage product
+S017,P054,Realme,Realme Realme 54,Budget,Growth,93,27.5,3.38,Medium,19.0,5947.92,113010.48,Stock below target level; High weekly demand; Growth-stage product
+S017,P051,Oppo,Oppo A Series 51,Premium,Growth,17,8.25,2.06,Medium,18.0,44941.58,808948.44,Stock below target level; Low weekly demand; Growth-stage product
+S017,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,5,1.75,2.86,Medium,2.0,64344.6,128689.2,Stock below target level; Low weekly demand; Stable demand product
+S017,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,45,15.5,2.9,Medium,17.0,17621.5,299565.5,Stock below target level; Moderate weekly demand; Stable demand product
+S017,P047,Realme,Realme Narzo 47,Budget,New,103,27.0,3.81,Medium,6.0,6970.78,41824.68,Stock below target level; High weekly demand; New product with higher buffer
+S005,P001,Apple,Apple iPhone 1,Mid-range,Growth,43,13.5,3.19,Medium,12.0,16079.23,192950.76,Stock below target level; Moderate weekly demand; Growth-stage product
+S004,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,17,7.0,2.43,Medium,12.0,105252.42,1263029.04,Stock below target level; Low weekly demand; Growth-stage product
+S004,P055,Realme,Realme Realme 55,Flagship,Growth,13,5.75,2.26,Medium,11.0,62008.16,682089.76,Stock below target level; Low weekly demand; Growth-stage product
+S004,P047,Realme,Realme Narzo 47,Budget,New,178,49.25,3.61,Medium,23.0,6970.78,160327.94,Stock below target level; High weekly demand; New product with higher buffer
+S004,P043,Vivo,Vivo V Series 43,Flagship,Growth,14,3.75,3.73,Medium,1.0,67176.29,67176.29,Stock below target level; Low weekly demand; Growth-stage product
+S004,P040,Apple,Apple iPhone 40,Mid-range,Growth,45,17.0,2.65,Medium,25.0,19861.08,496527.0,Stock below target level; Moderate weekly demand; Growth-stage product
+S004,P037,Apple,Apple iPhone 37,Mid-range,Growth,122,31.5,3.87,Medium,4.0,24476.13,97904.52,Stock below target level; High weekly demand; Growth-stage product
+S004,P034,Vivo,Vivo Y Series 34,Budget,Growth,101,31.25,3.23,Medium,26.0,11018.72,286486.72,Stock below target level; High weekly demand; Growth-stage product
+S004,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,10,3.0,3.33,Medium,2.0,71633.72,143267.44,Stock below target level; Low weekly demand; Stable demand product
+S004,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,45,14.75,3.05,Medium,15.0,20529.49,307942.35,Stock below target level; Moderate weekly demand; Growth-stage product
+S018,P043,Vivo,Vivo V Series 43,Flagship,Growth,10,3.0,3.33,Medium,2.0,67176.29,134352.58,Stock below target level; Low weekly demand; Growth-stage product
+S018,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,7,3.25,2.15,Medium,6.0,71633.72,429802.32,Stock below target level; Low weekly demand; Stable demand product
+S018,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,29,8.5,3.41,Medium,6.0,73980.5,443883.0,Stock below target level; Low weekly demand; Growth-stage product
+S018,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,44,13.0,3.38,Medium,9.0,20529.49,184765.41,Stock below target level; Moderate weekly demand; Growth-stage product
+S018,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,68,21.25,3.2,Medium,17.0,5320.9,90455.3,Stock below target level; Moderate weekly demand; Stable demand product
+S018,P024,Oppo,Oppo A Series 24,Premium,Growth,28,11.25,2.49,Medium,19.0,34903.96,663175.24,Stock below target level; Moderate weekly demand; Growth-stage product
+S018,P020,Apple,Apple iPhone 20,Premium,Mature,33,11.25,2.93,Medium,12.0,43370.12,520441.44,Stock below target level; Moderate weekly demand; Stable demand product
+S018,P016,Motorola,Motorola Edge 16,Flagship,Growth,22,10.75,2.05,Medium,23.0,53202.34,1223653.82,Stock below target level; Moderate weekly demand; Growth-stage product
+S018,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,44,18.5,2.38,Medium,30.0,6896.97,206909.1,Stock below target level; Moderate weekly demand; Stable demand product
+S019,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,76,31.5,2.41,Medium,55.0,19683.49,1082591.95,Stock below target level; High weekly demand; Growth-stage product
+S019,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,102,37.75,2.7,Medium,49.0,10897.6,533982.4,Stock below target level; High weekly demand; Stable demand product
+S019,P011,Oppo,Oppo Reno 11,Budget,Mature,84,31.0,2.71,Medium,40.0,5120.86,204834.4,Stock below target level; High weekly demand; Stable demand product
+S019,P009,Oppo,Oppo Reno 9,Budget,Growth,81,26.0,3.12,Medium,25.0,7820.89,195522.25,Stock below target level; High weekly demand; Growth-stage product
+S019,P007,Vivo,Vivo Y Series 7,Mid-range,New,49,15.25,3.21,Medium,14.0,22189.0,310646.0,Stock below target level; Moderate weekly demand; New product with higher buffer
+S019,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,117,35.75,3.27,Medium,29.0,10514.77,304928.33,Stock below target level; High weekly demand; Growth-stage product
+S019,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,104,27.0,3.85,Medium,4.0,12067.75,48271.0,Stock below target level; High weekly demand; Stable demand product
+S018,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,21,6.5,3.23,Medium,6.0,105252.42,631514.52,Stock below target level; Low weekly demand; Growth-stage product
+S018,P057,Apple,Apple iPhone 57,Premium,Growth,23,6.25,3.68,Medium,2.0,30509.12,61018.24,Stock below target level; Low weekly demand; Growth-stage product
+S018,P056,Vivo,Vivo V Series 56,Budget,Mature,81,31.0,2.61,Medium,43.0,10583.51,455090.93,Stock below target level; High weekly demand; Stable demand product
+S018,P054,Realme,Realme Realme 54,Budget,Growth,109,36.0,3.03,Medium,38.0,5947.92,226020.96,Stock below target level; High weekly demand; Growth-stage product
+S018,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,51,18.5,2.76,Medium,23.0,9578.81,220312.63,Stock below target level; Moderate weekly demand; Stable demand product
+S018,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,93,28.0,3.32,Medium,21.0,6891.91,144730.11,Stock below target level; High weekly demand; Growth-stage product
+S004,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,50,22.25,2.25,Medium,39.0,5320.9,207515.1,Stock below target level; Moderate weekly demand; Stable demand product
+S004,P025,Oppo,Oppo Reno 25,Mid-range,Growth,42,12.0,3.5,Medium,7.0,14250.73,99755.11,Stock below target level; Moderate weekly demand; Growth-stage product
+S004,P017,Vivo,Vivo Y Series 17,Budget,Growth,169,44.0,3.84,Medium,8.0,9847.79,78782.32,Stock below target level; High weekly demand; Growth-stage product
+S004,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,67,20.0,3.35,Medium,13.0,6896.97,89660.61,Stock below target level; Moderate weekly demand; Stable demand product
+S004,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,89,37.25,2.39,Medium,66.0,19683.49,1299110.34,Stock below target level; High weekly demand; Growth-stage product
+S004,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,104,41.0,2.54,Medium,60.0,10897.6,653856.0,Stock below target level; High weekly demand; Stable demand product
+S004,P011,Oppo,Oppo Reno 11,Budget,Mature,124,38.5,3.22,Medium,30.0,5120.86,153625.8,Stock below target level; High weekly demand; Stable demand product
+S004,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,167,49.75,3.36,Medium,35.0,9510.77,332876.95,Stock below target level; High weekly demand; Growth-stage product
+S004,P009,Oppo,Oppo Reno 9,Budget,Growth,49,23.25,2.11,Medium,48.0,7820.89,375402.72,Stock below target level; Moderate weekly demand; Growth-stage product
+S004,P008,Vivo,Vivo V Series 8,Premium,Growth,44,18.5,2.38,Medium,33.0,45904.09,1514834.97,Stock below target level; Moderate weekly demand; Growth-stage product
+S004,P006,Vivo,Vivo V Series 6,Mid-range,Growth,114,40.25,2.83,Medium,52.0,19009.2,988478.4,Stock below target level; High weekly demand; Growth-stage product
+S004,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,137,43.75,3.13,Medium,42.0,10514.77,441620.34,Stock below target level; High weekly demand; Growth-stage product
+S003,P060,Realme,Realme Realme 60,Mid-range,Growth,69,20.0,3.45,Medium,12.0,15967.63,191611.56,Stock below target level; Moderate weekly demand; Growth-stage product
+S019,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,103,26.0,3.96,Medium,1.0,7932.09,7932.09,Stock below target level; High weekly demand; Stable demand product
+S019,P042,Motorola,Motorola Edge 42,Mid-range,New,36,12.25,2.94,Medium,16.0,24165.2,386643.2,Stock below target level; Moderate weekly demand; New product with higher buffer
+S019,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,80,35.0,2.29,Medium,66.0,10105.04,666932.64,Stock below target level; High weekly demand; Growth-stage product
+S019,P037,Apple,Apple iPhone 37,Mid-range,Growth,63,28.5,2.21,Medium,56.0,24476.13,1370663.28,Stock below target level; High weekly demand; Growth-stage product
+S019,P036,Motorola,Motorola Moto G 36,Budget,New,120,30.25,3.97,Medium,1.0,10867.56,10867.56,Stock below target level; High weekly demand; New product with higher buffer
+S019,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,35,12.25,2.86,Medium,14.0,12102.78,169438.92,Stock below target level; Moderate weekly demand; Stable demand product
+S019,P028,Realme,Realme Narzo 28,Budget,Mature,112,38.75,2.89,Medium,43.0,10494.58,451266.94,Stock below target level; High weekly demand; Stable demand product
+S019,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,58,21.0,2.76,Medium,26.0,5320.9,138343.4,Stock below target level; Moderate weekly demand; Stable demand product
+S019,P025,Oppo,Oppo Reno 25,Mid-range,Growth,53,13.5,3.93,Medium,1.0,14250.73,14250.73,Stock below target level; Moderate weekly demand; Growth-stage product
+S019,P023,Realme,Realme Narzo 23,Flagship,Mature,29,7.5,3.87,Medium,1.0,75946.74,75946.74,Stock below target level; Low weekly demand; Stable demand product
+S019,P016,Motorola,Motorola Edge 16,Flagship,Growth,40,11.5,3.48,Medium,7.0,53202.34,372416.38,Stock below target level; Moderate weekly demand; Growth-stage product
+S020,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,77,19.5,3.95,Medium,1.0,19683.49,19683.49,Stock below target level; Moderate weekly demand; Growth-stage product
+S020,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,102,34.25,2.98,Medium,38.0,9510.77,361409.26,Stock below target level; High weekly demand; Growth-stage product
+S020,P009,Oppo,Oppo Reno 9,Budget,Growth,44,15.5,2.84,Medium,20.0,7820.89,156417.8,Stock below target level; Moderate weekly demand; Growth-stage product
+S020,P008,Vivo,Vivo V Series 8,Premium,Growth,33,10.25,3.22,Medium,9.0,45904.09,413136.81,Stock below target level; Moderate weekly demand; Growth-stage product
+S020,P007,Vivo,Vivo Y Series 7,Mid-range,New,23,10.25,2.24,Medium,22.0,22189.0,488158.0,Stock below target level; Moderate weekly demand; New product with higher buffer
+S020,P002,Apple,Apple iPhone 2,Budget,Growth,62,20.0,3.1,Medium,20.0,6146.27,122925.4,Stock below target level; Moderate weekly demand; Growth-stage product
+S020,P001,Apple,Apple iPhone 1,Mid-range,Growth,41,10.5,3.9,Medium,1.0,16079.23,16079.23,Stock below target level; Moderate weekly demand; Growth-stage product
+S019,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,16,5.75,2.78,Medium,8.0,105252.42,842019.36,Stock below target level; Low weekly demand; Growth-stage product
+S019,P057,Apple,Apple iPhone 57,Premium,Growth,16,6.0,2.67,Medium,9.0,30509.12,274582.08,Stock below target level; Low weekly demand; Growth-stage product
+S019,P054,Realme,Realme Realme 54,Budget,Growth,86,34.75,2.47,Medium,58.0,5947.92,344979.36,Stock below target level; High weekly demand; Growth-stage product
+S020,P045,Vivo,Vivo Y Series 45,Budget,Growth,62,26.75,2.32,Medium,50.0,5860.59,293029.5,Stock below target level; High weekly demand; Growth-stage product
+S020,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,71,19.0,3.74,Medium,5.0,7932.09,39660.45,Stock below target level; Moderate weekly demand; Stable demand product
+S020,P042,Motorola,Motorola Edge 42,Mid-range,New,31,9.5,3.26,Medium,8.0,24165.2,193321.6,Stock below target level; Low weekly demand; New product with higher buffer
+S020,P041,Vivo,Vivo V Series 41,Flagship,Growth,16,4.5,3.56,Medium,2.0,54318.93,108637.86,Stock below target level; Low weekly demand; Growth-stage product
+S020,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,60,23.25,2.58,Medium,36.0,10105.04,363781.44,Stock below target level; Moderate weekly demand; Growth-stage product
+S020,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,15,6.75,2.22,Medium,12.0,12102.78,145233.36,Stock below target level; Low weekly demand; Stable demand product
+S020,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,12,5.5,2.18,Medium,11.0,73980.5,813785.5,Stock below target level; Low weekly demand; Growth-stage product
+S020,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,39,13.75,2.84,Medium,16.0,5320.9,85134.4,Stock below target level; Moderate weekly demand; Stable demand product
+S020,P025,Oppo,Oppo Reno 25,Mid-range,Growth,33,9.0,3.67,Medium,3.0,14250.73,42752.19,Stock below target level; Low weekly demand; Growth-stage product
+S020,P024,Oppo,Oppo A Series 24,Premium,Growth,18,8.25,2.18,Medium,16.0,34903.96,558463.36,Stock below target level; Low weekly demand; Growth-stage product
+S020,P023,Realme,Realme Narzo 23,Flagship,Mature,16,5.0,3.2,Medium,4.0,75946.74,303786.96,Stock below target level; Low weekly demand; Stable demand product
+S020,P021,Apple,Apple iPhone 21,Mid-range,New,81,25.0,3.24,Medium,23.0,23241.35,534551.05,Stock below target level; High weekly demand; New product with higher buffer
+S020,P020,Apple,Apple iPhone 20,Premium,Mature,24,7.25,3.31,Medium,5.0,43370.12,216850.6,Stock below target level; Low weekly demand; Stable demand product
+S003,P059,Oppo,Oppo A Series 59,Mid-range,Mature,89,27.5,3.24,Medium,21.0,13465.92,282784.32,Stock below target level; High weekly demand; Stable demand product
+S003,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,24,7.25,3.31,Medium,6.0,105252.42,631514.52,Stock below target level; Low weekly demand; Growth-stage product
+S003,P056,Vivo,Vivo V Series 56,Budget,Mature,78,36.75,2.12,Medium,69.0,10583.51,730262.19,Stock below target level; High weekly demand; Stable demand product
+S003,P053,Motorola,Motorola Edge 53,Budget,Growth,75,21.75,3.45,Medium,13.0,8130.7,105699.1,Stock below target level; Moderate weekly demand; Growth-stage product
+S003,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,58,26.0,2.23,Medium,46.0,17621.5,810589.0,Stock below target level; High weekly demand; Stable demand product
+S003,P047,Realme,Realme Narzo 47,Budget,New,117,50.0,2.34,Medium,100.0,6970.78,697078.0,Stock below target level; High weekly demand; New product with higher buffer
+S003,P043,Vivo,Vivo V Series 43,Flagship,Growth,7,3.25,2.15,Medium,7.0,67176.29,470234.03,Stock below target level; Low weekly demand; Growth-stage product
+S003,P040,Apple,Apple iPhone 40,Mid-range,Growth,38,16.75,2.27,Medium,32.0,19861.08,635554.56,Stock below target level; Moderate weekly demand; Growth-stage product
+S003,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,81,35.25,2.3,Medium,66.0,10105.04,666932.64,Stock below target level; High weekly demand; Growth-stage product
+S003,P037,Apple,Apple iPhone 37,Mid-range,Growth,83,29.5,2.81,Medium,38.0,24476.13,930092.94,Stock below target level; High weekly demand; Growth-stage product
+S003,P036,Motorola,Motorola Moto G 36,Budget,New,80,35.25,2.27,Medium,73.0,10867.56,793331.88,Stock below target level; High weekly demand; New product with higher buffer
+S021,P008,Vivo,Vivo V Series 8,Premium,Growth,48,14.5,3.31,Medium,11.0,45904.09,504944.99,Stock below target level; Moderate weekly demand; Growth-stage product
+S021,P006,Vivo,Vivo V Series 6,Mid-range,Growth,116,35.25,3.29,Medium,28.0,19009.2,532257.6,Stock below target level; High weekly demand; Growth-stage product
+S021,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,109,37.25,2.93,Medium,44.0,10514.77,462649.88,Stock below target level; High weekly demand; Growth-stage product
+S021,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,91,26.75,3.4,Medium,16.0,12067.75,193084.0,Stock below target level; High weekly demand; Stable demand product
+S020,P059,Oppo,Oppo A Series 59,Mid-range,Mature,53,17.0,3.12,Medium,15.0,13465.92,201988.8,Stock below target level; Moderate weekly demand; Stable demand product
+S020,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,13,5.0,2.6,Medium,8.0,105252.42,842019.36,Stock below target level; Low weekly demand; Growth-stage product
+S020,P056,Vivo,Vivo V Series 56,Budget,Mature,75,23.75,3.16,Medium,20.0,10583.51,211670.2,Stock below target level; Moderate weekly demand; Stable demand product
+S020,P055,Realme,Realme Realme 55,Flagship,Growth,11,3.5,3.14,Medium,3.0,62008.16,186024.48,Stock below target level; Low weekly demand; Growth-stage product
+S020,P054,Realme,Realme Realme 54,Budget,Growth,67,24.75,2.71,Medium,35.0,5947.92,208177.2,Stock below target level; Moderate weekly demand; Growth-stage product
+S020,P051,Oppo,Oppo A Series 51,Premium,Growth,26,8.0,3.25,Medium,7.0,44941.58,314591.06,Stock below target level; Low weekly demand; Growth-stage product
+S020,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,50,16.25,3.08,Medium,15.0,17621.5,264322.5,Stock below target level; Moderate weekly demand; Stable demand product
+S020,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,36,12.5,2.88,Medium,14.0,9578.81,134103.34,Stock below target level; Moderate weekly demand; Stable demand product
+S020,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,79,20.25,3.9,Medium,2.0,6891.91,13783.82,Stock below target level; Moderate weekly demand; Growth-stage product
+S021,P042,Motorola,Motorola Edge 42,Mid-range,New,45,13.5,3.33,Medium,11.0,24165.2,265817.2,Stock below target level; Moderate weekly demand; New product with higher buffer
+S021,P041,Vivo,Vivo V Series 41,Flagship,Growth,18,6.5,2.77,Medium,9.0,54318.93,488870.37,Stock below target level; Low weekly demand; Growth-stage product
+S021,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,94,34.25,2.74,Medium,47.0,10105.04,474936.88,Stock below target level; High weekly demand; Growth-stage product
+S021,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,30,8.75,3.43,Medium,6.0,73980.5,443883.0,Stock below target level; Low weekly demand; Growth-stage product
+S021,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,41,20.25,2.02,Medium,40.0,5320.9,212836.0,Stock below target level; Moderate weekly demand; Stable demand product
+S021,P025,Oppo,Oppo Reno 25,Mid-range,Growth,32,13.0,2.46,Medium,22.0,14250.73,313516.06,Stock below target level; Moderate weekly demand; Growth-stage product
+S021,P020,Apple,Apple iPhone 20,Premium,Mature,30,10.25,2.93,Medium,11.0,43370.12,477071.32,Stock below target level; Moderate weekly demand; Stable demand product
+S021,P018,Vivo,Vivo V Series 18,Mid-range,Mature,58,27.25,2.13,Medium,51.0,13947.98,711346.98,Stock below target level; High weekly demand; Stable demand product
+S021,P017,Vivo,Vivo Y Series 17,Budget,Growth,150,40.0,3.75,Medium,11.0,9847.79,108325.69,Stock below target level; High weekly demand; Growth-stage product
+S021,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,74,32.5,2.28,Medium,62.0,19683.49,1220376.38,Stock below target level; High weekly demand; Growth-stage product
+S021,P009,Oppo,Oppo Reno 9,Budget,Growth,65,20.75,3.13,Medium,20.0,7820.89,156417.8,Stock below target level; Moderate weekly demand; Growth-stage product
+S003,P034,Vivo,Vivo Y Series 34,Budget,Growth,121,32.75,3.69,Medium,11.0,11018.72,121205.92,Stock below target level; High weekly demand; Growth-stage product
+S003,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,12,3.5,3.43,Medium,2.0,71633.72,143267.44,Stock below target level; Low weekly demand; Stable demand product
+S003,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,31,14.5,2.14,Medium,30.0,20529.49,615884.7,Stock below target level; Moderate weekly demand; Growth-stage product
+S003,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,51,23.0,2.22,Medium,41.0,5320.9,218156.9,Stock below target level; Moderate weekly demand; Stable demand product
+S003,P025,Oppo,Oppo Reno 25,Mid-range,Growth,45,14.0,3.21,Medium,12.0,14250.73,171008.76,Stock below target level; Moderate weekly demand; Growth-stage product
+S003,P023,Realme,Realme Narzo 23,Flagship,Mature,20,8.25,2.42,Medium,13.0,75946.74,987307.62,Stock below target level; Low weekly demand; Stable demand product
+S003,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,84,22.0,3.82,Medium,4.0,19652.07,78608.28,Stock below target level; Moderate weekly demand; Growth-stage product
+S003,P021,Apple,Apple iPhone 21,Mid-range,New,150,43.0,3.49,Medium,26.0,23241.35,604275.1,Stock below target level; High weekly demand; New product with higher buffer
+S003,P016,Motorola,Motorola Edge 16,Flagship,Growth,46,13.0,3.54,Medium,7.0,53202.34,372416.38,Stock below target level; Moderate weekly demand; Growth-stage product
+S003,P011,Oppo,Oppo Reno 11,Budget,Mature,94,35.0,2.69,Medium,46.0,5120.86,235559.56,Stock below target level; High weekly demand; Stable demand product
+S003,P006,Vivo,Vivo V Series 6,Mid-range,Growth,112,40.5,2.77,Medium,55.0,19009.2,1045506.0,Stock below target level; High weekly demand; Growth-stage product
+S022,P020,Apple,Apple iPhone 20,Premium,Mature,32,10.75,2.98,Medium,11.0,43370.12,477071.32,Stock below target level; Moderate weekly demand; Stable demand product
+S022,P017,Vivo,Vivo Y Series 17,Budget,Growth,145,39.0,3.72,Medium,12.0,9847.79,118173.48,Stock below target level; High weekly demand; Growth-stage product
+S022,P008,Vivo,Vivo V Series 8,Premium,Growth,48,14.25,3.37,Medium,10.0,45904.09,459040.9,Stock below target level; Moderate weekly demand; Growth-stage product
+S022,P006,Vivo,Vivo V Series 6,Mid-range,Growth,123,34.0,3.62,Medium,14.0,19009.2,266128.8,Stock below target level; High weekly demand; Growth-stage product
+S022,P004,Vivo,Vivo V Series 4,Premium,Mature,25,11.75,2.13,Medium,22.0,27695.91,609310.02,Stock below target level; Moderate weekly demand; Stable demand product
+S022,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,100,25.25,3.96,Medium,1.0,12067.75,12067.75,Stock below target level; High weekly demand; Stable demand product
+S021,P057,Apple,Apple iPhone 57,Premium,Growth,20,6.5,3.08,Medium,7.0,30509.12,213563.84,Stock below target level; Low weekly demand; Growth-stage product
+S021,P051,Oppo,Oppo A Series 51,Premium,Growth,40,13.5,2.96,Medium,15.0,44941.58,674123.7,Stock below target level; Moderate weekly demand; Growth-stage product
+S021,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,86,25.25,3.41,Medium,15.0,17621.5,264322.5,Stock below target level; High weekly demand; Stable demand product
+S021,P047,Realme,Realme Narzo 47,Budget,New,129,44.5,2.9,Medium,59.0,6970.78,411276.02,Stock below target level; High weekly demand; New product with higher buffer
+S021,P043,Vivo,Vivo V Series 43,Flagship,Growth,11,3.25,3.38,Medium,2.0,67176.29,134352.58,Stock below target level; Low weekly demand; Growth-stage product
+S023,P001,Apple,Apple iPhone 1,Mid-range,Growth,32,14.0,2.29,Medium,26.0,16079.23,418059.98,Stock below target level; Moderate weekly demand; Growth-stage product
+S022,P060,Realme,Realme Realme 60,Mid-range,Growth,61,17.25,3.54,Medium,9.0,15967.63,143708.67,Stock below target level; Moderate weekly demand; Growth-stage product
+S022,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,14,6.5,2.15,Medium,13.0,105252.42,1368281.46,Stock below target level; Low weekly demand; Growth-stage product
+S022,P057,Apple,Apple iPhone 57,Premium,Growth,12,5.75,2.09,Medium,12.0,30509.12,366109.44,Stock below target level; Low weekly demand; Growth-stage product
+S022,P056,Vivo,Vivo V Series 56,Budget,Mature,90,30.5,2.95,Medium,32.0,10583.51,338672.32,Stock below target level; High weekly demand; Stable demand product
+S022,P055,Realme,Realme Realme 55,Flagship,Growth,13,4.5,2.89,Medium,6.0,62008.16,372048.96,Stock below target level; Low weekly demand; Growth-stage product
+S022,P054,Realme,Realme Realme 54,Budget,Growth,114,35.25,3.23,Medium,30.0,5947.92,178437.6,Stock below target level; High weekly demand; Growth-stage product
+S022,P045,Vivo,Vivo Y Series 45,Budget,Growth,126,41.75,3.02,Medium,45.0,5860.59,263726.55,Stock below target level; High weekly demand; Growth-stage product
+S022,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,72,26.75,2.69,Medium,35.0,7932.09,277623.15,Stock below target level; High weekly demand; Stable demand product
+S022,P041,Vivo,Vivo V Series 41,Flagship,Growth,18,5.75,3.13,Medium,6.0,54318.93,325913.58,Stock below target level; Low weekly demand; Growth-stage product
+S022,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,34,12.0,2.83,Medium,14.0,12102.78,169438.92,Stock below target level; Moderate weekly demand; Stable demand product
+S022,P023,Realme,Realme Narzo 23,Flagship,Mature,18,6.5,2.77,Medium,8.0,75946.74,607573.92,Stock below target level; Low weekly demand; Stable demand product
+S022,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,62,19.75,3.14,Medium,19.0,19652.07,373389.33,Stock below target level; Moderate weekly demand; Growth-stage product
+S022,P021,Apple,Apple iPhone 21,Mid-range,New,92,36.0,2.56,Medium,62.0,23241.35,1440963.7,Stock below target level; High weekly demand; New product with higher buffer
+S003,P004,Vivo,Vivo V Series 4,Premium,Mature,53,14.25,3.72,Medium,4.0,27695.91,110783.64,Stock below target level; Moderate weekly demand; Stable demand product
+S003,P002,Apple,Apple iPhone 2,Budget,Growth,123,32.5,3.78,Medium,8.0,6146.27,49170.16,Stock below target level; High weekly demand; Growth-stage product
+S002,P057,Apple,Apple iPhone 57,Premium,Growth,18,7.0,2.57,Medium,11.0,30509.12,335600.32,Stock below target level; Low weekly demand; Growth-stage product
+S002,P054,Realme,Realme Realme 54,Budget,Growth,94,45.5,2.07,Medium,97.0,5947.92,576948.24,Stock below target level; High weekly demand; Growth-stage product
+S002,P053,Motorola,Motorola Edge 53,Budget,Growth,75,20.75,3.61,Medium,9.0,8130.7,73176.3,Stock below target level; Moderate weekly demand; Growth-stage product
+S002,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,95,28.0,3.39,Medium,17.0,17621.5,299565.5,Stock below target level; High weekly demand; Stable demand product
+S002,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,71,21.5,3.3,Medium,15.0,9578.81,143682.15,Stock below target level; Moderate weekly demand; Stable demand product
+S002,P045,Vivo,Vivo Y Series 45,Budget,Growth,109,44.0,2.48,Medium,74.0,5860.59,433683.66,Stock below target level; High weekly demand; Growth-stage product
+S002,P044,Xiaomi,Xiaomi Redmi 44,Budget,Mature,110,29.25,3.76,Medium,7.0,7932.09,55524.63,Stock below target level; High weekly demand; Stable demand product
+S002,P036,Motorola,Motorola Moto G 36,Budget,New,117,38.5,3.04,Medium,44.0,10867.56,478172.64,Stock below target level; High weekly demand; New product with higher buffer
+S002,P034,Vivo,Vivo Y Series 34,Budget,Growth,102,31.75,3.21,Medium,28.0,11018.72,308524.16,Stock below target level; High weekly demand; Growth-stage product
+S023,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,96,30.0,3.2,Medium,26.0,10105.04,262731.04,Stock below target level; High weekly demand; Growth-stage product
+S023,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,33,10.0,3.3,Medium,7.0,12102.78,84719.46,Stock below target level; Moderate weekly demand; Stable demand product
+S023,P034,Vivo,Vivo Y Series 34,Budget,Growth,99,25.25,3.92,Medium,2.0,11018.72,22037.44,Stock below target level; High weekly demand; Growth-stage product
+S023,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,14,6.5,2.15,Medium,13.0,73980.5,961746.5,Stock below target level; Low weekly demand; Growth-stage product
+S023,P028,Realme,Realme Narzo 28,Budget,Mature,76,32.5,2.34,Medium,54.0,10494.58,566707.32,Stock below target level; High weekly demand; Stable demand product
+S023,P021,Apple,Apple iPhone 21,Mid-range,New,100,33.75,2.96,Medium,42.0,23241.35,976136.7,Stock below target level; High weekly demand; New product with higher buffer
+S023,P013,Xiaomi,Xiaomi Redmi Note 13,Mid-range,Growth,75,25.0,3.0,Medium,28.0,19683.49,551137.72,Stock below target level; High weekly demand; Growth-stage product
+S023,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,109,38.75,2.81,Medium,51.0,9510.77,485049.27,Stock below target level; High weekly demand; Growth-stage product
+S024,P006,Vivo,Vivo V Series 6,Mid-range,Growth,70,30.75,2.28,Medium,58.0,19009.2,1102533.6,Stock below target level; High weekly demand; Growth-stage product
+S024,P004,Vivo,Vivo V Series 4,Premium,Mature,31,10.25,3.02,Medium,10.0,27695.91,276959.1,Stock below target level; Moderate weekly demand; Stable demand product
+S024,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,70,23.25,3.01,Medium,23.0,12067.75,277558.25,Stock below target level; Moderate weekly demand; Stable demand product
+S024,P002,Apple,Apple iPhone 2,Budget,Growth,85,27.5,3.09,Medium,28.0,6146.27,172095.56,Stock below target level; High weekly demand; Growth-stage product
+S024,P001,Apple,Apple iPhone 1,Mid-range,Growth,47,14.75,3.19,Medium,13.0,16079.23,209029.99,Stock below target level; Moderate weekly demand; Growth-stage product
+S023,P054,Realme,Realme Realme 54,Budget,Growth,114,31.0,3.68,Medium,11.0,5947.92,65427.12,Stock below target level; High weekly demand; Growth-stage product
+S023,P053,Motorola,Motorola Edge 53,Budget,Growth,60,18.0,3.33,Medium,13.0,8130.7,105699.1,Stock below target level; Moderate weekly demand; Growth-stage product
+S023,P049,OnePlus,OnePlus Nord 49,Mid-range,Mature,74,20.0,3.7,Medium,6.0,17621.5,105729.0,Stock below target level; Moderate weekly demand; Stable demand product
+S023,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,72,24.25,2.97,Medium,28.0,6891.91,192973.48,Stock below target level; Moderate weekly demand; Growth-stage product
+S023,P045,Vivo,Vivo Y Series 45,Budget,Growth,130,37.0,3.51,Medium,20.0,5860.59,117211.8,Stock below target level; High weekly demand; Growth-stage product
+S023,P041,Vivo,Vivo V Series 41,Flagship,Growth,12,5.5,2.18,Medium,11.0,54318.93,597508.23,Stock below target level; Low weekly demand; Growth-stage product
+S002,P028,Realme,Realme Narzo 28,Budget,Mature,143,39.25,3.64,Medium,14.0,10494.58,146924.12,Stock below target level; High weekly demand; Stable demand product
+S002,P026,Samsung,Samsung Galaxy A 26,Budget,Mature,50,22.0,2.27,Medium,38.0,5320.9,202194.2,Stock below target level; Moderate weekly demand; Stable demand product
+S002,P025,Oppo,Oppo Reno 25,Mid-range,Growth,43,13.75,3.13,Medium,13.0,14250.73,185259.49,Stock below target level; Moderate weekly demand; Growth-stage product
+S002,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,51,20.75,2.46,Medium,35.0,19652.07,687822.45,Stock below target level; Moderate weekly demand; Growth-stage product
+S002,P021,Apple,Apple iPhone 21,Mid-range,New,157,40.25,3.9,Medium,5.0,23241.35,116206.75,Stock below target level; High weekly demand; New product with higher buffer
+S002,P020,Apple,Apple iPhone 20,Premium,Mature,26,10.75,2.42,Medium,17.0,43370.12,737292.04,Stock below target level; Moderate weekly demand; Stable demand product
+S002,P015,Samsung,Samsung Galaxy A 15,Budget,Mature,84,23.25,3.61,Medium,9.0,6896.97,62072.73,Stock below target level; Moderate weekly demand; Stable demand product
+S002,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,155,39.5,3.92,Medium,3.0,10897.6,32692.8,Stock below target level; High weekly demand; Stable demand product
+S002,P009,Oppo,Oppo Reno 9,Budget,Growth,71,22.75,3.12,Medium,22.0,7820.89,172059.58,Stock below target level; Moderate weekly demand; Growth-stage product
+S002,P004,Vivo,Vivo V Series 4,Premium,Mature,41,14.75,2.78,Medium,18.0,27695.91,498526.38,Stock below target level; Moderate weekly demand; Stable demand product
+S002,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,71,31.5,2.25,Medium,55.0,12067.75,663726.25,Stock below target level; High weekly demand; Stable demand product
+S001,P060,Realme,Realme Realme 60,Mid-range,Growth,53,21.25,2.49,Medium,35.0,15967.63,558867.05,Stock below target level; Moderate weekly demand; Growth-stage product
+S024,P037,Apple,Apple iPhone 37,Mid-range,Growth,86,21.75,3.95,Medium,1.0,24476.13,24476.13,Stock below target level; Moderate weekly demand; Growth-stage product
+S024,P035,Samsung,Samsung Galaxy S 35,Mid-range,Mature,38,10.0,3.8,Medium,2.0,12102.78,24205.56,Stock below target level; Moderate weekly demand; Stable demand product
+S024,P034,Vivo,Vivo Y Series 34,Budget,Growth,90,25.0,3.6,Medium,11.0,11018.72,121205.92,Stock below target level; High weekly demand; Growth-stage product
+S024,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,27,11.5,2.35,Medium,21.0,20529.49,431119.29,Stock below target level; Moderate weekly demand; Growth-stage product
+S024,P025,Oppo,Oppo Reno 25,Mid-range,Growth,37,11.5,3.22,Medium,10.0,14250.73,142507.3,Stock below target level; Moderate weekly demand; Growth-stage product
+S024,P021,Apple,Apple iPhone 21,Mid-range,New,61,27.5,2.22,Medium,59.0,23241.35,1371239.65,Stock below target level; High weekly demand; New product with higher buffer
+S024,P017,Vivo,Vivo Y Series 17,Budget,Growth,130,37.75,3.44,Medium,23.0,9847.79,226499.17,Stock below target level; High weekly demand; Growth-stage product
+S024,P010,Xiaomi,Xiaomi Redmi Note 10,Budget,Growth,117,41.75,2.8,Medium,55.0,9510.77,523092.35,Stock below target level; High weekly demand; Growth-stage product
+S024,P007,Vivo,Vivo Y Series 7,Mid-range,New,31,11.25,2.76,Medium,17.0,22189.0,377213.0,Stock below target level; Moderate weekly demand; New product with higher buffer
+S024,P059,Oppo,Oppo A Series 59,Mid-range,Mature,51,21.5,2.37,Medium,35.0,13465.92,471307.2,Stock below target level; Moderate weekly demand; Stable demand product
+S024,P057,Apple,Apple iPhone 57,Premium,Growth,17,5.75,2.96,Medium,7.0,30509.12,213563.84,Stock below target level; Low weekly demand; Growth-stage product
+S024,P055,Realme,Realme Realme 55,Flagship,Growth,14,4.75,2.95,Medium,6.0,62008.16,372048.96,Stock below target level; Low weekly demand; Growth-stage product
+S024,P054,Realme,Realme Realme 54,Budget,Growth,89,29.25,3.04,Medium,31.0,5947.92,184385.52,Stock below target level; High weekly demand; Growth-stage product
+S024,P050,OnePlus,OnePlus Nord 50,Flagship,Mature,9,2.5,3.6,Medium,1.0,64344.6,64344.6,Stock below target level; Low weekly demand; Stable demand product
+S024,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,66,17.25,3.83,Medium,3.0,9578.81,28736.43,Stock below target level; Moderate weekly demand; Stable demand product
+S024,P046,Samsung,Samsung Galaxy A 46,Budget,Growth,70,23.75,2.95,Medium,28.0,6891.91,192973.48,Stock below target level; Moderate weekly demand; Growth-stage product
+S024,P045,Vivo,Vivo Y Series 45,Budget,Growth,127,34.25,3.71,Medium,11.0,5860.59,64466.49,Stock below target level; High weekly demand; Growth-stage product
+S024,P043,Vivo,Vivo V Series 43,Flagship,Growth,6,2.75,2.18,Medium,6.0,67176.29,403057.74,Stock below target level; Low weekly demand; Growth-stage product
+S024,P042,Motorola,Motorola Edge 42,Mid-range,New,40,10.25,3.9,Medium,1.0,24165.2,24165.2,Stock below target level; Moderate weekly demand; New product with higher buffer
+S024,P041,Vivo,Vivo V Series 41,Flagship,Growth,16,5.5,2.91,Medium,7.0,54318.93,380232.51,Stock below target level; Low weekly demand; Growth-stage product
+S024,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,77,29.5,2.61,Medium,45.0,10105.04,454726.8,Stock below target level; High weekly demand; Growth-stage product
+S025,P033,OnePlus,OnePlus OnePlus 33,Flagship,Mature,8,2.5,3.2,Medium,2.0,71633.72,143267.44,Stock below target level; Low weekly demand; Stable demand product
+S025,P024,Oppo,Oppo A Series 24,Premium,Growth,35,10.0,3.5,Medium,6.0,34903.96,209423.76,Stock below target level; Moderate weekly demand; Growth-stage product
+S025,P022,Xiaomi,Xiaomi Redmi Note 22,Mid-range,Growth,61,19.75,3.09,Medium,20.0,19652.07,393041.4,Stock below target level; Moderate weekly demand; Growth-stage product
+S025,P021,Apple,Apple iPhone 21,Mid-range,New,99,36.75,2.69,Medium,58.0,23241.35,1347998.3,Stock below target level; High weekly demand; New product with higher buffer
+S025,P020,Apple,Apple iPhone 20,Premium,Mature,24,8.75,2.74,Medium,11.0,43370.12,477071.32,Stock below target level; Low weekly demand; Stable demand product
+S025,P017,Vivo,Vivo Y Series 17,Budget,Growth,79,36.5,2.16,Medium,74.0,9847.79,728736.46,Stock below target level; High weekly demand; Growth-stage product
+S025,P012,OnePlus,OnePlus OnePlus 12,Budget,Mature,80,38.75,2.06,Medium,75.0,10897.6,817320.0,Stock below target level; High weekly demand; Stable demand product
+S025,P011,Oppo,Oppo Reno 11,Budget,Mature,114,32.5,3.51,Medium,16.0,5120.86,81933.76,Stock below target level; High weekly demand; Stable demand product
+S025,P006,Vivo,Vivo V Series 6,Mid-range,Growth,96,34.0,2.82,Medium,44.0,19009.2,836404.8,Stock below target level; High weekly demand; Growth-stage product
+S025,P005,OnePlus,OnePlus OnePlus 5,Budget,Growth,110,38.0,2.89,Medium,46.0,10514.77,483679.42,Stock below target level; High weekly demand; Growth-stage product
+S001,P059,Oppo,Oppo A Series 59,Mid-range,Mature,93,27.25,3.41,Medium,16.0,13465.92,215454.72,Stock below target level; High weekly demand; Stable demand product
+S001,P058,Samsung,Samsung Galaxy S 58,Flagship,Growth,19,8.0,2.38,Medium,14.0,105252.42,1473533.88,Stock below target level; Low weekly demand; Growth-stage product
+S001,P057,Apple,Apple iPhone 57,Premium,Growth,27,7.25,3.72,Medium,2.0,30509.12,61018.24,Stock below target level; Low weekly demand; Growth-stage product
+S001,P051,Oppo,Oppo A Series 51,Premium,Growth,41,14.0,2.93,Medium,16.0,44941.58,719065.28,Stock below target level; Moderate weekly demand; Growth-stage product
+S001,P048,Xiaomi,Xiaomi Redmi 48,Budget,Mature,69,20.5,3.37,Medium,13.0,9578.81,124524.53,Stock below target level; Moderate weekly demand; Stable demand product
+S001,P047,Realme,Realme Narzo 47,Budget,New,141,46.5,3.03,Medium,54.0,6970.78,376422.12,Stock below target level; High weekly demand; New product with higher buffer
+S001,P040,Apple,Apple iPhone 40,Mid-range,Growth,30,14.25,2.11,Medium,30.0,19861.08,595832.4,Stock below target level; Moderate weekly demand; Growth-stage product
+S001,P039,OnePlus,OnePlus OnePlus 39,Budget,Growth,117,40.0,2.92,Medium,47.0,10105.04,474936.88,Stock below target level; High weekly demand; Growth-stage product
+S001,P036,Motorola,Motorola Moto G 36,Budget,New,89,34.0,2.62,Medium,56.0,10867.56,608583.36,Stock below target level; High weekly demand; New product with higher buffer
+S001,P032,Samsung,Samsung Galaxy A 32,Flagship,Growth,29,8.5,3.41,Medium,6.0,73980.5,443883.0,Stock below target level; Low weekly demand; Growth-stage product
+S001,P029,Samsung,Samsung Galaxy S 29,Mid-range,Growth,36,12.75,2.82,Medium,16.0,20529.49,328471.84,Stock below target level; Moderate weekly demand; Growth-stage product
+S001,P003,Samsung,Samsung Galaxy S 3,Budget,Mature,79,31.25,2.53,Medium,46.0,12067.75,555116.5,Stock below target level; High weekly demand; Stable demand product
